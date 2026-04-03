@@ -190,6 +190,7 @@ jobs:
           -projects ${{ env.TEST_PROJECT_PATH }}
           /p:InstallBrowsersForPlaywright=false
           /p:RunQuarantinedTests=true
+          ${{ runner.os == 'Windows' && '/p:DisableTestParallelization=true' || '' }}
 
       - name: Shutdown build servers
         if: runner.os == 'Windows'
