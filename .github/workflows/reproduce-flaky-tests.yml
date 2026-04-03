@@ -190,7 +190,6 @@ jobs:
           -projects ${{ env.TEST_PROJECT_PATH }}
           /p:InstallBrowsersForPlaywright=false
           /p:RunQuarantinedTests=true
-          ${{ runner.os == 'Windows' && '/p:DisableTestParallelization=true' || '' }}
 
       - name: Shutdown build servers
         if: runner.os == 'Windows'
@@ -297,6 +296,7 @@ jobs:
               -- `
               --timeout 10m `
               --results-directory "${{ github.workspace }}/testresults" `
+              --parallel none `
               ${{ env.TEST_FILTER }} *> $iterOutput
             $result = $LASTEXITCODE
             Get-Content $iterOutput
