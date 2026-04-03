@@ -1,4 +1,4 @@
-﻿// ===== AddDockerfileOptions.java =====
+// ===== AddDockerfileOptions.java =====
 // AddDockerfileOptions.java - GENERATED CODE - DO NOT EDIT
 
 package aspire;
