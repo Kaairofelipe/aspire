@@ -1,0 +1,135 @@
+﻿2026-04-03T00:56:25.1155634Z ##[group]Run actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+2026-04-03T00:56:25.1156136Z with:
+2026-04-03T00:56:25.1156315Z   repository: microsoft/aspire
+2026-04-03T00:56:25.1156676Z   token: ***
+2026-04-03T00:56:25.1156895Z   ssh-strict: true
+2026-04-03T00:56:25.1157077Z   ssh-user: git
+2026-04-03T00:56:25.1157273Z   persist-credentials: true
+2026-04-03T00:56:25.1157464Z   clean: true
+2026-04-03T00:56:25.1157644Z   sparse-checkout-cone-mode: true
+2026-04-03T00:56:25.1157856Z   fetch-depth: 1
+2026-04-03T00:56:25.1158025Z   fetch-tags: false
+2026-04-03T00:56:25.1158187Z   show-progress: true
+2026-04-03T00:56:25.1158356Z   lfs: false
+2026-04-03T00:56:25.1158497Z   submodules: false
+2026-04-03T00:56:25.1158667Z   set-safe-directory: true
+2026-04-03T00:56:25.1158857Z env:
+2026-04-03T00:56:25.1159019Z   DOTNET_ROOT: D:\a\aspire\aspire/.dotnet
+2026-04-03T00:56:25.1159263Z   DOTNET_SCRIPT: .\dotnet.cmd
+2026-04-03T00:56:25.1159593Z   BUILD_SCRIPT: .\build.cmd
+2026-04-03T00:56:25.1159960Z   TEST_RUN_PATH: D:\a\aspire\aspire\run-tests
+2026-04-03T00:56:25.1160213Z ##[endgroup]
+2026-04-03T00:56:25.2502123Z Syncing repository: microsoft/aspire
+2026-04-03T00:56:25.2503446Z ##[group]Getting Git version info
+2026-04-03T00:56:25.2503786Z Working directory is 'D:\a\aspire\aspire'
+2026-04-03T00:56:25.3264647Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-04-03T00:56:25.6456861Z git version 2.53.0.windows.2
+2026-04-03T00:56:25.6522015Z ##[endgroup]
+2026-04-03T00:56:25.6545691Z Temporarily overriding HOME='D:\a\_temp\2e7e2de1-e662-4287-af59-aeca48846ba0' before making global git config changes
+2026-04-03T00:56:25.6546957Z Adding repository directory to the temporary git global config as a safe directory
+2026-04-03T00:56:25.6556942Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\aspire\aspire
+2026-04-03T00:56:25.7124388Z Deleting the contents of 'D:\a\aspire\aspire'
+2026-04-03T00:56:25.7130837Z ##[group]Initializing the repository
+2026-04-03T00:56:25.7138982Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\aspire\aspire
+2026-04-03T00:56:25.8039531Z Initialized empty Git repository in D:/a/aspire/aspire/.git/
+2026-04-03T00:56:25.8102046Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/microsoft/aspire
+2026-04-03T00:56:25.8689170Z ##[endgroup]
+2026-04-03T00:56:25.8689832Z ##[group]Disabling automatic garbage collection
+2026-04-03T00:56:25.8701136Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+2026-04-03T00:56:25.9058047Z ##[endgroup]
+2026-04-03T00:56:25.9058625Z ##[group]Setting up auth
+2026-04-03T00:56:25.9060411Z Removing SSH command configuration
+2026-04-03T00:56:25.9073379Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-04-03T00:56:25.9422994Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-04-03T00:56:27.2372478Z Removing HTTP extra header
+2026-04-03T00:56:27.2382233Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-04-03T00:56:27.2697641Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-04-03T00:56:27.8041859Z Removing includeIf entries pointing to credentials config files
+2026-04-03T00:56:27.8053218Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-04-03T00:56:27.8377672Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-04-03T00:56:28.3948515Z [command]"C:\Program Files\Git\bin\git.exe" config --file D:\a\_temp\git-credentials-cab6362b-2305-4969-bd71-afb02b995124.config http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+2026-04-03T00:56:28.4265558Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:D:/a/aspire/aspire/.git.path D:\a\_temp\git-credentials-cab6362b-2305-4969-bd71-afb02b995124.config
+2026-04-03T00:56:28.4568053Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:D:/a/aspire/aspire/.git/worktrees/*.path D:\a\_temp\git-credentials-cab6362b-2305-4969-bd71-afb02b995124.config
+2026-04-03T00:56:28.4916209Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-cab6362b-2305-4969-bd71-afb02b995124.config
+2026-04-03T00:56:28.5225379Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-cab6362b-2305-4969-bd71-afb02b995124.config
+2026-04-03T00:56:28.5540679Z ##[endgroup]
+2026-04-03T00:56:28.5541041Z ##[group]Fetching the repository
+2026-04-03T00:56:28.5554056Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +535fad97608d88152d54e71ffc9e64a5492d0b24:refs/remotes/origin/main
+2026-04-03T00:56:30.0030511Z From https://github.com/microsoft/aspire
+2026-04-03T00:56:30.0031333Z  * [new ref]         535fad97608d88152d54e71ffc9e64a5492d0b24 -> origin/main
+2026-04-03T00:56:30.0368046Z [command]"C:\Program Files\Git\bin\git.exe" branch --list --remote origin/main
+2026-04-03T00:56:30.0699081Z   origin/main
+2026-04-03T00:56:30.0743789Z [command]"C:\Program Files\Git\bin\git.exe" rev-parse refs/remotes/origin/main
+2026-04-03T00:56:30.1042396Z 535fad97608d88152d54e71ffc9e64a5492d0b24
+2026-04-03T00:56:30.1077912Z ##[endgroup]
+2026-04-03T00:56:30.1078285Z ##[group]Determining the checkout info
+2026-04-03T00:56:30.1079997Z ##[endgroup]
+2026-04-03T00:56:30.1095719Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+2026-04-03T00:56:30.1497815Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+2026-04-03T00:56:30.1801681Z ##[group]Checking out the ref
+2026-04-03T00:56:30.1810636Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force -B main refs/remotes/origin/main
+2026-04-03T00:56:31.2440125Z Updating files:  43% (3948/9055)
+2026-04-03T00:56:31.2657514Z Updating files:  44% (3985/9055)
+2026-04-03T00:56:31.2982545Z Updating files:  45% (4075/9055)
+2026-04-03T00:56:31.3222014Z Updating files:  46% (4166/9055)
+2026-04-03T00:56:31.3446066Z Updating files:  47% (4256/9055)
+2026-04-03T00:56:31.3699594Z Updating files:  48% (4347/9055)
+2026-04-03T00:56:31.3949904Z Updating files:  49% (4437/9055)
+2026-04-03T00:56:31.4193245Z Updating files:  50% (4528/9055)
+2026-04-03T00:56:31.4385908Z Updating files:  51% (4619/9055)
+2026-04-03T00:56:31.4604172Z Updating files:  52% (4709/9055)
+2026-04-03T00:56:31.4827044Z Updating files:  53% (4800/9055)
+2026-04-03T00:56:31.5069657Z Updating files:  54% (4890/9055)
+2026-04-03T00:56:31.5275984Z Updating files:  55% (4981/9055)
+2026-04-03T00:56:31.5472481Z Updating files:  56% (5071/9055)
+2026-04-03T00:56:31.5703831Z Updating files:  57% (5162/9055)
+2026-04-03T00:56:31.5933803Z Updating files:  58% (5252/9055)
+2026-04-03T00:56:31.6151533Z Updating files:  59% (5343/9055)
+2026-04-03T00:56:31.6384590Z Updating files:  60% (5433/9055)
+2026-04-03T00:56:31.8721152Z Updating files:  61% (5524/9055)
+2026-04-03T00:56:31.8953369Z Updating files:  62% (5615/9055)
+2026-04-03T00:56:31.9443307Z Updating files:  63% (5705/9055)
+2026-04-03T00:56:31.9671717Z Updating files:  64% (5796/9055)
+2026-04-03T00:56:31.9902931Z Updating files:  65% (5886/9055)
+2026-04-03T00:56:32.0129905Z Updating files:  66% (5977/9055)
+2026-04-03T00:56:32.0394180Z Updating files:  67% (6067/9055)
+2026-04-03T00:56:32.0623131Z Updating files:  68% (6158/9055)
+2026-04-03T00:56:32.0859867Z Updating files:  69% (6248/9055)
+2026-04-03T00:56:32.1090536Z Updating files:  70% (6339/9055)
+2026-04-03T00:56:32.1331830Z Updating files:  71% (6430/9055)
+2026-04-03T00:56:32.1582995Z Updating files:  72% (6520/9055)
+2026-04-03T00:56:32.1790231Z Updating files:  73% (6611/9055)
+2026-04-03T00:56:32.2047770Z Updating files:  74% (6701/9055)
+2026-04-03T00:56:32.2279754Z Updating files:  75% (6792/9055)
+2026-04-03T00:56:32.2384505Z Updating files:  76% (6882/9055)
+2026-04-03T00:56:32.2524833Z Updating files:  76% (6922/9055)
+2026-04-03T00:56:32.2740427Z Updating files:  77% (6973/9055)
+2026-04-03T00:56:32.2939617Z Updating files:  78% (7063/9055)
+2026-04-03T00:56:32.3136287Z Updating files:  79% (7154/9055)
+2026-04-03T00:56:32.3337377Z Updating files:  80% (7244/9055)
+2026-04-03T00:56:32.3533103Z Updating files:  81% (7335/9055)
+2026-04-03T00:56:32.3731655Z Updating files:  82% (7426/9055)
+2026-04-03T00:56:32.3966364Z Updating files:  83% (7516/9055)
+2026-04-03T00:56:32.4371162Z Updating files:  84% (7607/9055)
+2026-04-03T00:56:32.4607141Z Updating files:  85% (7697/9055)
+2026-04-03T00:56:32.4818710Z Updating files:  86% (7788/9055)
+2026-04-03T00:56:32.5061254Z Updating files:  87% (7878/9055)
+2026-04-03T00:56:32.5719051Z Updating files:  88% (7969/9055)
+2026-04-03T00:56:32.5952715Z Updating files:  89% (8059/9055)
+2026-04-03T00:56:32.6179293Z Updating files:  90% (8150/9055)
+2026-04-03T00:56:32.6392554Z Updating files:  91% (8241/9055)
+2026-04-03T00:56:32.6612322Z Updating files:  92% (8331/9055)
+2026-04-03T00:56:32.6807926Z Updating files:  93% (8422/9055)
+2026-04-03T00:56:32.7012801Z Updating files:  94% (8512/9055)
+2026-04-03T00:56:32.7215406Z Updating files:  95% (8603/9055)
+2026-04-03T00:56:32.7426320Z Updating files:  96% (8693/9055)
+2026-04-03T00:56:32.7631584Z Updating files:  97% (8784/9055)
+2026-04-03T00:56:32.7880925Z Updating files:  98% (8874/9055)
+2026-04-03T00:56:32.8129467Z Updating files:  99% (8965/9055)
+2026-04-03T00:56:32.8129948Z Updating files: 100% (9055/9055)
+2026-04-03T00:56:32.8130373Z Updating files: 100% (9055/9055), done.
+2026-04-03T00:56:32.8390928Z Switched to a new branch 'main'
+2026-04-03T00:56:32.8412945Z branch 'main' set up to track 'origin/main'.
+2026-04-03T00:56:32.8491730Z ##[endgroup]
+2026-04-03T00:56:32.8917621Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+2026-04-03T00:56:32.9197138Z 535fad97608d88152d54e71ffc9e64a5492d0b24

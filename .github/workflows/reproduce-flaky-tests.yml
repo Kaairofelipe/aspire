@@ -28,15 +28,15 @@ env:
   #   --filter-method "*.TestMethodName"
   #   --filter-class "*.TestClassName"
   #   --filter-method "*.Test1" --filter-method "*.Test2"
-  TEST_FILTER: '--filter-method "*.YourTestMethodName"'
+  TEST_FILTER: '--filter-trait "Partition=1"'
 
   # Target operating systems (comma-separated)
   # Options: ubuntu-latest, windows-latest, macos-latest
-  TARGET_OSES: "ubuntu-latest,windows-latest"
+  TARGET_OSES: "4-core-windows-latest"
 
   # Number of parallel runners per OS
   # Total jobs = RUNNERS_PER_OS × number of OSes (must be ≤ 256)
-  RUNNERS_PER_OS: "3"
+  RUNNERS_PER_OS: "5"
 
   # Number of test iterations each runner executes
   ITERATIONS_PER_RUNNER: "3"
@@ -74,8 +74,8 @@ jobs:
             IFS=',' read -ra CHECK_OSES <<< "${{ env.TARGET_OSES }}"
             for os in "${CHECK_OSES[@]}"; do
               os=$(echo "$os" | xargs)
-              if [[ "$os" != "ubuntu-latest" && "$os" != "windows-latest" && "$os" != "macos-latest" ]]; then
-                echo "::error::Unknown OS in TARGET_OSES: '$os'. Allowed: ubuntu-latest, windows-latest, macos-latest"
+              if [[ "$os" != "ubuntu-latest" && "$os" != "windows-latest" && "$os" != "macos-latest" && "$os" != "4-core-windows-latest" && "$os" != "8-core-ubuntu-latest" ]]; then
+                echo "::error::Unknown OS in TARGET_OSES: '$os'. Allowed: ubuntu-latest, windows-latest, macos-latest, 4-core-windows-latest, 8-core-ubuntu-latest"
                 ERRORS=1
               fi
             done
@@ -265,6 +265,7 @@ jobs:
           ASPIRE__TEST__DCPLOGBASEPATH: ${{ github.workspace }}/testresults/dcp
           NUGET_PACKAGES: ${{ github.workspace }}/.packages
           TESTCONTAINERS_HUB_IMAGE_NAME_PREFIX: 'netaspireci.azurecr.io'
+          UseSharedCompilation: false
         run: |
           $pass = 0
           $fail = 0

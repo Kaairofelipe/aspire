@@ -1,0 +1,9 @@
+﻿2026-04-03T00:56:24.4133305Z ##[group]Run echo "DOTNET_SCRIPT=.\dotnet.cmd" >> $env:GITHUB_ENV
+2026-04-03T00:56:24.4133962Z [36;1mecho "DOTNET_SCRIPT=.\dotnet.cmd" >> $env:GITHUB_ENV[0m
+2026-04-03T00:56:24.4134416Z [36;1mecho "BUILD_SCRIPT=.\build.cmd" >> $env:GITHUB_ENV[0m
+2026-04-03T00:56:24.4135271Z [36;1mecho "TEST_RUN_PATH=D:\a\aspire\aspire\run-tests" >> $env:GITHUB_ENV[0m
+2026-04-03T00:56:24.4135742Z [36;1mecho D:\a\aspire\aspire\.dotnet >> $env:GITHUB_PATH[0m
+2026-04-03T00:56:24.4204974Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-04-03T00:56:24.4205363Z env:
+2026-04-03T00:56:24.4205574Z   DOTNET_ROOT: D:\a\aspire\aspire/.dotnet
+2026-04-03T00:56:24.4205853Z ##[endgroup]

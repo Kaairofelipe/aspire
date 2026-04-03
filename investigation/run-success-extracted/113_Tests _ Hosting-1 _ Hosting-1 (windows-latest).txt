@@ -1,0 +1,655 @@
+﻿2026-04-03T02:44:44.9939166Z Current runner version: '2.333.1'
+2026-04-03T02:44:45.0001659Z ##[group]Runner Image Provisioner
+2026-04-03T02:44:45.0003172Z Hosted Compute Agent
+2026-04-03T02:44:45.0004029Z Version: 20260213.493
+2026-04-03T02:44:45.0004944Z Commit: 5c115507f6dd24b8de37d8bbe0bb4509d0cc0fa3
+2026-04-03T02:44:45.0005969Z Build Date: 2026-02-13T00:28:41Z
+2026-04-03T02:44:45.0007121Z Worker ID: {6efe2450-d390-40f1-8142-f02783d53eff}
+2026-04-03T02:44:45.0008159Z Azure Region: eastus
+2026-04-03T02:44:45.0009004Z ##[endgroup]
+2026-04-03T02:44:45.0010947Z ##[group]Operating System
+2026-04-03T02:44:45.0011958Z Microsoft Windows Server 2025
+2026-04-03T02:44:45.0012860Z 10.0.26100
+2026-04-03T02:44:45.0013627Z Datacenter
+2026-04-03T02:44:45.0014344Z ##[endgroup]
+2026-04-03T02:44:45.0015129Z ##[group]Runner Image
+2026-04-03T02:44:45.0016013Z Image: windows-2025
+2026-04-03T02:44:45.0016725Z Version: 20260317.61.1
+2026-04-03T02:44:45.0018977Z Included Software: https://github.com/actions/runner-images/blob/win25/20260317.61/images/windows/Windows2025-Readme.md
+2026-04-03T02:44:45.0021625Z Image Release: https://github.com/actions/runner-images/releases/tag/win25%2F20260317.61
+2026-04-03T02:44:45.0023679Z ##[endgroup]
+2026-04-03T02:44:45.0025896Z ##[group]GITHUB_TOKEN Permissions
+2026-04-03T02:44:45.0028748Z Contents: read
+2026-04-03T02:44:45.0029513Z Metadata: read
+2026-04-03T02:44:45.0030153Z Packages: read
+2026-04-03T02:44:45.0030604Z ##[endgroup]
+2026-04-03T02:44:45.0032578Z Secret source: Actions
+2026-04-03T02:44:45.0033230Z Prepare workflow directory
+2026-04-03T02:44:45.0571804Z Prepare all required actions
+2026-04-03T02:44:45.0610377Z Getting action download info
+2026-04-03T02:44:45.3153354Z Download action repository 'actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd' (SHA:de0fac2e4500dabe0009e67214ff5f5447ce83dd)
+2026-04-03T02:44:45.4391265Z Download action repository 'actions/setup-dotnet@c2fa09f4bde5ebb9d1777cf28262a3eb3db3ced7' (SHA:c2fa09f4bde5ebb9d1777cf28262a3eb3db3ced7)
+2026-04-03T02:44:45.7171949Z Download action repository 'actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c' (SHA:3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c)
+2026-04-03T02:44:46.0491333Z Download action repository 'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f' (SHA:bbbca2ddaa5d8feaa63e36b76fdaad77386f024f)
+2026-04-03T02:44:46.4170363Z Uses: microsoft/aspire/.github/workflows/run-tests.yml@refs/heads/main (ec7a72e02bbfa66f54cde113425f281d601e0a3c)
+2026-04-03T02:44:46.4174896Z ##[group] Inputs
+2026-04-03T02:44:46.4175377Z   testShortName: Hosting-1
+2026-04-03T02:44:46.4176003Z   testProjectPath: tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T02:44:46.4176692Z   testSessionTimeout: 20m
+2026-04-03T02:44:46.4177095Z   testHangTimeout: 10m
+2026-04-03T02:44:46.4177952Z   extraTestArgs: --filter-not-trait "quarantined=true" --filter-not-trait "outerloop=true" --filter-trait "Partition=1"
+2026-04-03T02:44:46.4178878Z   versionOverrideArg: 
+2026-04-03T02:44:46.4179667Z   requiresNugets: false
+2026-04-03T02:44:46.4180103Z   requiresTestSdk: false
+2026-04-03T02:44:46.4180506Z   requiresCliArchive: false
+2026-04-03T02:44:46.4180945Z   enablePlaywrightInstall: false
+2026-04-03T02:44:46.4181382Z   os: windows-latest
+2026-04-03T02:44:46.4181780Z   ignoreTestFailures: false
+2026-04-03T02:44:46.4182206Z ##[endgroup]
+2026-04-03T02:44:46.4182689Z Complete job name: Tests / Hosting-1 / Hosting-1 (windows-latest)
+2026-04-03T02:44:46.5213879Z ##[group]Run if ([string]::IsNullOrEmpty("Hosting-1")) {
+2026-04-03T02:44:46.5214916Z [36;1mif ([string]::IsNullOrEmpty("Hosting-1")) {[0m
+2026-04-03T02:44:46.5215720Z [36;1m  Write-Error "Error: testShortName is required."[0m
+2026-04-03T02:44:46.5216413Z [36;1m  exit 1[0m
+2026-04-03T02:44:46.5216821Z [36;1m}[0m
+2026-04-03T02:44:46.5345579Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-04-03T02:44:46.5346491Z env:
+2026-04-03T02:44:46.5346860Z   DOTNET_ROOT: D:\a\aspire\aspire/.dotnet
+2026-04-03T02:44:46.5349132Z ##[endgroup]
+2026-04-03T02:44:51.8290402Z ##[group]Run echo "DOTNET_SCRIPT=.\dotnet.cmd" >> $env:GITHUB_ENV
+2026-04-03T02:44:51.8291097Z [36;1mecho "DOTNET_SCRIPT=.\dotnet.cmd" >> $env:GITHUB_ENV[0m
+2026-04-03T02:44:51.8291574Z [36;1mecho "BUILD_SCRIPT=.\build.cmd" >> $env:GITHUB_ENV[0m
+2026-04-03T02:44:51.8292095Z [36;1mecho "TEST_RUN_PATH=D:\a\aspire\aspire\run-tests" >> $env:GITHUB_ENV[0m
+2026-04-03T02:44:51.8292678Z [36;1mecho D:\a\aspire\aspire\.dotnet >> $env:GITHUB_PATH[0m
+2026-04-03T02:44:51.8364286Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-04-03T02:44:51.8364713Z env:
+2026-04-03T02:44:51.8364947Z   DOTNET_ROOT: D:\a\aspire\aspire/.dotnet
+2026-04-03T02:44:51.8365264Z ##[endgroup]
+2026-04-03T02:44:52.5586323Z ##[group]Run actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+2026-04-03T02:44:52.5586753Z with:
+2026-04-03T02:44:52.5586941Z   repository: microsoft/aspire
+2026-04-03T02:44:52.5587299Z   token: ***
+2026-04-03T02:44:52.5587457Z   ssh-strict: true
+2026-04-03T02:44:52.5587643Z   ssh-user: git
+2026-04-03T02:44:52.5587834Z   persist-credentials: true
+2026-04-03T02:44:52.5588021Z   clean: true
+2026-04-03T02:44:52.5588196Z   sparse-checkout-cone-mode: true
+2026-04-03T02:44:52.5588406Z   fetch-depth: 1
+2026-04-03T02:44:52.5588567Z   fetch-tags: false
+2026-04-03T02:44:52.5588737Z   show-progress: true
+2026-04-03T02:44:52.5588901Z   lfs: false
+2026-04-03T02:44:52.5589059Z   submodules: false
+2026-04-03T02:44:52.5589228Z   set-safe-directory: true
+2026-04-03T02:44:52.5589419Z env:
+2026-04-03T02:44:52.5589577Z   DOTNET_ROOT: D:\a\aspire\aspire/.dotnet
+2026-04-03T02:44:52.5589817Z   DOTNET_SCRIPT: .\dotnet.cmd
+2026-04-03T02:44:52.5590039Z   BUILD_SCRIPT: .\build.cmd
+2026-04-03T02:44:52.5590250Z   TEST_RUN_PATH: D:\a\aspire\aspire\run-tests
+2026-04-03T02:44:52.5590490Z ##[endgroup]
+2026-04-03T02:44:52.6920461Z Syncing repository: microsoft/aspire
+2026-04-03T02:44:52.6921933Z ##[group]Getting Git version info
+2026-04-03T02:44:52.6922274Z Working directory is 'D:\a\aspire\aspire'
+2026-04-03T02:44:52.7707185Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-04-03T02:44:52.9248651Z git version 2.53.0.windows.2
+2026-04-03T02:44:52.9293931Z ##[endgroup]
+2026-04-03T02:44:52.9316033Z Temporarily overriding HOME='D:\a\_temp\26f83c30-a50e-4316-98b6-3e5d639248b9' before making global git config changes
+2026-04-03T02:44:52.9316940Z Adding repository directory to the temporary git global config as a safe directory
+2026-04-03T02:44:52.9326064Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\aspire\aspire
+2026-04-03T02:44:52.9640768Z Deleting the contents of 'D:\a\aspire\aspire'
+2026-04-03T02:44:52.9646992Z ##[group]Initializing the repository
+2026-04-03T02:44:52.9655594Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\aspire\aspire
+2026-04-03T02:44:53.0165743Z Initialized empty Git repository in D:/a/aspire/aspire/.git/
+2026-04-03T02:44:53.0209776Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/microsoft/aspire
+2026-04-03T02:44:53.0541326Z ##[endgroup]
+2026-04-03T02:44:53.0541709Z ##[group]Disabling automatic garbage collection
+2026-04-03T02:44:53.0551155Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+2026-04-03T02:44:53.0850302Z ##[endgroup]
+2026-04-03T02:44:53.0850822Z ##[group]Setting up auth
+2026-04-03T02:44:53.0852752Z Removing SSH command configuration
+2026-04-03T02:44:53.0865091Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-04-03T02:44:53.1196468Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-04-03T02:44:53.9821029Z Removing HTTP extra header
+2026-04-03T02:44:53.9831272Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-04-03T02:44:54.0126462Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-04-03T02:44:54.5401011Z Removing includeIf entries pointing to credentials config files
+2026-04-03T02:44:54.5412540Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-04-03T02:44:54.5713098Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-04-03T02:44:55.0758665Z [command]"C:\Program Files\Git\bin\git.exe" config --file D:\a\_temp\git-credentials-c192796b-1a4f-48f8-964f-5d1a38089156.config http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+2026-04-03T02:44:55.1062526Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:D:/a/aspire/aspire/.git.path D:\a\_temp\git-credentials-c192796b-1a4f-48f8-964f-5d1a38089156.config
+2026-04-03T02:44:55.1352638Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:D:/a/aspire/aspire/.git/worktrees/*.path D:\a\_temp\git-credentials-c192796b-1a4f-48f8-964f-5d1a38089156.config
+2026-04-03T02:44:55.1645312Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-c192796b-1a4f-48f8-964f-5d1a38089156.config
+2026-04-03T02:44:55.1933021Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-c192796b-1a4f-48f8-964f-5d1a38089156.config
+2026-04-03T02:44:55.2226063Z ##[endgroup]
+2026-04-03T02:44:55.2226589Z ##[group]Fetching the repository
+2026-04-03T02:44:55.2247470Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ec7a72e02bbfa66f54cde113425f281d601e0a3c:refs/remotes/origin/main
+2026-04-03T02:44:56.2438582Z From https://github.com/microsoft/aspire
+2026-04-03T02:44:56.2439313Z  * [new ref]         ec7a72e02bbfa66f54cde113425f281d601e0a3c -> origin/main
+2026-04-03T02:44:56.2700813Z [command]"C:\Program Files\Git\bin\git.exe" branch --list --remote origin/main
+2026-04-03T02:44:56.2976470Z   origin/main
+2026-04-03T02:44:56.3025423Z [command]"C:\Program Files\Git\bin\git.exe" rev-parse refs/remotes/origin/main
+2026-04-03T02:44:56.3282184Z ec7a72e02bbfa66f54cde113425f281d601e0a3c
+2026-04-03T02:44:56.3324133Z ##[endgroup]
+2026-04-03T02:44:56.3324650Z ##[group]Determining the checkout info
+2026-04-03T02:44:56.3325995Z ##[endgroup]
+2026-04-03T02:44:56.3336022Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+2026-04-03T02:44:56.3703259Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+2026-04-03T02:44:56.3989011Z ##[group]Checking out the ref
+2026-04-03T02:44:56.3996817Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force -B main refs/remotes/origin/main
+2026-04-03T02:44:57.4550492Z Updating files:  43% (3963/9055)
+2026-04-03T02:44:57.4771021Z Updating files:  44% (3985/9055)
+2026-04-03T02:44:57.5099073Z Updating files:  45% (4075/9055)
+2026-04-03T02:44:57.5360777Z Updating files:  46% (4166/9055)
+2026-04-03T02:44:57.5588537Z Updating files:  47% (4256/9055)
+2026-04-03T02:44:57.5843711Z Updating files:  48% (4347/9055)
+2026-04-03T02:44:57.6098842Z Updating files:  49% (4437/9055)
+2026-04-03T02:44:57.6350099Z Updating files:  50% (4528/9055)
+2026-04-03T02:44:57.6553232Z Updating files:  51% (4619/9055)
+2026-04-03T02:44:57.6789964Z Updating files:  52% (4709/9055)
+2026-04-03T02:44:57.7019609Z Updating files:  53% (4800/9055)
+2026-04-03T02:44:57.7272475Z Updating files:  54% (4890/9055)
+2026-04-03T02:44:57.7506784Z Updating files:  55% (4981/9055)
+2026-04-03T02:44:57.7707472Z Updating files:  56% (5071/9055)
+2026-04-03T02:44:57.7942680Z Updating files:  57% (5162/9055)
+2026-04-03T02:44:57.8177441Z Updating files:  58% (5252/9055)
+2026-04-03T02:44:57.8394791Z Updating files:  59% (5343/9055)
+2026-04-03T02:44:58.0332335Z Updating files:  60% (5433/9055)
+2026-04-03T02:44:58.1015520Z Updating files:  61% (5524/9055)
+2026-04-03T02:44:58.1237018Z Updating files:  62% (5615/9055)
+2026-04-03T02:44:58.1764515Z Updating files:  63% (5705/9055)
+2026-04-03T02:44:58.2034445Z Updating files:  64% (5796/9055)
+2026-04-03T02:44:58.2287742Z Updating files:  65% (5886/9055)
+2026-04-03T02:44:58.2536493Z Updating files:  66% (5977/9055)
+2026-04-03T02:44:58.2819662Z Updating files:  67% (6067/9055)
+2026-04-03T02:44:58.3070790Z Updating files:  68% (6158/9055)
+2026-04-03T02:44:58.3316538Z Updating files:  69% (6248/9055)
+2026-04-03T02:44:58.3553052Z Updating files:  70% (6339/9055)
+2026-04-03T02:44:58.3813642Z Updating files:  71% (6430/9055)
+2026-04-03T02:44:58.4069762Z Updating files:  72% (6520/9055)
+2026-04-03T02:44:58.4278884Z Updating files:  73% (6611/9055)
+2026-04-03T02:44:58.4508610Z Updating files:  74% (6701/9055)
+2026-04-03T02:44:58.4514711Z Updating files:  74% (6790/9055)
+2026-04-03T02:44:58.4747967Z Updating files:  75% (6792/9055)
+2026-04-03T02:44:58.4991678Z Updating files:  76% (6882/9055)
+2026-04-03T02:44:58.5234827Z Updating files:  77% (6973/9055)
+2026-04-03T02:44:58.5437527Z Updating files:  78% (7063/9055)
+2026-04-03T02:44:58.5629215Z Updating files:  79% (7154/9055)
+2026-04-03T02:44:58.5831597Z Updating files:  80% (7244/9055)
+2026-04-03T02:44:58.6034090Z Updating files:  81% (7335/9055)
+2026-04-03T02:44:58.6240384Z Updating files:  82% (7426/9055)
+2026-04-03T02:44:58.6474327Z Updating files:  83% (7516/9055)
+2026-04-03T02:44:58.6882646Z Updating files:  84% (7607/9055)
+2026-04-03T02:44:58.7123946Z Updating files:  85% (7697/9055)
+2026-04-03T02:44:58.7341377Z Updating files:  86% (7788/9055)
+2026-04-03T02:44:58.7609741Z Updating files:  87% (7878/9055)
+2026-04-03T02:44:58.7891475Z Updating files:  88% (7969/9055)
+2026-04-03T02:44:58.8127914Z Updating files:  89% (8059/9055)
+2026-04-03T02:44:58.8365557Z Updating files:  90% (8150/9055)
+2026-04-03T02:44:58.9065517Z Updating files:  91% (8241/9055)
+2026-04-03T02:44:58.9290028Z Updating files:  92% (8331/9055)
+2026-04-03T02:44:58.9487131Z Updating files:  93% (8422/9055)
+2026-04-03T02:44:58.9695431Z Updating files:  94% (8512/9055)
+2026-04-03T02:44:58.9896340Z Updating files:  95% (8603/9055)
+2026-04-03T02:44:59.0099241Z Updating files:  96% (8693/9055)
+2026-04-03T02:44:59.0304265Z Updating files:  97% (8784/9055)
+2026-04-03T02:44:59.0527877Z Updating files:  98% (8874/9055)
+2026-04-03T02:44:59.0802498Z Updating files:  99% (8965/9055)
+2026-04-03T02:44:59.0802932Z Updating files: 100% (9055/9055)
+2026-04-03T02:44:59.0803297Z Updating files: 100% (9055/9055), done.
+2026-04-03T02:44:59.1059152Z Switched to a new branch 'main'
+2026-04-03T02:44:59.1082820Z branch 'main' set up to track 'origin/main'.
+2026-04-03T02:44:59.1162720Z ##[endgroup]
+2026-04-03T02:44:59.1504134Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+2026-04-03T02:44:59.1772972Z ec7a72e02bbfa66f54cde113425f281d601e0a3c
+2026-04-03T02:44:59.2139795Z ##[group]Run $testShortName = "Hosting-1"
+2026-04-03T02:44:59.2140161Z [36;1m$testShortName = "Hosting-1"[0m
+2026-04-03T02:44:59.2141021Z [36;1m$overrideTestProjectPath = "tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj"[0m
+2026-04-03T02:44:59.2141671Z [36;1m$projectPath1 = "D:\a\aspire\aspire/tests/$testShortName.Tests/$testShortName.Tests.csproj"[0m
+2026-04-03T02:44:59.2142349Z [36;1m$projectPath2 = "D:\a\aspire\aspire/tests/Aspire.$testShortName.Tests/Aspire.$testShortName.Tests.csproj"[0m
+2026-04-03T02:44:59.2142825Z [36;1m[0m
+2026-04-03T02:44:59.2143065Z [36;1mif (-not [string]::IsNullOrEmpty($overrideTestProjectPath)) {[0m
+2026-04-03T02:44:59.2143498Z [36;1m    $projectPath = "D:\a\aspire\aspire/$overrideTestProjectPath"[0m
+2026-04-03T02:44:59.2143882Z [36;1m} elseif (Test-Path -Path $projectPath1) {[0m
+2026-04-03T02:44:59.2144390Z [36;1m    $projectPath = $projectPath1[0m
+2026-04-03T02:44:59.2144687Z [36;1m} elseif (Test-Path -Path $projectPath2) {[0m
+2026-04-03T02:44:59.2144946Z [36;1m    $projectPath = $projectPath2[0m
+2026-04-03T02:44:59.2145159Z [36;1m} else {[0m
+2026-04-03T02:44:59.2145367Z [36;1m    Write-Error "No matching project path found."[0m
+2026-04-03T02:44:59.2145625Z [36;1m    exit 1[0m
+2026-04-03T02:44:59.2145768Z [36;1m}[0m
+2026-04-03T02:44:59.2145896Z [36;1m[0m
+2026-04-03T02:44:59.2146130Z [36;1m$filenameWithoutExtension = (Get-Item $projectPath).BaseName[0m
+2026-04-03T02:44:59.2146529Z [36;1mecho "TEST_PROJECT_PATH=$projectPath" >> $env:GITHUB_ENV[0m
+2026-04-03T02:44:59.2146943Z [36;1mecho "TEST_ASSEMBLY_NAME=$filenameWithoutExtension" >> $env:GITHUB_ENV[0m
+2026-04-03T02:44:59.2213640Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-04-03T02:44:59.2213956Z env:
+2026-04-03T02:44:59.2214123Z   DOTNET_ROOT: D:\a\aspire\aspire/.dotnet
+2026-04-03T02:44:59.2214380Z   DOTNET_SCRIPT: .\dotnet.cmd
+2026-04-03T02:44:59.2214583Z   BUILD_SCRIPT: .\build.cmd
+2026-04-03T02:44:59.2214808Z   TEST_RUN_PATH: D:\a\aspire\aspire\run-tests
+2026-04-03T02:44:59.2215047Z ##[endgroup]
+2026-04-03T02:44:59.7158394Z ##[group]Run .\build.cmd -restore -ci -build -projects D:\a\aspire\aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj /p:InstallBrowsersForPlaywright=false 
+2026-04-03T02:44:59.7159628Z [36;1m.\build.cmd -restore -ci -build -projects D:\a\aspire\aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj /p:InstallBrowsersForPlaywright=false [0m
+2026-04-03T02:44:59.7227454Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-04-03T02:44:59.7227755Z env:
+2026-04-03T02:44:59.7227925Z   DOTNET_ROOT: D:\a\aspire\aspire/.dotnet
+2026-04-03T02:44:59.7228166Z   DOTNET_SCRIPT: .\dotnet.cmd
+2026-04-03T02:44:59.7228372Z   BUILD_SCRIPT: .\build.cmd
+2026-04-03T02:44:59.7228582Z   TEST_RUN_PATH: D:\a\aspire\aspire\run-tests
+2026-04-03T02:44:59.7229016Z   TEST_PROJECT_PATH: D:\a\aspire\aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T02:44:59.7229448Z   TEST_ASSEMBLY_NAME: Aspire.Hosting.Tests
+2026-04-03T02:44:59.7229697Z ##[endgroup]
+2026-04-03T02:45:00.3828065Z & "D:\a\aspire\aspire\eng/common/build.ps1"  -restore -ci -build -projects D:\a\aspire\aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj /p:InstallBrowsersForPlaywright=false
+2026-04-03T02:45:00.5425232Z ##vso[task.setvariable isSecret=False;variable=Artifacts;isOutput=True]D:\a\aspire\aspire\artifacts
+2026-04-03T02:45:00.5444331Z ##vso[task.setvariable isSecret=False;variable=Artifacts.Toolset;isOutput=True]D:\a\aspire\aspire\artifacts\toolset
+2026-04-03T02:45:00.5461239Z ##vso[task.setvariable isSecret=False;variable=Artifacts.Log;isOutput=True]D:\a\aspire\aspire\artifacts\log\Debug
+2026-04-03T02:45:00.5477666Z ##vso[task.setvariable isSecret=False;variable=TEMP;isOutput=True]D:\a\aspire\aspire\artifacts\tmp\Debug
+2026-04-03T02:45:00.5497123Z ##vso[task.setvariable isSecret=False;variable=TMP;isOutput=True]D:\a\aspire\aspire\artifacts\tmp\Debug
+2026-04-03T02:45:00.6001190Z GET https://builds.dotnet.microsoft.com/dotnet/scripts/v1/dotnet-install.ps1
+2026-04-03T02:45:00.6982378Z   Attempting to install 'sdk v10.0.201' from public location.
+2026-04-03T02:45:05.1970687Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.201/dotnet-sdk-10.0.201-win-x64.zip size is 304490729 bytes.
+2026-04-03T02:45:05.2240325Z dotnet-install: Downloaded file https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.201/dotnet-sdk-10.0.201-win-x64.zip size is 304490729 bytes.
+2026-04-03T02:45:05.2276204Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T02:45:05.2304142Z dotnet-install: Extracting the archive.
+2026-04-03T02:45:19.5679865Z dotnet-install: Adding to current process PATH: "D:\a\aspire\aspire\.dotnet\". Note: This change will not be visible if PowerShell was run as a child process.
+2026-04-03T02:45:19.5700718Z dotnet-install: Note that the script does not ensure your Windows version is supported during the installation.
+2026-04-03T02:45:19.5710252Z dotnet-install: To check the list of supported versions, go to https://learn.microsoft.com/dotnet/core/install/windows#supported-versions
+2026-04-03T02:45:19.5718821Z dotnet-install: Installed version is 10.0.201
+2026-04-03T02:45:19.5728165Z dotnet-install: Installation finished
+2026-04-03T02:45:19.5809702Z ##vso[task.prependpath]D:\a\aspire\aspire\.dotnet
+2026-04-03T02:45:19.5826057Z ##vso[task.setvariable isSecret=False;variable=DOTNET_MULTILEVEL_LOOKUP;isOutput=True]0
+2026-04-03T02:45:19.5842064Z ##vso[task.setvariable isSecret=False;variable=DOTNET_NOLOGO;isOutput=True]1
+2026-04-03T02:45:19.6002233Z Setting NUGET enhanced retry environment variables
+2026-04-03T02:45:19.6030725Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENABLE_ENHANCED_HTTP_RETRY;isOutput=True]true
+2026-04-03T02:45:19.6049144Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENHANCED_MAX_NETWORK_TRY_COUNT;isOutput=True]6
+2026-04-03T02:45:19.6066974Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENHANCED_NETWORK_RETRY_DELAY_MILLISECONDS;isOutput=True]1000
+2026-04-03T02:45:19.6087220Z ##vso[task.setvariable isSecret=False;variable=NUGET_RETRY_HTTP_429;isOutput=True]true
+2026-04-03T02:45:21.3764499Z ##vso[task.setvariable isSecret=False;variable=NUGET_PLUGIN_HANDSHAKE_TIMEOUT_IN_SECONDS;isOutput=True]20
+2026-04-03T02:45:21.3779210Z ##vso[task.setvariable isSecret=False;variable=NUGET_PLUGIN_REQUEST_TIMEOUT_IN_SECONDS;isOutput=True]20
+2026-04-03T02:45:21.3787604Z Setting NUGET enhanced retry environment variables
+2026-04-03T02:45:21.3807995Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENABLE_ENHANCED_HTTP_RETRY;isOutput=True]true
+2026-04-03T02:45:21.3823955Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENHANCED_MAX_NETWORK_TRY_COUNT;isOutput=True]6
+2026-04-03T02:45:21.3839059Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENHANCED_NETWORK_RETRY_DELAY_MILLISECONDS;isOutput=True]1000
+2026-04-03T02:45:21.3854383Z ##vso[task.setvariable isSecret=False;variable=NUGET_RETRY_HTTP_429;isOutput=True]true
+2026-04-03T02:45:21.3889845Z Setting NUGET enhanced retry environment variables
+2026-04-03T02:45:21.3909863Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENABLE_ENHANCED_HTTP_RETRY;isOutput=True]true
+2026-04-03T02:45:21.3926556Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENHANCED_MAX_NETWORK_TRY_COUNT;isOutput=True]6
+2026-04-03T02:45:21.3941815Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENHANCED_NETWORK_RETRY_DELAY_MILLISECONDS;isOutput=True]1000
+2026-04-03T02:45:21.3957507Z ##vso[task.setvariable isSecret=False;variable=NUGET_RETRY_HTTP_429;isOutput=True]true
+2026-04-03T02:45:21.9657214Z   Determining projects to restore...
+2026-04-03T02:45:25.9756312Z   Tool 'dotnet-coverage' (version '17.13.1') was restored. Available commands: dotnet-coverage
+2026-04-03T02:45:25.9759047Z   Tool 'powershell' (version '7.5.0') was restored. Available commands: pwsh
+2026-04-03T02:45:25.9759888Z   Tool 'hex1b.tool' (version '0.78.0') was restored. Available commands: hex1b
+2026-04-03T02:45:25.9760430Z   
+2026-04-03T02:45:25.9760674Z   Restore was successful.
+2026-04-03T02:45:27.5185160Z   Restored D:\a\aspire\aspire\.packages\microsoft.dotnet.arcade.sdk\10.0.0-beta.26123.2\tools\Tools.proj (in 1.43 sec).
+2026-04-03T02:45:27.9509623Z   Attempting to install runtime toolset 'dotnet/x64 v8.0.21' from public location.
+2026-04-03T02:45:28.9301540Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.21/dotnet-runtime-8.0.21-win-x64.zip size is 33301519 bytes.
+2026-04-03T02:45:28.9359651Z dotnet-install: Downloaded file https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.21/dotnet-runtime-8.0.21-win-x64.zip size is 33301519 bytes.
+2026-04-03T02:45:28.9398589Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T02:45:28.9430340Z dotnet-install: Extracting the archive.
+2026-04-03T02:45:30.0773063Z dotnet-install: Note that the script does not ensure your Windows version is supported during the installation.
+2026-04-03T02:45:30.0784262Z dotnet-install: To check the list of supported versions, go to https://learn.microsoft.com/dotnet/core/install/windows#supported-versions
+2026-04-03T02:45:30.0794071Z dotnet-install: Installed version is 8.0.21
+2026-04-03T02:45:30.0804145Z dotnet-install: Installation finished
+2026-04-03T02:45:30.5342013Z   Attempting to install runtime toolset 'dotnet/x64 v9.0.10' from public location.
+2026-04-03T02:45:31.4111035Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/Runtime/9.0.10/dotnet-runtime-9.0.10-win-x64.zip size is 35959437 bytes.
+2026-04-03T02:45:31.4168808Z dotnet-install: Downloaded file https://builds.dotnet.microsoft.com/dotnet/Runtime/9.0.10/dotnet-runtime-9.0.10-win-x64.zip size is 35959437 bytes.
+2026-04-03T02:45:31.4208407Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T02:45:31.4241088Z dotnet-install: Extracting the archive.
+2026-04-03T02:45:32.5533688Z dotnet-install: Note that the script does not ensure your Windows version is supported during the installation.
+2026-04-03T02:45:32.5545593Z dotnet-install: To check the list of supported versions, go to https://learn.microsoft.com/dotnet/core/install/windows#supported-versions
+2026-04-03T02:45:32.5555022Z dotnet-install: Installed version is 9.0.10
+2026-04-03T02:45:32.5566105Z dotnet-install: Installation finished
+2026-04-03T02:45:32.9396180Z   Runtime toolset 'dotnet/arm64 v8.0.21' already installed.
+2026-04-03T02:45:33.3226906Z   Runtime toolset 'dotnet/arm64 v9.0.10' already installed.
+2026-04-03T02:45:33.7274254Z   Attempting to install runtime toolset 'aspnetcore/x64 v8.0.21' from public location.
+2026-04-03T02:45:35.1457784Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.21/aspnetcore-runtime-8.0.21-win-x64.zip size is 45471481 bytes.
+2026-04-03T02:45:35.1511901Z dotnet-install: Downloaded file https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.21/aspnetcore-runtime-8.0.21-win-x64.zip size is 45471481 bytes.
+2026-04-03T02:45:35.1548348Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T02:45:35.1576348Z dotnet-install: Extracting the archive.
+2026-04-03T02:45:35.7821101Z dotnet-install: Note that the script does not ensure your Windows version is supported during the installation.
+2026-04-03T02:45:35.7831168Z dotnet-install: To check the list of supported versions, go to https://learn.microsoft.com/dotnet/core/install/windows#supported-versions
+2026-04-03T02:45:35.7842005Z dotnet-install: Installed version is 8.0.21
+2026-04-03T02:45:35.7852315Z dotnet-install: Installation finished
+2026-04-03T02:45:36.2063318Z   Attempting to install runtime toolset 'aspnetcore/x64 v9.0.10' from public location.
+2026-04-03T02:45:37.6176761Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.10/aspnetcore-runtime-9.0.10-win-x64.zip size is 48724101 bytes.
+2026-04-03T02:45:37.7696693Z dotnet-install: Downloaded file https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.10/aspnetcore-runtime-9.0.10-win-x64.zip size is 48724101 bytes.
+2026-04-03T02:45:37.7732826Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T02:45:37.7762398Z dotnet-install: Extracting the archive.
+2026-04-03T02:45:38.4036824Z dotnet-install: Note that the script does not ensure your Windows version is supported during the installation.
+2026-04-03T02:45:38.4045933Z dotnet-install: To check the list of supported versions, go to https://learn.microsoft.com/dotnet/core/install/windows#supported-versions
+2026-04-03T02:45:38.4054612Z dotnet-install: Installed version is 9.0.10
+2026-04-03T02:45:38.4064018Z dotnet-install: Installation finished
+2026-04-03T02:45:38.7980103Z   Runtime toolset 'aspnetcore/arm64 v8.0.21' already installed.
+2026-04-03T02:45:39.1889812Z   Runtime toolset 'aspnetcore/arm64 v9.0.10' already installed.
+2026-04-03T02:45:39.6507211Z   Determining projects to restore...
+2026-04-03T02:45:46.7798828Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Analyzers\Aspire.Hosting.Analyzers.csproj (in 2.77 sec).
+2026-04-03T02:45:46.8243095Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Integration.Analyzers\Aspire.Hosting.Integration.Analyzers.csproj (in 2.8 sec).
+2026-04-03T02:45:49.2558487Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Azure\Aspire.Hosting.Azure.csproj (in 5.31 sec).
+2026-04-03T02:45:49.2561847Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Azure.OperationalInsights\Aspire.Hosting.Azure.OperationalInsights.csproj (in 5.3 sec).
+2026-04-03T02:45:49.2631653Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Azure.AppContainers\Aspire.Hosting.Azure.AppContainers.csproj (in 2.43 sec).
+2026-04-03T02:45:49.2634159Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Azure.ContainerRegistry\Aspire.Hosting.Azure.ContainerRegistry.csproj (in 2.47 sec).
+2026-04-03T02:45:49.5512201Z   Restored D:\a\aspire\aspire\tests\testproject\TestProject.ServiceB\TestProject.ServiceB.csproj (in 283 ms).
+2026-04-03T02:45:49.5521864Z   Restored D:\a\aspire\aspire\tests\testproject\TestProject.ServiceC\TestProject.ServiceC.csproj (in 283 ms).
+2026-04-03T02:45:49.5564973Z   Restored D:\a\aspire\aspire\tests\testproject\TestProject.WorkerA\TestProject.WorkerA.csproj (in 290 ms).
+2026-04-03T02:45:49.5603732Z   Restored D:\a\aspire\aspire\tests\testproject\TestProject.ServiceA\TestProject.ServiceA.csproj (in 3 ms).
+2026-04-03T02:45:50.1490430Z   Restored D:\a\aspire\aspire\tests\testproject\TestProject.AppHost\TestProject.AppHost.csproj (in 568 ms).
+2026-04-03T02:45:50.8047350Z   Restored D:\a\aspire\aspire\tests\Aspire.TestUtilities\Aspire.TestUtilities.csproj (in 996 ms).
+2026-04-03T02:45:51.3244799Z   Restored D:\a\aspire\aspire\tests\Aspire.Components.Common.TestUtilities\Aspire.Components.Common.TestUtilities.csproj (in 516 ms).
+2026-04-03T02:45:51.3747908Z   Restored D:\a\aspire\aspire\tests\testproject\TestProject.IntegrationServiceA\TestProject.IntegrationServiceA.csproj (in 1.81 sec).
+2026-04-03T02:45:51.6907026Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.AppHost\Aspire.Hosting.AppHost.csproj (in 2.43 sec).
+2026-04-03T02:45:53.7069994Z   Restored D:\a\aspire\aspire\src\Tools\ConfigurationSchemaGenerator\ConfigurationSchemaGenerator.csproj (in 2.34 sec).
+2026-04-03T02:45:53.8130759Z   Restored D:\a\aspire\aspire\src\Components\Aspire.StackExchange.Redis\Aspire.StackExchange.Redis.csproj (in 2.42 sec).
+2026-04-03T02:45:53.8133133Z   Restored D:\a\aspire\aspire\src\Components\Aspire.Npgsql\Aspire.Npgsql.csproj (in 1.9 sec).
+2026-04-03T02:45:53.8345184Z   Restored D:\a\aspire\aspire\src\Aspire.TypeSystem\Aspire.TypeSystem.csproj (in 3 ms).
+2026-04-03T02:45:53.8845965Z   Restored D:\a\aspire\aspire\tests\Aspire.Hosting.Tests\Aspire.Hosting.Tests.csproj (in 3.67 sec).
+2026-04-03T02:45:53.9751239Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Yarp\Aspire.Hosting.Yarp.csproj (in 132 ms).
+2026-04-03T02:45:53.9954173Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting\Aspire.Hosting.csproj (in 160 ms).
+2026-04-03T02:45:54.1759074Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Redis\Aspire.Hosting.Redis.csproj (in 150 ms).
+2026-04-03T02:45:54.3498598Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Python\Aspire.Hosting.Python.csproj (in 160 ms).
+2026-04-03T02:45:54.4230285Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Testing\Aspire.Hosting.Testing.csproj (in 514 ms).
+2026-04-03T02:45:54.5124216Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.PostgreSQL\Aspire.Hosting.PostgreSQL.csproj (in 150 ms).
+2026-04-03T02:45:54.5549264Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.JavaScript\Aspire.Hosting.JavaScript.csproj (in 116 ms).
+2026-04-03T02:45:55.0576862Z   Restored D:\a\aspire\aspire\src\Components\Aspire.Npgsql.EntityFrameworkCore.PostgreSQL\Aspire.Npgsql.EntityFrameworkCore.PostgreSQL.csproj (in 1.34 sec).
+2026-04-03T02:45:55.0702708Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Tasks\Aspire.Hosting.Tasks.csproj (in 1.09 sec).
+2026-04-03T02:46:00.1109227Z   Aspire.Hosting.Integration.Analyzers -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Integration.Analyzers\Debug\netstandard2.0\Aspire.Hosting.Integration.Analyzers.dll
+2026-04-03T02:46:14.3936112Z   Aspire.Hosting -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting\Debug\net8.0\Aspire.Hosting.dll
+2026-04-03T02:46:15.6535275Z   Aspire.Hosting.Analyzers -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Analyzers\Debug\netstandard2.0\Aspire.Hosting.Analyzers.dll
+2026-04-03T02:46:16.4063305Z   Aspire.Hosting.Tasks -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Tasks\Debug\net8.0\Aspire.Hosting.Tasks.dll
+2026-04-03T02:46:18.3229503Z   Aspire.Hosting.AppHost -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.AppHost\Debug\net8.0\Aspire.Hosting.AppHost.dll
+2026-04-03T02:46:19.5723814Z   Aspire.Hosting.Testing -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Testing\Debug\net8.0\Aspire.Hosting.Testing.dll
+2026-04-03T02:46:20.7874082Z   Aspire.Hosting.JavaScript -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.JavaScript\Debug\net8.0\Aspire.Hosting.JavaScript.dll
+2026-04-03T02:46:22.8519371Z   Aspire.Hosting.Python -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Python\Debug\net8.0\Aspire.Hosting.Python.dll
+2026-04-03T02:46:23.8078497Z   Aspire.TypeSystem -> D:\a\aspire\aspire\artifacts\bin\Aspire.TypeSystem\Debug\net8.0\Aspire.TypeSystem.dll
+2026-04-03T02:46:24.5636293Z   Aspire.TestUtilities -> D:\a\aspire\aspire\artifacts\bin\Aspire.TestUtilities\Debug\net8.0\Aspire.TestUtilities.dll
+2026-04-03T02:46:24.9376505Z   Aspire.Hosting.Yarp -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Yarp\Debug\net8.0\Aspire.Hosting.Yarp.dll
+2026-04-03T02:46:25.5664252Z   Aspire.Hosting.Azure -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Azure\Debug\net8.0\Aspire.Hosting.Azure.dll
+2026-04-03T02:46:27.4700019Z   TestProject.ServiceA -> D:\a\aspire\aspire\artifacts\bin\TestProject.ServiceA\Debug\net8.0\TestProject.ServiceA.dll
+2026-04-03T02:46:28.5649284Z   Aspire.Hosting.Redis -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Redis\Debug\net8.0\Aspire.Hosting.Redis.dll
+2026-04-03T02:46:28.7486771Z   TestProject.ServiceC -> D:\a\aspire\aspire\artifacts\bin\TestProject.ServiceC\Debug\net8.0\TestProject.ServiceC.dll
+2026-04-03T02:46:29.9021632Z   Aspire.Hosting.PostgreSQL -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.PostgreSQL\Debug\net8.0\Aspire.Hosting.PostgreSQL.dll
+2026-04-03T02:46:31.5738692Z   TestProject.ServiceB -> D:\a\aspire\aspire\artifacts\bin\TestProject.ServiceB\Debug\net8.0\TestProject.ServiceB.dll
+2026-04-03T02:46:31.7653949Z   TestProject.WorkerA -> D:\a\aspire\aspire\artifacts\bin\TestProject.WorkerA\Debug\net8.0\TestProject.WorkerA.dll
+2026-04-03T02:46:31.8113812Z   ConfigurationSchemaGenerator -> D:\a\aspire\aspire\artifacts\bin\ConfigurationSchemaGenerator\Debug\net8.0\ConfigurationSchemaGenerator.dll
+2026-04-03T02:46:32.5538962Z   Aspire.Hosting.Azure.ContainerRegistry -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Azure.ContainerRegistry\Debug\net8.0\Aspire.Hosting.Azure.ContainerRegistry.dll
+2026-04-03T02:46:32.9666093Z   Aspire.Hosting.Azure.OperationalInsights -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Azure.OperationalInsights\Debug\net8.0\Aspire.Hosting.Azure.OperationalInsights.dll
+2026-04-03T02:46:36.3748208Z   Aspire.Npgsql -> D:\a\aspire\aspire\artifacts\bin\Aspire.Npgsql\Debug\net9.0\Aspire.Npgsql.dll
+2026-04-03T02:46:36.7603301Z   Aspire.Components.Common.TestUtilities -> D:\a\aspire\aspire\artifacts\bin\Aspire.Components.Common.TestUtilities\Debug\net8.0\Aspire.Components.Common.TestUtilities.dll
+2026-04-03T02:46:37.7725590Z   Aspire.Hosting.Azure.AppContainers -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Azure.AppContainers\Debug\net8.0\Aspire.Hosting.Azure.AppContainers.dll
+2026-04-03T02:46:38.7134557Z   Aspire.StackExchange.Redis -> D:\a\aspire\aspire\artifacts\bin\Aspire.StackExchange.Redis\Debug\net9.0\Aspire.StackExchange.Redis.dll
+2026-04-03T02:46:39.8262006Z   Aspire.Npgsql.EntityFrameworkCore.PostgreSQL -> D:\a\aspire\aspire\artifacts\bin\Aspire.Npgsql.EntityFrameworkCore.PostgreSQL\Debug\net9.0\Aspire.Npgsql.EntityFrameworkCore.PostgreSQL.dll
+2026-04-03T02:46:41.0358393Z   TestProject.IntegrationServiceA -> D:\a\aspire\aspire\artifacts\bin\TestProject.IntegrationServiceA\Debug\net9.0\TestProject.IntegrationServiceA.dll
+2026-04-03T02:46:42.0323510Z   TestProject.AppHost -> D:\a\aspire\aspire\artifacts\bin\TestProject.AppHost\Debug\net8.0\TestProject.AppHost.dll
+2026-04-03T02:46:53.2299209Z   Aspire.Hosting.Tests -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Tests\Debug\net8.0\Aspire.Hosting.Tests.dll
+2026-04-03T02:46:53.2624745Z 
+2026-04-03T02:46:53.2634830Z Build succeeded.
+2026-04-03T02:46:53.2637349Z     0 Warning(s)
+2026-04-03T02:46:53.2644001Z     0 Error(s)
+2026-04-03T02:46:53.2644209Z 
+2026-04-03T02:46:53.2644507Z Time Elapsed 00:01:31.62
+2026-04-03T02:46:53.5335918Z ##[group]Run # Start heartbeat monitor in background (output goes to console directly)
+2026-04-03T02:46:53.5336616Z [36;1m# Start heartbeat monitor in background (output goes to console directly)[0m
+2026-04-03T02:46:53.5337093Z [36;1m$heartbeatProcess = Start-Process -FilePath ".\dotnet.cmd" `[0m
+2026-04-03T02:46:53.5337756Z [36;1m  -ArgumentList "D:\a\aspire\aspire\tools\scripts\Heartbeat.cs" `[0m
+2026-04-03T02:46:53.5338117Z [36;1m  -NoNewWindow -PassThru[0m
+2026-04-03T02:46:53.5338328Z [36;1m[0m
+2026-04-03T02:46:53.5338469Z [36;1mtry {[0m
+2026-04-03T02:46:53.5338865Z [36;1m  # Ensure UTF-8 encoding for all output on Windows[0m
+2026-04-03T02:46:53.5339237Z [36;1m  [Console]::OutputEncoding = [System.Text.Encoding]::UTF8[0m
+2026-04-03T02:46:53.5339536Z [36;1m  # Run tests[0m
+2026-04-03T02:46:53.5339930Z [36;1m  & .\dotnet.cmd test D:\a\aspire\aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj `[0m
+2026-04-03T02:46:53.5340484Z [36;1m    /p:ContinuousIntegrationBuild=true `[0m
+2026-04-03T02:46:53.5340769Z [36;1m    /p:TrxFileNamePrefix="Hosting-1" `[0m
+2026-04-03T02:46:53.5341076Z [36;1m    -bl:D:\a\aspire\aspire/testresults/test.binlog `[0m
+2026-04-03T02:46:53.5341359Z [36;1m    -tl:false `[0m
+2026-04-03T02:46:53.5341538Z [36;1m    --no-restore `[0m
+2026-04-03T02:46:53.5341730Z [36;1m    --no-build `[0m
+2026-04-03T02:46:53.5341902Z [36;1m    -- `[0m
+2026-04-03T02:46:53.5342076Z [36;1m    --ignore-exit-code 8 `[0m
+2026-04-03T02:46:53.5342290Z [36;1m    --report-trx `[0m
+2026-04-03T02:46:53.5342488Z [36;1m    --crashdump `[0m
+2026-04-03T02:46:53.5342748Z [36;1m    --results-directory D:\a\aspire\aspire/testresults `[0m
+2026-04-03T02:46:53.5343073Z [36;1m    --timeout 20m `[0m
+2026-04-03T02:46:53.5343527Z [36;1m    --filter-not-trait "quarantined=true" --filter-not-trait "outerloop=true" --filter-trait "Partition=1"[0m
+2026-04-03T02:46:53.5344013Z [36;1m  $testExitCode = $LASTEXITCODE[0m
+2026-04-03T02:46:53.5344238Z [36;1m}[0m
+2026-04-03T02:46:53.5344455Z [36;1mfinally {[0m
+2026-04-03T02:46:53.5344635Z [36;1m  # Stop heartbeat monitor[0m
+2026-04-03T02:46:53.5344942Z [36;1m  if ($heartbeatProcess -and !$heartbeatProcess.HasExited) {[0m
+2026-04-03T02:46:53.5345499Z [36;1m    $heartbeatProcess | Stop-Process -Force -ErrorAction SilentlyContinue[0m
+2026-04-03T02:46:53.5345877Z [36;1m  }[0m
+2026-04-03T02:46:53.5346016Z [36;1m}[0m
+2026-04-03T02:46:53.5346157Z [36;1m[0m
+2026-04-03T02:46:53.5346308Z [36;1mif ('false' -ne 'true') {[0m
+2026-04-03T02:46:53.5346528Z [36;1m  exit $testExitCode[0m
+2026-04-03T02:46:53.5346711Z [36;1m}[0m
+2026-04-03T02:46:53.5413600Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-04-03T02:46:53.5413919Z env:
+2026-04-03T02:46:53.5414085Z   DOTNET_ROOT: D:\a\aspire\aspire/.dotnet
+2026-04-03T02:46:53.5414335Z   DOTNET_SCRIPT: .\dotnet.cmd
+2026-04-03T02:46:53.5414536Z   BUILD_SCRIPT: .\build.cmd
+2026-04-03T02:46:53.5414773Z   TEST_RUN_PATH: D:\a\aspire\aspire\run-tests
+2026-04-03T02:46:53.5415389Z   TEST_PROJECT_PATH: D:\a\aspire\aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T02:46:53.5415820Z   TEST_ASSEMBLY_NAME: Aspire.Hosting.Tests
+2026-04-03T02:46:53.5416160Z   ASPIRE__TEST__DCPLOGBASEPATH: D:\a\aspire\aspire/testresults/dcp
+2026-04-03T02:46:53.5416494Z   NUGET_PACKAGES: D:\a\aspire\aspire/.packages
+2026-04-03T02:46:53.5416747Z   PLAYWRIGHT_INSTALLED: false
+2026-04-03T02:46:53.5417018Z   TESTCONTAINERS_HUB_IMAGE_NAME_PREFIX: netaspireci.azurecr.io
+2026-04-03T02:46:53.5417310Z   GITHUB_PR_NUMBER: 
+2026-04-03T02:46:53.5417477Z   GITHUB_PR_HEAD_SHA: 
+2026-04-03T02:46:53.5417647Z   GH_TOKEN: 
+2026-04-03T02:46:53.5417789Z ##[endgroup]
+2026-04-03T02:46:54.3195286Z D:\a\aspire\aspire\.dotnet
+2026-04-03T02:46:54.3355708Z D:\a\aspire\aspire\.dotnet
+2026-04-03T02:46:56.1334895Z   Run tests: 'D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Tests\Debug\net8.0\Aspire.Hosting.Tests.dll' [net8.0|x64]
+2026-04-03T02:46:59.8545649Z   [[32m+0[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_DashboardAuthConfig_PassedToDashboardProcess(tokenEnvVarName: "ASPIRE_DASHBOARD_FRONTEND_BROWSERTOKEN") (3s)
+2026-04-03T02:46:59.8548710Z   
+2026-04-03T02:47:01.9431037Z [2026-04-03T02:47:01.9417671Z] HEARTBEAT | Starting system monitor (interval: 5s)
+2026-04-03T02:47:01.9434235Z [2026-04-03T02:47:01.9429366Z] HEARTBEAT | Platform: Microsoft Windows 10.0.26100
+2026-04-03T02:47:02.8817184Z   [[32m+0[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_DashboardAuthConfig_PassedToDashboardProcess(tokenEnvVarName: "ASPIRE_DASHBOARD_FRONTEND_BROWSERTOKEN") (6s)
+2026-04-03T02:47:02.8824759Z   
+2026-04-03T02:47:03.7423690Z   $ENDPOINTS: {"dashboard-auth-config-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:64221"}]},"dashboard-auth-config-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:64223"}]},"dashboard-auth-config-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:64219"}]},"dashboard-auth-config-workera":{"Endpoints":[]}}
+2026-04-03T02:47:05.9287196Z   [[32m+0[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_DashboardAuthConfig_PassedToDashboardProcess(tokenEnvVarName: "ASPIRE_DASHBOARD_FRONTEND_BROWSERTOKEN") (9s)
+2026-04-03T02:47:05.9702094Z   
+2026-04-03T02:47:08.9312230Z   [[32m+0[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_DashboardAuthConfig_PassedToDashboardProcess(tokenEnvVarName: "ASPIRE_DASHBOARD_FRONTEND_BROWSERTOKEN") (12s)
+2026-04-03T02:47:08.9339565Z   
+2026-04-03T02:47:09.6955570Z [2026-04-03T02:47:01.9433510Z] HEARTBEAT | CPU: 67.0% | Mem: 4.4/16.0 GB (28%) | Disk: C:118.5/149.4GB(79%), D:6.9/150.0GB(5%) | Net: 163 est, 47 listen, 6 tw | Docker: 0 containers | DCP: 10 procs (48.3%/450MB) [dcp(948):3.6%/41MB, dcp(1352):9.7%/58MB, dcp(1556):1.2%/41MB, dcp(2392):3.9%/41MB, dcp(5080):16.9%/64MB, dcp(5800):2.8%/41MB, dcp(6972):3.0%/41MB, dcp(8684):3.5%/41MB, dcp(9472):1.8%/41MB, dcp(10212):1.9%/41MB] | Top: VBCSCompiler (PID: 9012, CPU: 147.7%, Mem: 713.9 MB), dotnet (PID: 1412, CPU: 87.2%, Mem: 189.4 MB), powershell (PID: 4612, CPU: 64.8%, Mem: 82.0 MB), dotnet (PID: 7112, CPU: 60.7%, Mem: 139.9 MB), dotnet (PID: 5552, CPU: 49.7%, Mem: 114.3 MB), dotnet (PID: 2480, CPU: 49.1%, Mem: 117.1 MB), Aspire.Hosting.Tests (PID: 2388, CPU: 43.0%, Mem: 153.9 MB), dotnet (PID: 700, CPU: 39.0%, Mem: 115.6 MB), TestProject.ServiceC (PID: 1288, CPU: 26.0%, Mem: 41.9 MB), dotnet (PID: 9980, CPU: 25.1%, Mem: 140.5 MB)
+2026-04-03T02:47:11.9303586Z   [[32m+0[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_DashboardAuthConfig_PassedToDashboardProcess(tokenEnvVarName: "ASPIRE_DASHBOARD_FRONTEND_BROWSERTOKEN") (15s)
+2026-04-03T02:47:11.9305675Z   
+2026-04-03T02:47:14.1035299Z   $ENDPOINTS: {"dashboard-auth-config-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:64272"}]},"dashboard-auth-config-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:64270"}]},"dashboard-auth-config-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:64278"}]},"dashboard-auth-config-workera":{"Endpoints":[]}}
+2026-04-03T02:47:14.9647192Z   [[32m+1[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_DashboardAuthConfig_PassedToDashboardProcess(tokenEnvVarName: "DOTNET_DASHBOARD_FRONTEND_BROWSERTOKEN") (18s)
+2026-04-03T02:47:15.0220470Z   
+2026-04-03T02:47:17.9779673Z   [[32m+1[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_DashboardAuthConfig_PassedToDashboardProcess(tokenEnvVarName: "DOTNET_DASHBOARD_FRONTEND_BROWSERTOKEN") (21s)
+2026-04-03T02:47:17.9839951Z   
+2026-04-03T02:47:20.3948907Z [2026-04-03T02:47:14.7796488Z] HEARTBEAT | CPU: 100.0% | Mem: 4.8/16.0 GB (30%) | Disk: C:118.5/149.4GB(79%), D:6.9/150.0GB(5%) | Net: 164 est, 51 listen, 4 tw | Docker: 0 containers | DCP: 10 procs (49.5%/462MB) [dcp(3536):4.8%/42MB, dcp(5616):2.8%/41MB, dcp(6116):2.2%/42MB, dcp(6152):1.6%/42MB, dcp(6164):17.9%/72MB, dcp(6428):8.5%/56MB, dcp(7572):2.9%/42MB, dcp(7748):2.0%/41MB, dcp(7904):3.2%/42MB, dcp(8736):3.6%/41MB] | Top: VBCSCompiler (PID: 9012, CPU: 129.3%, Mem: 713.4 MB), powershell (PID: 9672, CPU: 115.7%, Mem: 81.9 MB), dotnet (PID: 4380, CPU: 57.0%, Mem: 119.0 MB), dotnet (PID: 4880, CPU: 53.7%, Mem: 118.3 MB), dotnet (PID: 1412, CPU: 52.0%, Mem: 184.2 MB), Aspire.Hosting.Tests (PID: 2388, CPU: 30.0%, Mem: 166.1 MB), dotnet (PID: 6008, CPU: 29.5%, Mem: 106.4 MB), dcp (PID: 6164, CPU: 17.0%, Mem: 71.5 MB), dotnet (PID: 9980, CPU: 15.5%, Mem: 136.7 MB), dcp (PID: 6428, CPU: 7.9%, Mem: 56.1 MB)
+2026-04-03T02:47:20.9811031Z   [[32m+1[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_DashboardAuthConfig_PassedToDashboardProcess(tokenEnvVarName: "DOTNET_DASHBOARD_FRONTEND_BROWSERTOKEN") (24s)
+2026-04-03T02:47:20.9813280Z   
+2026-04-03T02:47:23.4158891Z   $ENDPOINTS: {"log-stream-options-work-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"log-stream-options-work-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"log-stream-options-work-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"log-stream-options-work-workera":{"Endpoints":[]}}
+2026-04-03T02:47:23.9888891Z   [[32m+2[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.LogStreamOptionsWork (27s)
+2026-04-03T02:47:23.9945779Z   
+2026-04-03T02:47:26.9946638Z   [[32m+2[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.LogStreamOptionsWork (30s)
+2026-04-03T02:47:26.9955113Z   
+2026-04-03T02:47:29.5386167Z [2026-04-03T02:47:25.4160609Z] HEARTBEAT | CPU: 100.0% | Mem: 4.8/16.0 GB (30%) | Disk: C:118.5/149.4GB(79%), D:6.9/150.0GB(5%) | Net: 155 est, 50 listen, 2 tw | Docker: 0 containers | DCP: 2 procs (30.3%/126MB) [dcp(1288):22.5%/65MB, dcp(6676):7.8%/61MB] | Top: powershell (PID: 9172, CPU: 124.6%, Mem: 82.3 MB), VBCSCompiler (PID: 9012, CPU: 116.6%, Mem: 713.5 MB), dotnet (PID: 1412, CPU: 40.2%, Mem: 187.7 MB), Aspire.Hosting.Tests (PID: 2388, CPU: 23.8%, Mem: 167.3 MB), dcp (PID: 1288, CPU: 21.5%, Mem: 65.4 MB), dotnet (PID: 9980, CPU: 13.6%, Mem: 141.4 MB), dcp (PID: 6676, CPU: 7.4%, Mem: 60.7 MB), conhost (PID: 4856, CPU: 5.7%, Mem: 6.9 MB), WmiPrvSE (PID: 5136, CPU: 3.4%, Mem: 22.1 MB), System (PID: 4, CPU: 2.8%, Mem: 0.2 MB)
+2026-04-03T02:47:29.9934350Z   [[32m+2[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.LogStreamOptionsWork (33s)
+2026-04-03T02:47:29.9935127Z   
+2026-04-03T02:47:32.4713093Z   $ENDPOINTS: {"dashboard-allow-anonymous-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:64343"}]},"dashboard-allow-anonymous-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:64340"}]},"dashboard-allow-anonymous-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:64348"}]},"dashboard-allow-anonymous-workera":{"Endpoints":[]}}
+2026-04-03T02:47:33.0286362Z   [[32m+4[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_UnsecuredAllowAnonymous_PassedToDashboardProcess (36s)
+2026-04-03T02:47:33.0500338Z   
+2026-04-03T02:47:36.0348081Z   [[32m+4[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_UnsecuredAllowAnonymous_PassedToDashboardProcess (39s)
+2026-04-03T02:47:36.0349687Z   
+2026-04-03T02:47:38.3336003Z [2026-04-03T02:47:34.5409099Z] HEARTBEAT | CPU: 100.0% | Mem: 4.8/16.0 GB (30%) | Disk: C:118.5/149.4GB(79%), D:6.9/150.0GB(5%) | Net: 154 est, 47 listen, 1 tw | Docker: 0 containers | DCP: 2 procs (27.5%/126MB) [dcp(2280):8.4%/58MB, dcp(7876):19.1%/68MB] | Top: powershell (PID: 840, CPU: 143.5%, Mem: 82.2 MB), VBCSCompiler (PID: 9012, CPU: 106.5%, Mem: 713.2 MB), dotnet (PID: 1412, CPU: 32.5%, Mem: 182.8 MB), Aspire.Hosting.Tests (PID: 2388, CPU: 20.1%, Mem: 167.1 MB), dcp (PID: 7876, CPU: 18.8%, Mem: 67.9 MB), dotnet (PID: 9980, CPU: 11.6%, Mem: 139.1 MB), dcp (PID: 2280, CPU: 8.4%, Mem: 58.1 MB), WmiPrvSE (PID: 5136, CPU: 2.9%, Mem: 21.8 MB), System (PID: 4, CPU: 2.8%, Mem: 0.2 MB), Runner.Worker (PID: 4468, CPU: 2.3%, Mem: 98.2 MB)
+2026-04-03T02:47:39.0311430Z   [[32m+4[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_UnsecuredAllowAnonymous_PassedToDashboardProcess (42s)
+2026-04-03T02:47:39.0313028Z   
+2026-04-03T02:47:40.5484872Z   $ENDPOINTS: {"ports-assigned-after-hook-runs-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:64368"}]},"ports-assigned-after-hook-runs-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:64369"}]},"ports-assigned-after-hook-runs-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:64374"}]},"ports-assigned-after-hook-runs-workera":{"Endpoints":[]}}
+2026-04-03T02:47:42.0701258Z   [[32m+5[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.AllocatedPortsAssignedAfterHookRuns (45s)
+2026-04-03T02:47:42.1114794Z   
+2026-04-03T02:47:45.0595493Z   [[32m+5[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.AllocatedPortsAssignedAfterHookRuns (48s)
+2026-04-03T02:47:45.0596839Z   
+2026-04-03T02:47:46.8810162Z [2026-04-03T02:47:43.3516966Z] HEARTBEAT | CPU: 100.0% | Mem: 4.3/16.0 GB (27%) | Disk: C:118.5/149.4GB(79%), D:6.9/150.0GB(5%) | Net: 148 est, 45 listen, 2 tw | Docker: 0 containers | DCP: 1 procs (73.5%/31MB) [dcp(8768):73.5%/31MB] | Top: powershell (PID: 8420, CPU: 132.4%, Mem: 82.1 MB), VBCSCompiler (PID: 9012, CPU: 98.4%, Mem: 649.1 MB), dcp (PID: 8768, CPU: 86.7%, Mem: 33.9 MB), dotnet (PID: 1412, CPU: 28.1%, Mem: 185.7 MB), Aspire.Hosting.Tests (PID: 2388, CPU: 18.2%, Mem: 175.5 MB), dotnet (PID: 9980, CPU: 10.0%, Mem: 140.5 MB), conhost (PID: 6428, CPU: 6.8%, Mem: 11.3 MB), conhost (PID: 7128, CPU: 4.8%, Mem: 6.9 MB), System (PID: 4, CPU: 2.8%, Mem: 0.2 MB), WmiPrvSE (PID: 5136, CPU: 2.6%, Mem: 21.7 MB)
+2026-04-03T02:47:48.0583462Z   [[32m+8[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ProxylessEndpointWithoutPortThrows (51s)
+2026-04-03T02:47:48.0584284Z   
+2026-04-03T02:47:49.9333999Z   $ENDPOINTS: {"before-start-event-explicit-start-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"before-start-event-explicit-start-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"before-start-event-explicit-start-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"before-start-event-explicit-start-workera":{"Endpoints":[]}}
+2026-04-03T02:47:51.0752822Z   [[32m+9[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.BeforeResourceStartedEvent_NotFiredForExplicitStartOnInitialCreation (54s)
+2026-04-03T02:47:51.0754374Z   
+2026-04-03T02:47:54.0678902Z   [[32m+10[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.BeforeResourceStartedEvent_FiredForNormalResourcesOnInitialStartup (57s)
+2026-04-03T02:47:54.0680442Z   
+2026-04-03T02:47:54.7118629Z   $ENDPOINTS: {"before-start-event-normal-resource-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"before-start-event-normal-resource-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"before-start-event-normal-resource-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"before-start-event-normal-resource-workera":{"Endpoints":[]}}
+2026-04-03T02:47:54.8966390Z [2026-04-03T02:47:51.8811828Z] HEARTBEAT | CPU: 39.0% | Mem: 4.3/16.0 GB (27%) | Disk: C:118.5/149.4GB(79%), D:6.9/150.0GB(5%) | Net: 148 est, 45 listen, 2 tw | Docker: 0 containers | DCP: 1 procs (99.4%/35MB) [dcp(8976):99.4%/35MB] | Top: powershell (PID: 9924, CPU: 135.7%, Mem: 82.2 MB), dcp (PID: 8976, CPU: 97.0%, Mem: 54.7 MB), VBCSCompiler (PID: 9012, CPU: 91.7%, Mem: 649.1 MB), dcp (PID: 808, CPU: 85.2%, Mem: 35.2 MB), dotnet (PID: 1412, CPU: 25.2%, Mem: 187.1 MB), conhost (PID: 6720, CPU: 22.3%, Mem: 11.3 MB), Aspire.Hosting.Tests (PID: 2388, CPU: 16.8%, Mem: 177.3 MB), dotnet (PID: 9980, CPU: 9.9%, Mem: 142.7 MB), System (PID: 4, CPU: 2.8%, Mem: 0.2 MB), WmiPrvSE (PID: 5136, CPU: 2.3%, Mem: 21.6 MB)
+2026-04-03T02:47:57.0685509Z   [[32m+11[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ExplicitStart_StartExecutable (1m 00s)
+2026-04-03T02:47:57.0686778Z   
+2026-04-03T02:47:58.0534183Z   $ENDPOINTS: {"explicit-start-executable-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"explicit-start-executable-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"explicit-start-executable-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"explicit-start-executable-workera":{"Endpoints":[]}}
+2026-04-03T02:48:00.1039994Z   [[32m+11[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ExplicitStart_StartExecutable (1m 03s)
+2026-04-03T02:48:00.1081712Z   
+2026-04-03T02:48:03.0881715Z   [[32m+11[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ExplicitStart_StartExecutable (1m 06s)
+2026-04-03T02:48:03.0883038Z   
+2026-04-03T02:48:03.2485671Z [2026-04-03T02:47:59.9083053Z] HEARTBEAT | CPU: 64.0% | Mem: 4.6/16.0 GB (29%) | Disk: C:118.5/149.4GB(79%), D:6.9/150.0GB(5%) | Net: 91 est, 58 listen, 3 tw | Docker: 0 containers | DCP: 5 procs (46.5%/241MB) [dcp(1672):5.2%/42MB, dcp(2268):4.2%/42MB, dcp(7892):5.4%/42MB, dcp(9072):23.7%/58MB, dcp(9884):8.0%/57MB] | Top: powershell (PID: 9960, CPU: 154.1%, Mem: 82.2 MB), VBCSCompiler (PID: 9012, CPU: 85.7%, Mem: 649.0 MB), dotnet (PID: 9300, CPU: 62.2%, Mem: 114.7 MB), dotnet (PID: 7952, CPU: 54.0%, Mem: 111.3 MB), dotnet (PID: 4604, CPU: 31.4%, Mem: 104.1 MB), dcp (PID: 9072, CPU: 23.5%, Mem: 58.6 MB), dotnet (PID: 1412, CPU: 22.3%, Mem: 184.5 MB), Aspire.Hosting.Tests (PID: 2388, CPU: 15.4%, Mem: 182.6 MB), TestProject.ServiceB (PID: 2596, CPU: 9.2%, Mem: 40.8 MB), dotnet (PID: 9980, CPU: 8.9%, Mem: 140.8 MB)
+2026-04-03T02:48:05.5838602Z   $ENDPOINTS: {"executable-start-stop-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"executable-start-stop-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"executable-start-stop-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"executable-start-stop-workera":{"Endpoints":[]}}
+2026-04-03T02:48:06.1307159Z   [[32m+12[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyExecutableStopStartWorks (1m 09s)
+2026-04-03T02:48:06.1344930Z   
+2026-04-03T02:48:09.1141715Z   [[32m+12[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyExecutableStopStartWorks (1m 12s)
+2026-04-03T02:48:09.1158486Z   
+2026-04-03T02:48:12.0789158Z [2026-04-03T02:48:08.2568264Z] HEARTBEAT | CPU: 66.0% | Mem: 4.6/16.0 GB (29%) | Disk: C:118.5/149.4GB(79%), D:6.9/150.0GB(5%) | Net: 35 est, 50 listen, 4 tw | Docker: 0 containers | DCP: 2 procs (23.5%/130MB) [dcp(6136):16.2%/68MB, dcp(7896):7.3%/61MB] | Top: powershell (PID: 8880, CPU: 132.8%, Mem: 81.9 MB), VBCSCompiler (PID: 9012, CPU: 80.2%, Mem: 423.6 MB), dotnet (PID: 1412, CPU: 19.8%, Mem: 184.7 MB), dcp (PID: 6136, CPU: 15.4%, Mem: 68.0 MB), Aspire.Hosting.Tests (PID: 2388, CPU: 14.3%, Mem: 187.7 MB), dotnet (PID: 9980, CPU: 8.0%, Mem: 138.7 MB), dcp (PID: 7896, CPU: 7.0%, Mem: 61.4 MB), conhost (PID: 8668, CPU: 5.6%, Mem: 6.9 MB), System (PID: 4, CPU: 2.8%, Mem: 0.2 MB), Runner.Worker (PID: 4468, CPU: 2.0%, Mem: 87.2 MB)
+2026-04-03T02:48:12.1126947Z   [[32m+12[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyExecutableStopStartWorks (1m 15s)
+2026-04-03T02:48:12.1128440Z   
+2026-04-03T02:48:15.1232487Z   [[32m+18[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.BeforeResourceStartedEvent_FiredWhenExplicitStartResourceIsManuallyStarted (1m 18s)
+2026-04-03T02:48:15.1254833Z   
+2026-04-03T02:48:15.3787724Z   $ENDPOINTS: {"before-start-event-manual-start-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"before-start-event-manual-start-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"before-start-event-manual-start-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"before-start-event-manual-start-workera":{"Endpoints":[]}}
+2026-04-03T02:48:18.1624321Z   [[32m+18[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.BeforeResourceStartedEvent_FiredWhenExplicitStartResourceIsManuallyStarted (1m 21s)
+2026-04-03T02:48:18.1767759Z   
+2026-04-03T02:48:21.1753771Z   [[32m+18[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.BeforeResourceStartedEvent_FiredWhenExplicitStartResourceIsManuallyStarted (1m 24s)
+2026-04-03T02:48:21.1755596Z   
+2026-04-03T02:48:21.2206057Z [2026-04-03T02:48:17.1132570Z] HEARTBEAT | CPU: 100.0% | Mem: 4.5/16.0 GB (28%) | Disk: C:118.5/149.4GB(79%), D:6.9/150.0GB(5%) | Net: 23 est, 46 listen, 3 tw | Docker: 0 containers | DCP: 2 procs (23.3%/121MB) [dcp(7012):17.1%/65MB, dcp(8704):6.2%/56MB] | Top: powershell (PID: 3656, CPU: 154.4%, Mem: 82.1 MB), VBCSCompiler (PID: 9012, CPU: 75.1%, Mem: 421.7 MB), dotnet (PID: 1412, CPU: 18.2%, Mem: 186.3 MB), dcp (PID: 7012, CPU: 16.9%, Mem: 67.3 MB), Aspire.Hosting.Tests (PID: 2388, CPU: 13.2%, Mem: 196.1 MB), dotnet (PID: 9980, CPU: 7.7%, Mem: 140.9 MB), dcp (PID: 8704, CPU: 6.4%, Mem: 57.0 MB), conhost (PID: 8896, CPU: 5.2%, Mem: 6.9 MB), System (PID: 4, CPU: 2.8%, Mem: 0.2 MB), Runner.Worker (PID: 4468, CPU: 1.9%, Mem: 84.0 MB)
+2026-04-03T02:48:23.1584239Z   $ENDPOINTS: {"dashboard-urls-display-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:64557"}]},"dashboard-urls-display-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:64559"}]},"dashboard-urls-display-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:64566"}]},"dashboard-urls-display-workera":{"Endpoints":[]}}
+2026-04-03T02:48:24.2233100Z   [[32m+20[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_DashboardUrls_DisplayPropertiesSet (1m 27s)
+2026-04-03T02:48:24.2642529Z   
+2026-04-03T02:48:27.2209408Z   [[32m+20[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_DashboardUrls_DisplayPropertiesSet (1m 30s)
+2026-04-03T02:48:27.2210388Z   
+2026-04-03T02:48:27.6880061Z   Passed! - Failed: 0, Passed: 21, Skipped: 0, Total: 21, Duration: 1m 30s 834ms - Aspire.Hosting.Tests.dll (net8.0|x64)
+2026-04-03T02:48:27.7782072Z   
+2026-04-03T02:48:27.7789926Z   [32mTest run summary: Passed![90m - [mD:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Tests\Debug\net8.0\Aspire.Hosting.Tests.dll (net8.0|x64)
+2026-04-03T02:48:27.7791239Z   [m  total: 21
+2026-04-03T02:48:27.7791553Z     failed: 0
+2026-04-03T02:48:27.7791986Z   [32m  succeeded: 21
+2026-04-03T02:48:27.7792354Z   [m  skipped: 0
+2026-04-03T02:48:27.7796895Z     duration: 1m 30s 943ms
+2026-04-03T02:48:27.9196180Z   Tests succeeded: 'D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Tests\Debug\net8.0\Aspire.Hosting.Tests.dll' [net8.0|x64]
+2026-04-03T02:48:29.1479952Z [2026-04-03T02:48:26.2198358Z] HEARTBEAT | CPU: 11.0% | Mem: 3.9/16.0 GB (24%) | Disk: C:118.5/149.4GB(79%), D:6.9/150.0GB(5%) | Net: 13 est, 45 listen, 7 tw | Docker: 0 containers | DCP: none | Top: powershell (PID: 1424, CPU: 125.7%, Mem: 81.9 MB), VBCSCompiler (PID: 9012, CPU: 71.2%, Mem: 421.3 MB), dotnet (PID: 1412, CPU: 17.1%, Mem: 187.0 MB), conhost (PID: 8020, CPU: 5.5%, Mem: 6.9 MB), System (PID: 4, CPU: 2.9%, Mem: 0.2 MB), Runner.Worker (PID: 4468, CPU: 1.9%, Mem: 83.3 MB), svchost (PID: 10044, CPU: 1.8%, Mem: 17.6 MB), WmiPrvSE (PID: 5136, CPU: 1.7%, Mem: 21.8 MB), Heartbeat (PID: 2852, CPU: 1.1%, Mem: 32.0 MB), MsMpEng (PID: 9940, CPU: 0.7%, Mem: 78.6 MB)
+2026-04-03T02:48:33.0974290Z ##[group]Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f
+2026-04-03T02:48:33.0974736Z with:
+2026-04-03T02:48:33.0975395Z   name: logs-Hosting-1-windows-latest
+2026-04-03T02:48:33.0975960Z   path: **/*.binlog
+testresults/**
+artifacts/bin/Aspire.Templates.Tests/Debug/net8.0/logs/**
+artifacts/log/test-logs/**
+
+2026-04-03T02:48:33.0976500Z   if-no-files-found: warn
+2026-04-03T02:48:33.0976704Z   compression-level: 6
+2026-04-03T02:48:33.0976880Z   overwrite: false
+2026-04-03T02:48:33.0977059Z   include-hidden-files: false
+2026-04-03T02:48:33.0977252Z   archive: true
+2026-04-03T02:48:33.0977403Z env:
+2026-04-03T02:48:33.0977556Z   DOTNET_ROOT: D:\a\aspire\aspire/.dotnet
+2026-04-03T02:48:33.0977795Z   DOTNET_SCRIPT: .\dotnet.cmd
+2026-04-03T02:48:33.0977987Z   BUILD_SCRIPT: .\build.cmd
+2026-04-03T02:48:33.0978201Z   TEST_RUN_PATH: D:\a\aspire\aspire\run-tests
+2026-04-03T02:48:33.0978654Z   TEST_PROJECT_PATH: D:\a\aspire\aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T02:48:33.0979078Z   TEST_ASSEMBLY_NAME: Aspire.Hosting.Tests
+2026-04-03T02:48:33.0979309Z ##[endgroup]
+2026-04-03T02:48:35.8570397Z With the provided path, there will be 247 files uploaded
+2026-04-03T02:48:35.8577242Z Artifact name is valid!
+2026-04-03T02:48:35.8578795Z Root directory input is valid!
+2026-04-03T02:48:35.9389045Z Uploading artifact: logs-Hosting-1-windows-latest.zip
+2026-04-03T02:48:35.9440841Z Beginning upload of artifact content to blob storage
+2026-04-03T02:48:36.8104417Z Uploaded bytes 6275246
+2026-04-03T02:48:36.8275760Z Finished uploading artifact content to blob storage!
+2026-04-03T02:48:36.8277615Z SHA256 digest of uploaded artifact is 79745c45be9e1138677428130ca972669fa8831cf9de24175f0b660ec6c892ce
+2026-04-03T02:48:36.8278477Z Finalizing artifact upload
+2026-04-03T02:48:36.9198720Z Artifact logs-Hosting-1-windows-latest successfully finalized. Artifact ID 6254078484
+2026-04-03T02:48:36.9200533Z Artifact logs-Hosting-1-windows-latest has been successfully uploaded! Final size is 6275246 bytes. Artifact ID is 6254078484
+2026-04-03T02:48:36.9208856Z Artifact download URL: https://github.com/microsoft/aspire/actions/runs/23931367817/artifacts/6254078484
+2026-04-03T02:48:36.9623152Z ##[group]Run mkdir -p cli-e2e-recordings
+2026-04-03T02:48:36.9623956Z [36;1mmkdir -p cli-e2e-recordings[0m
+2026-04-03T02:48:36.9624654Z [36;1mfind testresults -name "*.cast" -exec cp {} cli-e2e-recordings/ \; 2>/dev/null || true[0m
+2026-04-03T02:48:36.9625460Z [36;1mif [ -n "$(ls -A cli-e2e-recordings 2>/dev/null)" ]; then[0m
+2026-04-03T02:48:36.9626274Z [36;1m  echo "Found recordings:"[0m
+2026-04-03T02:48:36.9626665Z [36;1m  ls -la cli-e2e-recordings/[0m
+2026-04-03T02:48:36.9627028Z [36;1mfi[0m
+2026-04-03T02:48:36.9647866Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-04-03T02:48:36.9648485Z env:
+2026-04-03T02:48:36.9648794Z   DOTNET_ROOT: D:\a\aspire\aspire/.dotnet
+2026-04-03T02:48:36.9649213Z   DOTNET_SCRIPT: .\dotnet.cmd
+2026-04-03T02:48:36.9649578Z   BUILD_SCRIPT: .\build.cmd
+2026-04-03T02:48:36.9649942Z   TEST_RUN_PATH: D:\a\aspire\aspire\run-tests
+2026-04-03T02:48:36.9650749Z   TEST_PROJECT_PATH: D:\a\aspire\aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T02:48:36.9651575Z   TEST_ASSEMBLY_NAME: Aspire.Hosting.Tests
+2026-04-03T02:48:36.9652017Z ##[endgroup]
+2026-04-03T02:48:37.2011783Z ##[group]Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f
+2026-04-03T02:48:37.2012489Z with:
+2026-04-03T02:48:37.2012759Z   name: cli-e2e-recordings-Hosting-1
+2026-04-03T02:48:37.2013115Z   path: cli-e2e-recordings/*.cast
+2026-04-03T02:48:37.2013511Z   if-no-files-found: ignore
+2026-04-03T02:48:37.2013823Z   compression-level: 6
+2026-04-03T02:48:37.2014110Z   overwrite: false
+2026-04-03T02:48:37.2014388Z   include-hidden-files: false
+2026-04-03T02:48:37.2014692Z   archive: true
+2026-04-03T02:48:37.2014921Z env:
+2026-04-03T02:48:37.2015164Z   DOTNET_ROOT: D:\a\aspire\aspire/.dotnet
+2026-04-03T02:48:37.2015539Z   DOTNET_SCRIPT: .\dotnet.cmd
+2026-04-03T02:48:37.2015905Z   BUILD_SCRIPT: .\build.cmd
+2026-04-03T02:48:37.2016272Z   TEST_RUN_PATH: D:\a\aspire\aspire\run-tests
+2026-04-03T02:48:37.2017003Z   TEST_PROJECT_PATH: D:\a\aspire\aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T02:48:37.2017866Z   TEST_ASSEMBLY_NAME: Aspire.Hosting.Tests
+2026-04-03T02:48:37.2018285Z ##[endgroup]
+2026-04-03T02:48:37.3762006Z No files were found with the provided path: cli-e2e-recordings/*.cast. No artifacts will be uploaded.
+2026-04-03T02:48:37.4046383Z ##[group]Run if (Test-Path "D:\a\aspire\aspire/testresults") {
+2026-04-03T02:48:37.4046876Z [36;1mif (Test-Path "D:\a\aspire\aspire/testresults") {[0m
+2026-04-03T02:48:37.4047866Z [36;1m  & .\dotnet.cmd run --project "D:\a\aspire\aspire/tools/GenerateTestSummary/GenerateTestSummary.csproj" -- "D:\a\aspire\aspire/testresults" -u "https://github.com/microsoft/aspire/actions/runs/23931367817/artifacts/6254078484"[0m
+2026-04-03T02:48:37.4048774Z [36;1m}[0m
+2026-04-03T02:48:37.4119069Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-04-03T02:48:37.4119382Z env:
+2026-04-03T02:48:37.4119546Z   DOTNET_ROOT: D:\a\aspire\aspire/.dotnet
+2026-04-03T02:48:37.4119791Z   DOTNET_SCRIPT: .\dotnet.cmd
+2026-04-03T02:48:37.4120061Z   BUILD_SCRIPT: .\build.cmd
+2026-04-03T02:48:37.4120283Z   TEST_RUN_PATH: D:\a\aspire\aspire\run-tests
+2026-04-03T02:48:37.4120714Z   TEST_PROJECT_PATH: D:\a\aspire\aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T02:48:37.4121562Z   TEST_ASSEMBLY_NAME: Aspire.Hosting.Tests
+2026-04-03T02:48:37.4121806Z ##[endgroup]
+2026-04-03T02:48:38.0854859Z D:\a\aspire\aspire\.dotnet
+2026-04-03T02:48:43.5225284Z No failed tests in D:\a\aspire\aspire/testresults\Hosting-1_net8.0_20260403024655.trx
+2026-04-03T02:48:43.5225779Z No test results found.
+2026-04-03T02:48:43.6606489Z Post job cleanup.
+2026-04-03T02:48:43.9635051Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-04-03T02:48:44.0761386Z git version 2.53.0.windows.2
+2026-04-03T02:48:44.0852702Z Temporarily overriding HOME='D:\a\_temp\93ce2ee6-d55f-409c-a370-6303e89db50c' before making global git config changes
+2026-04-03T02:48:44.0853820Z Adding repository directory to the temporary git global config as a safe directory
+2026-04-03T02:48:44.0866518Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\aspire\aspire
+2026-04-03T02:48:44.1426778Z Removing SSH command configuration
+2026-04-03T02:48:44.1444901Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-04-03T02:48:44.1891757Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-04-03T02:48:44.8878515Z Removing HTTP extra header
+2026-04-03T02:48:44.8888412Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-04-03T02:48:44.9273123Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-04-03T02:48:45.5142661Z Removing includeIf entries pointing to credentials config files
+2026-04-03T02:48:45.5155564Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-04-03T02:48:45.5422607Z includeif.gitdir:D:/a/aspire/aspire/.git.path
+2026-04-03T02:48:45.5423059Z includeif.gitdir:D:/a/aspire/aspire/.git/worktrees/*.path
+2026-04-03T02:48:45.5423460Z includeif.gitdir:/github/workspace/.git.path
+2026-04-03T02:48:45.5423870Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-04-03T02:48:45.5465366Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/aspire/aspire/.git.path
+2026-04-03T02:48:45.5732638Z D:\a\_temp\git-credentials-c192796b-1a4f-48f8-964f-5d1a38089156.config
+2026-04-03T02:48:45.5778708Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/aspire/aspire/.git.path D:\a\_temp\git-credentials-c192796b-1a4f-48f8-964f-5d1a38089156.config
+2026-04-03T02:48:45.6088847Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/aspire/aspire/.git/worktrees/*.path
+2026-04-03T02:48:45.6354798Z D:\a\_temp\git-credentials-c192796b-1a4f-48f8-964f-5d1a38089156.config
+2026-04-03T02:48:45.6396175Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/aspire/aspire/.git/worktrees/*.path D:\a\_temp\git-credentials-c192796b-1a4f-48f8-964f-5d1a38089156.config
+2026-04-03T02:48:45.6704491Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-04-03T02:48:45.6971248Z /github/runner_temp/git-credentials-c192796b-1a4f-48f8-964f-5d1a38089156.config
+2026-04-03T02:48:45.7014546Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-c192796b-1a4f-48f8-964f-5d1a38089156.config
+2026-04-03T02:48:45.7326418Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-04-03T02:48:45.7593691Z /github/runner_temp/git-credentials-c192796b-1a4f-48f8-964f-5d1a38089156.config
+2026-04-03T02:48:45.7637495Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-c192796b-1a4f-48f8-964f-5d1a38089156.config
+2026-04-03T02:48:45.7956929Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-04-03T02:48:46.3489772Z Removing credentials config 'D:\a\_temp\git-credentials-c192796b-1a4f-48f8-964f-5d1a38089156.config'
+2026-04-03T02:48:46.3688910Z Cleaning up orphan processes
+2026-04-03T02:48:46.3890211Z Terminate orphan process: pid (9012) (VBCSCompiler)
+2026-04-03T02:48:46.3980124Z Terminate orphan process: pid (6616) (conhost)
+2026-04-03T02:48:46.4116138Z Terminate orphan process: pid (1412) (dotnet)

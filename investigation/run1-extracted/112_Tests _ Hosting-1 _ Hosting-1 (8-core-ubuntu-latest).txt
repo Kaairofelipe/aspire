@@ -1,0 +1,980 @@
+﻿2026-04-03T00:56:13.5907408Z Current runner version: '2.333.1'
+2026-04-03T00:56:13.5931488Z ##[group]Runner Image Provisioner
+2026-04-03T00:56:13.5932266Z Hosted Compute Agent
+2026-04-03T00:56:13.5932797Z Version: 20260128.488
+2026-04-03T00:56:13.5933447Z Commit: 0e03e14a174c3a5b9a3b3d85fea63f7ad4264d95
+2026-04-03T00:56:13.5934149Z Build Date: 2026-01-28T01:23:38Z
+2026-04-03T00:56:13.5934755Z Worker ID: unknown
+2026-04-03T00:56:13.5935302Z Azure Region: unknown
+2026-04-03T00:56:13.5935830Z ##[endgroup]
+2026-04-03T00:56:13.5937166Z ##[group]Operating System
+2026-04-03T00:56:13.5937837Z Ubuntu
+2026-04-03T00:56:13.5938280Z 24.04.4
+2026-04-03T00:56:13.5938761Z LTS
+2026-04-03T00:56:13.5939209Z ##[endgroup]
+2026-04-03T00:56:13.5939715Z ##[group]Runner Image
+2026-04-03T00:56:13.5940428Z Image: ubuntu-24.04
+2026-04-03T00:56:13.5941006Z Version: 20260323.65.1
+2026-04-03T00:56:13.5942010Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20260323.65/images/ubuntu/Ubuntu2404-Readme.md
+2026-04-03T00:56:13.5943503Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20260323.65
+2026-04-03T00:56:13.5944628Z ##[endgroup]
+2026-04-03T00:56:13.5945679Z ##[group]GITHUB_TOKEN Permissions
+2026-04-03T00:56:13.5947529Z Contents: read
+2026-04-03T00:56:13.5948119Z Metadata: read
+2026-04-03T00:56:13.5948563Z Packages: read
+2026-04-03T00:56:13.5949147Z ##[endgroup]
+2026-04-03T00:56:13.5951338Z Secret source: Actions
+2026-04-03T00:56:13.5952017Z Prepare workflow directory
+2026-04-03T00:56:13.6489723Z Prepare all required actions
+2026-04-03T00:56:13.6527357Z Getting action download info
+2026-04-03T00:56:14.0859189Z Download action repository 'actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd' (SHA:de0fac2e4500dabe0009e67214ff5f5447ce83dd)
+2026-04-03T00:56:14.6174371Z Download action repository 'actions/setup-dotnet@c2fa09f4bde5ebb9d1777cf28262a3eb3db3ced7' (SHA:c2fa09f4bde5ebb9d1777cf28262a3eb3db3ced7)
+2026-04-03T00:56:15.6667398Z Download action repository 'actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c' (SHA:3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c)
+2026-04-03T00:56:16.6579641Z Download action repository 'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f' (SHA:bbbca2ddaa5d8feaa63e36b76fdaad77386f024f)
+2026-04-03T00:56:16.9073021Z Uses: microsoft/aspire/.github/workflows/run-tests.yml@refs/heads/main (535fad97608d88152d54e71ffc9e64a5492d0b24)
+2026-04-03T00:56:16.9077349Z ##[group] Inputs
+2026-04-03T00:56:16.9077664Z   testShortName: Hosting-1
+2026-04-03T00:56:16.9078065Z   testProjectPath: tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T00:56:16.9078500Z   testSessionTimeout: 20m
+2026-04-03T00:56:16.9078758Z   testHangTimeout: 10m
+2026-04-03T00:56:16.9079327Z   extraTestArgs: --filter-not-trait "quarantined=true" --filter-not-trait "outerloop=true" --filter-trait "Partition=1"
+2026-04-03T00:56:16.9079892Z   versionOverrideArg: 
+2026-04-03T00:56:16.9080770Z   requiresNugets: false
+2026-04-03T00:56:16.9081045Z   requiresTestSdk: false
+2026-04-03T00:56:16.9081332Z   requiresCliArchive: false
+2026-04-03T00:56:16.9081636Z   enablePlaywrightInstall: false
+2026-04-03T00:56:16.9081919Z   os: 8-core-ubuntu-latest
+2026-04-03T00:56:16.9082180Z   ignoreTestFailures: false
+2026-04-03T00:56:16.9082440Z ##[endgroup]
+2026-04-03T00:56:16.9082772Z Complete job name: Tests / Hosting-1 / Hosting-1 (8-core-ubuntu-latest)
+2026-04-03T00:56:16.9694521Z ##[group]Run if ([string]::IsNullOrEmpty("Hosting-1")) {
+2026-04-03T00:56:16.9695164Z [36;1mif ([string]::IsNullOrEmpty("Hosting-1")) {[0m
+2026-04-03T00:56:16.9695739Z [36;1m  Write-Error "Error: testShortName is required."[0m
+2026-04-03T00:56:16.9696180Z [36;1m  exit 1[0m
+2026-04-03T00:56:16.9696490Z [36;1m}[0m
+2026-04-03T00:56:16.9732369Z shell: /usr/bin/pwsh -command ". '{0}'"
+2026-04-03T00:56:16.9733046Z env:
+2026-04-03T00:56:16.9733675Z   DOTNET_ROOT: /home/runner/work/aspire/aspire/.dotnet
+2026-04-03T00:56:16.9734091Z ##[endgroup]
+2026-04-03T00:56:21.9856694Z ##[group]Run echo "DOTNET_SCRIPT=./dotnet.sh" >> $GITHUB_ENV
+2026-04-03T00:56:21.9857414Z [36;1mecho "DOTNET_SCRIPT=./dotnet.sh" >> $GITHUB_ENV[0m
+2026-04-03T00:56:21.9857778Z [36;1mecho "BUILD_SCRIPT=./build.sh" >> $GITHUB_ENV[0m
+2026-04-03T00:56:21.9858223Z [36;1mecho "TEST_RUN_PATH=/home/runner/work/aspire/aspire/run-tests" >> $GITHUB_ENV[0m
+2026-04-03T00:56:21.9858742Z [36;1mecho /home/runner/work/aspire/aspire/.dotnet >> $GITHUB_PATH[0m
+2026-04-03T00:56:21.9884974Z shell: /usr/bin/bash -e {0}
+2026-04-03T00:56:21.9885222Z env:
+2026-04-03T00:56:21.9885458Z   DOTNET_ROOT: /home/runner/work/aspire/aspire/.dotnet
+2026-04-03T00:56:21.9885752Z ##[endgroup]
+2026-04-03T00:56:22.0054473Z ##[group]Run actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+2026-04-03T00:56:22.0054870Z with:
+2026-04-03T00:56:22.0055061Z   repository: microsoft/aspire
+2026-04-03T00:56:22.0055416Z   token: ***
+2026-04-03T00:56:22.0055601Z   ssh-strict: true
+2026-04-03T00:56:22.0055790Z   ssh-user: git
+2026-04-03T00:56:22.0056004Z   persist-credentials: true
+2026-04-03T00:56:22.0056217Z   clean: true
+2026-04-03T00:56:22.0056428Z   sparse-checkout-cone-mode: true
+2026-04-03T00:56:22.0056670Z   fetch-depth: 1
+2026-04-03T00:56:22.0056863Z   fetch-tags: false
+2026-04-03T00:56:22.0057053Z   show-progress: true
+2026-04-03T00:56:22.0057234Z   lfs: false
+2026-04-03T00:56:22.0057403Z   submodules: false
+2026-04-03T00:56:22.0057588Z   set-safe-directory: true
+2026-04-03T00:56:22.0057791Z env:
+2026-04-03T00:56:22.0058002Z   DOTNET_ROOT: /home/runner/work/aspire/aspire/.dotnet
+2026-04-03T00:56:22.0058298Z   DOTNET_SCRIPT: ./dotnet.sh
+2026-04-03T00:56:22.0058509Z   BUILD_SCRIPT: ./build.sh
+2026-04-03T00:56:22.0058804Z   TEST_RUN_PATH: /home/runner/work/aspire/aspire/run-tests
+2026-04-03T00:56:22.0059098Z ##[endgroup]
+2026-04-03T00:56:22.0919614Z Syncing repository: microsoft/aspire
+2026-04-03T00:56:22.0921130Z ##[group]Getting Git version info
+2026-04-03T00:56:22.0921532Z Working directory is '/home/runner/work/aspire/aspire'
+2026-04-03T00:56:22.0922228Z [command]/usr/bin/git version
+2026-04-03T00:56:22.1469268Z git version 2.53.0
+2026-04-03T00:56:22.1524330Z ##[endgroup]
+2026-04-03T00:56:22.1539086Z Temporarily overriding HOME='/home/runner/work/_temp/d6b60cbb-73c2-4a3e-a24e-eee10630ec1e' before making global git config changes
+2026-04-03T00:56:22.1540598Z Adding repository directory to the temporary git global config as a safe directory
+2026-04-03T00:56:22.1544403Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/aspire/aspire
+2026-04-03T00:56:22.1577505Z Deleting the contents of '/home/runner/work/aspire/aspire'
+2026-04-03T00:56:22.1581302Z ##[group]Initializing the repository
+2026-04-03T00:56:22.1585019Z [command]/usr/bin/git init /home/runner/work/aspire/aspire
+2026-04-03T00:56:22.1861339Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-04-03T00:56:22.1862208Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-04-03T00:56:22.1862860Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-04-03T00:56:22.1863535Z hint: call:
+2026-04-03T00:56:22.1863898Z hint:
+2026-04-03T00:56:22.1864450Z hint: 	git config --global init.defaultBranch <name>
+2026-04-03T00:56:22.1864926Z hint:
+2026-04-03T00:56:22.1865290Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-04-03T00:56:22.1865955Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-04-03T00:56:22.1866454Z hint:
+2026-04-03T00:56:22.1866847Z hint: 	git branch -m <name>
+2026-04-03T00:56:22.1867238Z hint:
+2026-04-03T00:56:22.1867655Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-04-03T00:56:22.1868325Z Initialized empty Git repository in /home/runner/work/aspire/aspire/.git/
+2026-04-03T00:56:22.1871273Z [command]/usr/bin/git remote add origin https://github.com/microsoft/aspire
+2026-04-03T00:56:22.1901546Z ##[endgroup]
+2026-04-03T00:56:22.1901944Z ##[group]Disabling automatic garbage collection
+2026-04-03T00:56:22.1904647Z [command]/usr/bin/git config --local gc.auto 0
+2026-04-03T00:56:22.1930804Z ##[endgroup]
+2026-04-03T00:56:22.1931151Z ##[group]Setting up auth
+2026-04-03T00:56:22.1932037Z Removing SSH command configuration
+2026-04-03T00:56:22.1937247Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-04-03T00:56:22.1965457Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-04-03T00:56:22.3009439Z Removing HTTP extra header
+2026-04-03T00:56:22.3016695Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-04-03T00:56:22.3052592Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-04-03T00:56:22.3268859Z Removing includeIf entries pointing to credentials config files
+2026-04-03T00:56:22.3275427Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-04-03T00:56:22.3306015Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-04-03T00:56:22.3535248Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-4526ef52-0da6-4a55-bcad-f4290d0f0144.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-04-03T00:56:22.3576809Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/aspire/aspire/.git.path /home/runner/work/_temp/git-credentials-4526ef52-0da6-4a55-bcad-f4290d0f0144.config
+2026-04-03T00:56:22.3609503Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/aspire/aspire/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-4526ef52-0da6-4a55-bcad-f4290d0f0144.config
+2026-04-03T00:56:22.3643655Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-4526ef52-0da6-4a55-bcad-f4290d0f0144.config
+2026-04-03T00:56:22.3677399Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-4526ef52-0da6-4a55-bcad-f4290d0f0144.config
+2026-04-03T00:56:22.3704866Z ##[endgroup]
+2026-04-03T00:56:22.3705327Z ##[group]Fetching the repository
+2026-04-03T00:56:22.3718374Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +535fad97608d88152d54e71ffc9e64a5492d0b24:refs/remotes/origin/main
+2026-04-03T00:56:23.8978545Z From https://github.com/microsoft/aspire
+2026-04-03T00:56:23.8979246Z  * [new ref]         535fad97608d88152d54e71ffc9e64a5492d0b24 -> origin/main
+2026-04-03T00:56:23.9011510Z [command]/usr/bin/git branch --list --remote origin/main
+2026-04-03T00:56:23.9035299Z   origin/main
+2026-04-03T00:56:23.9044829Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+2026-04-03T00:56:23.9065397Z 535fad97608d88152d54e71ffc9e64a5492d0b24
+2026-04-03T00:56:23.9069510Z ##[endgroup]
+2026-04-03T00:56:23.9069911Z ##[group]Determining the checkout info
+2026-04-03T00:56:23.9071436Z ##[endgroup]
+2026-04-03T00:56:23.9075151Z [command]/usr/bin/git sparse-checkout disable
+2026-04-03T00:56:23.9110920Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-04-03T00:56:23.9135563Z ##[group]Checking out the ref
+2026-04-03T00:56:23.9139342Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-04-03T00:56:24.4157398Z Switched to a new branch 'main'
+2026-04-03T00:56:24.4157915Z branch 'main' set up to track 'origin/main'.
+2026-04-03T00:56:24.4181915Z ##[endgroup]
+2026-04-03T00:56:24.4223240Z [command]/usr/bin/git log -1 --format=%H
+2026-04-03T00:56:24.4248899Z 535fad97608d88152d54e71ffc9e64a5492d0b24
+2026-04-03T00:56:24.4381365Z ##[group]Run EXIT_CODE=0
+2026-04-03T00:56:24.4381675Z [36;1mEXIT_CODE=0[0m
+2026-04-03T00:56:24.4381962Z [36;1m./dotnet.sh dev-certs https --trust || EXIT_CODE=$?[0m
+2026-04-03T00:56:24.4382512Z [36;1mif [ $EXIT_CODE -ne 0 ] && [ $EXIT_CODE -ne 4 ]; then[0m
+2026-04-03T00:56:24.4382926Z [36;1m  echo "dev-certs https --trust failed with exit code $EXIT_CODE"[0m
+2026-04-03T00:56:24.4383280Z [36;1m  exit $EXIT_CODE[0m
+2026-04-03T00:56:24.4383483Z [36;1mfi[0m
+2026-04-03T00:56:24.4409299Z shell: /usr/bin/bash -e {0}
+2026-04-03T00:56:24.4409535Z env:
+2026-04-03T00:56:24.4409758Z   DOTNET_ROOT: /home/runner/work/aspire/aspire/.dotnet
+2026-04-03T00:56:24.4410062Z   DOTNET_SCRIPT: ./dotnet.sh
+2026-04-03T00:56:24.4410576Z   BUILD_SCRIPT: ./build.sh
+2026-04-03T00:56:24.4410846Z   TEST_RUN_PATH: /home/runner/work/aspire/aspire/run-tests
+2026-04-03T00:56:24.4411134Z   WSL_INTEROP: 
+2026-04-03T00:56:24.4411316Z ##[endgroup]
+2026-04-03T00:56:24.4657890Z Downloading 'https://builds.dotnet.microsoft.com/dotnet/scripts/v1/dotnet-install.sh'
+2026-04-03T00:56:24.5387875Z   Attempting to install 'sdk v10.0.201' from public_location.
+2026-04-03T00:56:25.3594600Z dotnet-install: Attempting to download using primary link https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.201/dotnet-sdk-10.0.201-linux-x64.tar.gz
+2026-04-03T00:56:26.4960586Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.201/dotnet-sdk-10.0.201-linux-x64.tar.gz size is 242025193 bytes.
+2026-04-03T00:56:26.4963129Z dotnet-install: Extracting archive from https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.201/dotnet-sdk-10.0.201-linux-x64.tar.gz
+2026-04-03T00:56:30.9911125Z dotnet-install: Downloaded file size is 242025193 bytes.
+2026-04-03T00:56:30.9911576Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T00:56:31.2469069Z dotnet-install: Installed version is 10.0.201
+2026-04-03T00:56:31.2530936Z dotnet-install: Adding to current process PATH: `/home/runner/work/aspire/aspire/.dotnet`. Note: This change will be visible only when sourcing script.
+2026-04-03T00:56:31.2531881Z dotnet-install: Note that the script does not resolve dependencies during installation.
+2026-04-03T00:56:31.2532918Z dotnet-install: To check the list of dependencies, go to https://learn.microsoft.com/dotnet/core/install, select your operating system and check the "Dependencies" section.
+2026-04-03T00:56:31.2533793Z dotnet-install: Installation finished successfully.
+2026-04-03T00:56:31.5633713Z Trusting the HTTPS development certificate was requested. Trust is per-user and may require additional configuration. See https://aka.ms/dev-certs-trust for more information.
+2026-04-03T00:56:31.6523640Z [110] For OpenSSL trust to take effect, '$HOME/.aspnet/dev-certs/trust' must be listed in the SSL_CERT_DIR environment variable. For example, `export SSL_CERT_DIR="$HOME/.aspnet/dev-certs/trust:/usr/lib/ssl/certs"`. See https://aka.ms/dev-certs-trust for more information.
+2026-04-03T00:56:31.6525110Z There was an error trusting the HTTPS developer certificate. It will be trusted by some clients but not by others.
+2026-04-03T00:56:31.6625240Z ##[group]Run docker info
+2026-04-03T00:56:31.6625532Z [36;1mdocker info[0m
+2026-04-03T00:56:31.6652253Z shell: /usr/bin/bash -e {0}
+2026-04-03T00:56:31.6652484Z env:
+2026-04-03T00:56:31.6652716Z   DOTNET_ROOT: /home/runner/work/aspire/aspire/.dotnet
+2026-04-03T00:56:31.6653020Z   DOTNET_SCRIPT: ./dotnet.sh
+2026-04-03T00:56:31.6653247Z   BUILD_SCRIPT: ./build.sh
+2026-04-03T00:56:31.6653510Z   TEST_RUN_PATH: /home/runner/work/aspire/aspire/run-tests
+2026-04-03T00:56:31.6653807Z ##[endgroup]
+2026-04-03T00:56:33.9508601Z Client: Docker Engine - Community
+2026-04-03T00:56:33.9509093Z  Version:    28.0.4
+2026-04-03T00:56:33.9509412Z  Context:    default
+2026-04-03T00:56:33.9509732Z  Debug Mode: false
+2026-04-03T00:56:33.9510027Z  Plugins:
+2026-04-03T00:56:33.9510547Z   buildx: Docker Buildx (Docker Inc.)
+2026-04-03T00:56:33.9510949Z     Version:  v0.32.1
+2026-04-03T00:56:33.9511376Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+2026-04-03T00:56:33.9512000Z   compose: Docker Compose (Docker Inc.)
+2026-04-03T00:56:33.9512350Z     Version:  v2.38.2
+2026-04-03T00:56:33.9512966Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+2026-04-03T00:56:33.9513224Z 
+2026-04-03T00:56:33.9513293Z Server:
+2026-04-03T00:56:33.9513464Z  Containers: 0
+2026-04-03T00:56:33.9513650Z   Running: 0
+2026-04-03T00:56:33.9513848Z   Paused: 0
+2026-04-03T00:56:33.9514023Z   Stopped: 0
+2026-04-03T00:56:33.9514194Z  Images: 6
+2026-04-03T00:56:33.9514376Z  Server Version: 28.0.4
+2026-04-03T00:56:33.9514591Z  Storage Driver: overlay2
+2026-04-03T00:56:33.9514817Z   Backing Filesystem: extfs
+2026-04-03T00:56:33.9515030Z   Supports d_type: true
+2026-04-03T00:56:33.9515239Z   Using metacopy: false
+2026-04-03T00:56:33.9515449Z   Native Overlay Diff: false
+2026-04-03T00:56:33.9515669Z   userxattr: false
+2026-04-03T00:56:33.9515865Z  Logging Driver: json-file
+2026-04-03T00:56:33.9516073Z  Cgroup Driver: systemd
+2026-04-03T00:56:33.9516271Z  Cgroup Version: 2
+2026-04-03T00:56:33.9516446Z  Plugins:
+2026-04-03T00:56:33.9516616Z   Volume: local
+2026-04-03T00:56:33.9516839Z   Network: bridge host ipvlan macvlan null overlay
+2026-04-03T00:56:33.9517254Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+2026-04-03T00:56:33.9517617Z  Swarm: inactive
+2026-04-03T00:56:33.9517826Z  Runtimes: io.containerd.runc.v2 runc
+2026-04-03T00:56:33.9518079Z  Default Runtime: runc
+2026-04-03T00:56:33.9518287Z  Init Binary: docker-init
+2026-04-03T00:56:33.9518578Z  containerd version: 301b2dac98f15c27117da5c8af12118a041a31d9
+2026-04-03T00:56:33.9518913Z  runc version: v1.3.4-0-gd6d73eb8
+2026-04-03T00:56:33.9519158Z  init version: de40ad0
+2026-04-03T00:56:33.9519352Z  Security Options:
+2026-04-03T00:56:33.9519537Z   apparmor
+2026-04-03T00:56:33.9519696Z   seccomp
+2026-04-03T00:56:33.9519861Z    Profile: builtin
+2026-04-03T00:56:33.9520037Z   cgroupns
+2026-04-03T00:56:33.9520447Z  Kernel Version: 6.17.0-1008-azure
+2026-04-03T00:56:33.9520851Z  Operating System: Ubuntu 24.04.4 LTS
+2026-04-03T00:56:33.9521232Z  OSType: linux
+2026-04-03T00:56:33.9521515Z  Architecture: x86_64
+2026-04-03T00:56:33.9521812Z  CPUs: 8
+2026-04-03T00:56:33.9522082Z  Total Memory: 31.34GiB
+2026-04-03T00:56:33.9522399Z  Name: runnervmrg6be
+2026-04-03T00:56:33.9522739Z  ID: 26c853c4-ebf5-403c-a446-44e39e017c08
+2026-04-03T00:56:33.9523163Z  Docker Root Dir: /var/lib/docker
+2026-04-03T00:56:33.9523553Z  Debug Mode: false
+2026-04-03T00:56:33.9523854Z  Username: githubactions
+2026-04-03T00:56:33.9524194Z  Experimental: false
+2026-04-03T00:56:33.9524487Z  Insecure Registries:
+2026-04-03T00:56:33.9529527Z   ::1/128
+2026-04-03T00:56:33.9529813Z   127.0.0.0/8
+2026-04-03T00:56:33.9530114Z  Live Restore Enabled: false
+2026-04-03T00:56:33.9530599Z 
+2026-04-03T00:56:33.9628552Z ##[group]Run $testShortName = "Hosting-1"
+2026-04-03T00:56:33.9628897Z [36;1m$testShortName = "Hosting-1"[0m
+2026-04-03T00:56:33.9629363Z [36;1m$overrideTestProjectPath = "tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj"[0m
+2026-04-03T00:56:33.9630061Z [36;1m$projectPath1 = "/home/runner/work/aspire/aspire/tests/$testShortName.Tests/$testShortName.Tests.csproj"[0m
+2026-04-03T00:56:33.9631210Z [36;1m$projectPath2 = "/home/runner/work/aspire/aspire/tests/Aspire.$testShortName.Tests/Aspire.$testShortName.Tests.csproj"[0m
+2026-04-03T00:56:33.9631762Z [36;1m[0m
+2026-04-03T00:56:33.9632044Z [36;1mif (-not [string]::IsNullOrEmpty($overrideTestProjectPath)) {[0m
+2026-04-03T00:56:33.9632569Z [36;1m    $projectPath = "/home/runner/work/aspire/aspire/$overrideTestProjectPath"[0m
+2026-04-03T00:56:33.9633013Z [36;1m} elseif (Test-Path -Path $projectPath1) {[0m
+2026-04-03T00:56:33.9633312Z [36;1m    $projectPath = $projectPath1[0m
+2026-04-03T00:56:33.9633648Z [36;1m} elseif (Test-Path -Path $projectPath2) {[0m
+2026-04-03T00:56:33.9633935Z [36;1m    $projectPath = $projectPath2[0m
+2026-04-03T00:56:33.9634189Z [36;1m} else {[0m
+2026-04-03T00:56:33.9634421Z [36;1m    Write-Error "No matching project path found."[0m
+2026-04-03T00:56:33.9634711Z [36;1m    exit 1[0m
+2026-04-03T00:56:33.9634881Z [36;1m}[0m
+2026-04-03T00:56:33.9635041Z [36;1m[0m
+2026-04-03T00:56:33.9635479Z [36;1m$filenameWithoutExtension = (Get-Item $projectPath).BaseName[0m
+2026-04-03T00:56:33.9635908Z [36;1mecho "TEST_PROJECT_PATH=$projectPath" >> $env:GITHUB_ENV[0m
+2026-04-03T00:56:33.9636350Z [36;1mecho "TEST_ASSEMBLY_NAME=$filenameWithoutExtension" >> $env:GITHUB_ENV[0m
+2026-04-03T00:56:33.9668174Z shell: /usr/bin/pwsh -command ". '{0}'"
+2026-04-03T00:56:33.9668447Z env:
+2026-04-03T00:56:33.9668670Z   DOTNET_ROOT: /home/runner/work/aspire/aspire/.dotnet
+2026-04-03T00:56:33.9668961Z   DOTNET_SCRIPT: ./dotnet.sh
+2026-04-03T00:56:33.9669184Z   BUILD_SCRIPT: ./build.sh
+2026-04-03T00:56:33.9669441Z   TEST_RUN_PATH: /home/runner/work/aspire/aspire/run-tests
+2026-04-03T00:56:33.9669736Z ##[endgroup]
+2026-04-03T00:56:34.8961948Z ##[group]Run ./build.sh -restore -ci -build -projects /home/runner/work/aspire/aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj /p:InstallBrowsersForPlaywright=false 
+2026-04-03T00:56:34.8963220Z [36;1m./build.sh -restore -ci -build -projects /home/runner/work/aspire/aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj /p:InstallBrowsersForPlaywright=false [0m
+2026-04-03T00:56:34.8989709Z shell: /usr/bin/bash -e {0}
+2026-04-03T00:56:34.8989932Z env:
+2026-04-03T00:56:34.8990386Z   DOTNET_ROOT: /home/runner/work/aspire/aspire/.dotnet
+2026-04-03T00:56:34.8990727Z   DOTNET_SCRIPT: ./dotnet.sh
+2026-04-03T00:56:34.8990953Z   BUILD_SCRIPT: ./build.sh
+2026-04-03T00:56:34.8991209Z   TEST_RUN_PATH: /home/runner/work/aspire/aspire/run-tests
+2026-04-03T00:56:34.8991745Z   TEST_PROJECT_PATH: /home/runner/work/aspire/aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T00:56:34.8992248Z   TEST_ASSEMBLY_NAME: Aspire.Hosting.Tests
+2026-04-03T00:56:34.8992538Z ##[endgroup]
+2026-04-03T00:56:34.9591223Z ##vso[task.setvariable variable=Artifacts;isSecret=false;isOutput=true]/home/runner/work/aspire/aspire/artifacts
+2026-04-03T00:56:34.9625369Z ##vso[task.setvariable variable=Artifacts.Toolset;isSecret=false;isOutput=true]/home/runner/work/aspire/aspire/artifacts/toolset
+2026-04-03T00:56:34.9659112Z ##vso[task.setvariable variable=Artifacts.Log;isSecret=false;isOutput=true]/home/runner/work/aspire/aspire/artifacts/log/Debug
+2026-04-03T00:56:34.9691829Z ##vso[task.setvariable variable=Temp;isSecret=false;isOutput=true]/home/runner/work/aspire/aspire/artifacts/tmp/Debug
+2026-04-03T00:56:34.9725341Z ##vso[task.setvariable variable=TMP;isSecret=false;isOutput=true]/home/runner/work/aspire/aspire/artifacts/tmp/Debug
+2026-04-03T00:56:34.9815378Z ##vso[task.prependpath]/home/runner/work/aspire/aspire/.dotnet
+2026-04-03T00:56:34.9849121Z ##vso[task.setvariable variable=DOTNET_MULTILEVEL_LOOKUP;isSecret=false;isOutput=true]0
+2026-04-03T00:56:34.9882405Z ##vso[task.setvariable variable=DOTNET_NOLOGO;isSecret=false;isOutput=true]1
+2026-04-03T00:56:36.6669766Z ##vso[task.setvariable variable=NUGET_PLUGIN_HANDSHAKE_TIMEOUT_IN_SECONDS;isSecret=false;isOutput=true]20
+2026-04-03T00:56:36.6704821Z ##vso[task.setvariable variable=NUGET_PLUGIN_REQUEST_TIMEOUT_IN_SECONDS;isSecret=false;isOutput=true]20
+2026-04-03T00:56:37.0821044Z   Determining projects to restore...
+2026-04-03T00:56:40.7676746Z   Tool 'dotnet-coverage' (version '17.13.1') was restored. Available commands: dotnet-coverage
+2026-04-03T00:56:40.7677365Z   Tool 'powershell' (version '7.5.0') was restored. Available commands: pwsh
+2026-04-03T00:56:40.7677841Z   Tool 'hex1b.tool' (version '0.78.0') was restored. Available commands: hex1b
+2026-04-03T00:56:40.7678198Z   
+2026-04-03T00:56:40.7678368Z   Restore was successful.
+2026-04-03T00:56:42.1281282Z   Restored /home/runner/work/aspire/aspire/.packages/microsoft.dotnet.arcade.sdk/10.0.0-beta.26123.2/tools/Tools.proj (in 1.13 sec).
+2026-04-03T00:56:42.1761234Z   Attempting to install runtime toolset 'dotnet/x64 v8.0.21' from public_location.
+2026-04-03T00:56:42.8775061Z dotnet-install: Attempting to download using primary link https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.21/dotnet-runtime-8.0.21-linux-x64.tar.gz
+2026-04-03T00:56:43.2287103Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.21/dotnet-runtime-8.0.21-linux-x64.tar.gz size is 31283401 bytes.
+2026-04-03T00:56:43.2289013Z dotnet-install: Extracting archive from https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.21/dotnet-runtime-8.0.21-linux-x64.tar.gz
+2026-04-03T00:56:43.8260798Z dotnet-install: Downloaded file size is 31283401 bytes.
+2026-04-03T00:56:43.8261437Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T00:56:43.8532060Z dotnet-install: Installed version is 8.0.21
+2026-04-03T00:56:43.8590335Z dotnet-install: Adding to current process PATH: `/home/runner/work/aspire/aspire/.dotnet`. Note: This change will be visible only when sourcing script.
+2026-04-03T00:56:43.8592157Z dotnet-install: Note that the script does not resolve dependencies during installation.
+2026-04-03T00:56:43.8593100Z dotnet-install: To check the list of dependencies, go to https://learn.microsoft.com/dotnet/core/install, select your operating system and check the "Dependencies" section.
+2026-04-03T00:56:43.8593880Z dotnet-install: Installation finished successfully.
+2026-04-03T00:56:43.8849594Z   Attempting to install runtime toolset 'dotnet/x64 v9.0.10' from public_location.
+2026-04-03T00:56:44.4589659Z dotnet-install: Attempting to download using primary link https://builds.dotnet.microsoft.com/dotnet/Runtime/9.0.10/dotnet-runtime-9.0.10-linux-x64.tar.gz
+2026-04-03T00:56:44.9741337Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/Runtime/9.0.10/dotnet-runtime-9.0.10-linux-x64.tar.gz size is 33509347 bytes.
+2026-04-03T00:56:44.9743737Z dotnet-install: Extracting archive from https://builds.dotnet.microsoft.com/dotnet/Runtime/9.0.10/dotnet-runtime-9.0.10-linux-x64.tar.gz
+2026-04-03T00:56:45.6082866Z dotnet-install: Downloaded file size is 33509347 bytes.
+2026-04-03T00:56:45.6083483Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T00:56:45.6369129Z dotnet-install: Installed version is 9.0.10
+2026-04-03T00:56:45.6427385Z dotnet-install: Adding to current process PATH: `/home/runner/work/aspire/aspire/.dotnet`. Note: This change will be visible only when sourcing script.
+2026-04-03T00:56:45.6428805Z dotnet-install: Note that the script does not resolve dependencies during installation.
+2026-04-03T00:56:45.6430591Z dotnet-install: To check the list of dependencies, go to https://learn.microsoft.com/dotnet/core/install, select your operating system and check the "Dependencies" section.
+2026-04-03T00:56:45.6431398Z dotnet-install: Installation finished successfully.
+2026-04-03T00:56:45.6650763Z Downloading 'https://builds.dotnet.microsoft.com/dotnet/scripts/v1/dotnet-install.sh'
+2026-04-03T00:56:45.7356247Z   Attempting to install runtime toolset 'dotnet/arm64 v8.0.21' from public_location.
+2026-04-03T00:56:46.4814950Z dotnet-install: Attempting to download using primary link https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.21/dotnet-runtime-8.0.21-linux-arm64.tar.gz
+2026-04-03T00:56:46.8005738Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.21/dotnet-runtime-8.0.21-linux-arm64.tar.gz size is 29878190 bytes.
+2026-04-03T00:56:46.8007710Z dotnet-install: Extracting archive from https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.21/dotnet-runtime-8.0.21-linux-arm64.tar.gz
+2026-04-03T00:56:47.4052499Z dotnet-install: Downloaded file size is 29878190 bytes.
+2026-04-03T00:56:47.4053244Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T00:56:47.4331715Z dotnet-install: Installed version is 8.0.21
+2026-04-03T00:56:47.4394556Z dotnet-install: Adding to current process PATH: `/home/runner/work/aspire/aspire/.dotnet/arm64`. Note: This change will be visible only when sourcing script.
+2026-04-03T00:56:47.4396167Z dotnet-install: Note that the script does not resolve dependencies during installation.
+2026-04-03T00:56:47.4397805Z dotnet-install: To check the list of dependencies, go to https://learn.microsoft.com/dotnet/core/install, select your operating system and check the "Dependencies" section.
+2026-04-03T00:56:47.4399583Z dotnet-install: Installation finished successfully.
+2026-04-03T00:56:47.4650028Z   Attempting to install runtime toolset 'dotnet/arm64 v9.0.10' from public_location.
+2026-04-03T00:56:48.1143613Z dotnet-install: Attempting to download using primary link https://builds.dotnet.microsoft.com/dotnet/Runtime/9.0.10/dotnet-runtime-9.0.10-linux-arm64.tar.gz
+2026-04-03T00:56:48.4531916Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/Runtime/9.0.10/dotnet-runtime-9.0.10-linux-arm64.tar.gz size is 31816396 bytes.
+2026-04-03T00:56:48.4535429Z dotnet-install: Extracting archive from https://builds.dotnet.microsoft.com/dotnet/Runtime/9.0.10/dotnet-runtime-9.0.10-linux-arm64.tar.gz
+2026-04-03T00:56:49.1194041Z dotnet-install: Downloaded file size is 31816396 bytes.
+2026-04-03T00:56:49.1194566Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T00:56:49.1491615Z dotnet-install: Installed version is 9.0.10
+2026-04-03T00:56:49.1554079Z dotnet-install: Adding to current process PATH: `/home/runner/work/aspire/aspire/.dotnet/arm64`. Note: This change will be visible only when sourcing script.
+2026-04-03T00:56:49.1555424Z dotnet-install: Note that the script does not resolve dependencies during installation.
+2026-04-03T00:56:49.1556340Z dotnet-install: To check the list of dependencies, go to https://learn.microsoft.com/dotnet/core/install, select your operating system and check the "Dependencies" section.
+2026-04-03T00:56:49.1557085Z dotnet-install: Installation finished successfully.
+2026-04-03T00:56:49.1794938Z   Attempting to install runtime toolset 'aspnetcore/x64 v8.0.21' from public_location.
+2026-04-03T00:56:50.0452222Z dotnet-install: Attempting to download using primary link https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.21/aspnetcore-runtime-8.0.21-linux-x64.tar.gz
+2026-04-03T00:56:50.4301203Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.21/aspnetcore-runtime-8.0.21-linux-x64.tar.gz size is 42013551 bytes.
+2026-04-03T00:56:50.4303625Z dotnet-install: Extracting archive from https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.21/aspnetcore-runtime-8.0.21-linux-x64.tar.gz
+2026-04-03T00:56:51.1486425Z dotnet-install: Downloaded file size is 42013551 bytes.
+2026-04-03T00:56:51.1487042Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T00:56:51.1830006Z dotnet-install: Installed version is 8.0.21
+2026-04-03T00:56:51.1895888Z dotnet-install: Adding to current process PATH: `/home/runner/work/aspire/aspire/.dotnet`. Note: This change will be visible only when sourcing script.
+2026-04-03T00:56:51.1897345Z dotnet-install: Note that the script does not resolve dependencies during installation.
+2026-04-03T00:56:51.1898927Z dotnet-install: To check the list of dependencies, go to https://learn.microsoft.com/dotnet/core/install, select your operating system and check the "Dependencies" section.
+2026-04-03T00:56:51.1900575Z dotnet-install: Installation finished successfully.
+2026-04-03T00:56:51.2145358Z   Attempting to install runtime toolset 'aspnetcore/x64 v9.0.10' from public_location.
+2026-04-03T00:56:51.7965355Z dotnet-install: Attempting to download using primary link https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.10/aspnetcore-runtime-9.0.10-linux-x64.tar.gz
+2026-04-03T00:56:52.9340707Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.10/aspnetcore-runtime-9.0.10-linux-x64.tar.gz size is 44453978 bytes.
+2026-04-03T00:56:52.9342342Z dotnet-install: Extracting archive from https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.10/aspnetcore-runtime-9.0.10-linux-x64.tar.gz
+2026-04-03T00:56:53.6931783Z dotnet-install: Downloaded file size is 44453978 bytes.
+2026-04-03T00:56:53.6933206Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T00:56:53.7298673Z dotnet-install: Installed version is 9.0.10
+2026-04-03T00:56:53.7359276Z dotnet-install: Adding to current process PATH: `/home/runner/work/aspire/aspire/.dotnet`. Note: This change will be visible only when sourcing script.
+2026-04-03T00:56:53.7360731Z dotnet-install: Note that the script does not resolve dependencies during installation.
+2026-04-03T00:56:53.7361666Z dotnet-install: To check the list of dependencies, go to https://learn.microsoft.com/dotnet/core/install, select your operating system and check the "Dependencies" section.
+2026-04-03T00:56:53.7362437Z dotnet-install: Installation finished successfully.
+2026-04-03T00:56:53.7608325Z   Attempting to install runtime toolset 'aspnetcore/arm64 v8.0.21' from public_location.
+2026-04-03T00:56:54.4889201Z dotnet-install: Attempting to download using primary link https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.21/aspnetcore-runtime-8.0.21-linux-arm64.tar.gz
+2026-04-03T00:56:54.8851359Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.21/aspnetcore-runtime-8.0.21-linux-arm64.tar.gz size is 40326466 bytes.
+2026-04-03T00:56:54.8853427Z dotnet-install: Extracting archive from https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.21/aspnetcore-runtime-8.0.21-linux-arm64.tar.gz
+2026-04-03T00:56:55.6284849Z dotnet-install: Downloaded file size is 40326466 bytes.
+2026-04-03T00:56:55.6285583Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T00:56:55.6656304Z dotnet-install: Installed version is 8.0.21
+2026-04-03T00:56:55.6717657Z dotnet-install: Adding to current process PATH: `/home/runner/work/aspire/aspire/.dotnet/arm64`. Note: This change will be visible only when sourcing script.
+2026-04-03T00:56:55.6718542Z dotnet-install: Note that the script does not resolve dependencies during installation.
+2026-04-03T00:56:55.6719425Z dotnet-install: To check the list of dependencies, go to https://learn.microsoft.com/dotnet/core/install, select your operating system and check the "Dependencies" section.
+2026-04-03T00:56:55.6720325Z dotnet-install: Installation finished successfully.
+2026-04-03T00:56:55.6960907Z   Attempting to install runtime toolset 'aspnetcore/arm64 v9.0.10' from public_location.
+2026-04-03T00:56:56.4165765Z dotnet-install: Attempting to download using primary link https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.10/aspnetcore-runtime-9.0.10-linux-arm64.tar.gz
+2026-04-03T00:56:56.7701778Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.10/aspnetcore-runtime-9.0.10-linux-arm64.tar.gz size is 42422420 bytes.
+2026-04-03T00:56:56.7704274Z dotnet-install: Extracting archive from https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.10/aspnetcore-runtime-9.0.10-linux-arm64.tar.gz
+2026-04-03T00:56:57.5544542Z dotnet-install: Downloaded file size is 42422420 bytes.
+2026-04-03T00:56:57.5545299Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T00:56:57.5925517Z dotnet-install: Installed version is 9.0.10
+2026-04-03T00:56:57.5984306Z dotnet-install: Adding to current process PATH: `/home/runner/work/aspire/aspire/.dotnet/arm64`. Note: This change will be visible only when sourcing script.
+2026-04-03T00:56:57.5985330Z dotnet-install: Note that the script does not resolve dependencies during installation.
+2026-04-03T00:56:57.5986345Z dotnet-install: To check the list of dependencies, go to https://learn.microsoft.com/dotnet/core/install, select your operating system and check the "Dependencies" section.
+2026-04-03T00:56:57.5987214Z dotnet-install: Installation finished successfully.
+2026-04-03T00:56:57.9934173Z   Determining projects to restore...
+2026-04-03T00:57:02.8844879Z   Restored /home/runner/work/aspire/aspire/tests/testproject/TestProject.ServiceC/TestProject.ServiceC.csproj (in 1.5 sec).
+2026-04-03T00:57:03.0645473Z   Restored /home/runner/work/aspire/aspire/tests/testproject/TestProject.WorkerA/TestProject.WorkerA.csproj (in 1.68 sec).
+2026-04-03T00:57:03.8324820Z   Restored /home/runner/work/aspire/aspire/src/Aspire.Hosting.Analyzers/Aspire.Hosting.Analyzers.csproj (in 2.45 sec).
+2026-04-03T00:57:04.9570955Z   Restored /home/runner/work/aspire/aspire/src/Components/Aspire.StackExchange.Redis/Aspire.StackExchange.Redis.csproj (in 3.56 sec).
+2026-04-03T00:57:05.2338168Z   Restored /home/runner/work/aspire/aspire/src/Aspire.Hosting/Aspire.Hosting.csproj (in 2.32 sec).
+2026-04-03T00:57:05.2374638Z   Restored /home/runner/work/aspire/aspire/src/Aspire.Hosting.Redis/Aspire.Hosting.Redis.csproj (in 252 ms).
+2026-04-03T00:57:05.2551826Z   Restored /home/runner/work/aspire/aspire/src/Aspire.Hosting.Yarp/Aspire.Hosting.Yarp.csproj (in 2.15 sec).
+2026-04-03T00:57:05.2662739Z   Restored /home/runner/work/aspire/aspire/src/Aspire.Hosting.Azure.OperationalInsights/Aspire.Hosting.Azure.OperationalInsights.csproj (in 3.83 sec).
+2026-04-03T00:57:05.2663793Z   Restored /home/runner/work/aspire/aspire/src/Aspire.Hosting.Azure/Aspire.Hosting.Azure.csproj (in 3.84 sec).
+2026-04-03T00:57:05.2664742Z   Restored /home/runner/work/aspire/aspire/src/Aspire.Hosting.Azure.ContainerRegistry/Aspire.Hosting.Azure.ContainerRegistry.csproj (in 3.84 sec).
+2026-04-03T00:57:05.2867005Z   Restored /home/runner/work/aspire/aspire/tests/testproject/TestProject.ServiceB/TestProject.ServiceB.csproj (in 2 ms).
+2026-04-03T00:57:05.2886551Z   Restored /home/runner/work/aspire/aspire/tests/testproject/TestProject.ServiceA/TestProject.ServiceA.csproj (in 2 ms).
+2026-04-03T00:57:05.4337097Z   Restored /home/runner/work/aspire/aspire/src/Aspire.Hosting.Python/Aspire.Hosting.Python.csproj (in 172 ms).
+2026-04-03T00:57:05.4366834Z   Restored /home/runner/work/aspire/aspire/src/Aspire.Hosting.Testing/Aspire.Hosting.Testing.csproj (in 4.02 sec).
+2026-04-03T00:57:05.7250775Z   Restored /home/runner/work/aspire/aspire/src/Aspire.Hosting.Azure.AppContainers/Aspire.Hosting.Azure.AppContainers.csproj (in 460 ms).
+2026-04-03T00:57:05.7321456Z   Restored /home/runner/work/aspire/aspire/src/Aspire.TypeSystem/Aspire.TypeSystem.csproj (in 3 ms).
+2026-04-03T00:57:05.8587176Z   Restored /home/runner/work/aspire/aspire/tests/testproject/TestProject.AppHost/TestProject.AppHost.csproj (in 112 ms).
+2026-04-03T00:57:06.1051312Z   Restored /home/runner/work/aspire/aspire/src/Aspire.Hosting.Tasks/Aspire.Hosting.Tasks.csproj (in 2.22 sec).
+2026-04-03T00:57:06.1176970Z   Restored /home/runner/work/aspire/aspire/tests/Aspire.TestUtilities/Aspire.TestUtilities.csproj (in 253 ms).
+2026-04-03T00:57:06.1504198Z   Restored /home/runner/work/aspire/aspire/tests/Aspire.Components.Common.TestUtilities/Aspire.Components.Common.TestUtilities.csproj (in 854 ms).
+2026-04-03T00:57:06.1555893Z   Restored /home/runner/work/aspire/aspire/src/Components/Aspire.Npgsql/Aspire.Npgsql.csproj (in 708 ms).
+2026-04-03T00:57:06.1644561Z   Restored /home/runner/work/aspire/aspire/src/Aspire.Hosting.Integration.Analyzers/Aspire.Hosting.Integration.Analyzers.csproj (in 3 ms).
+2026-04-03T00:57:06.3093752Z   Restored /home/runner/work/aspire/aspire/src/Tools/ConfigurationSchemaGenerator/ConfigurationSchemaGenerator.csproj (in 1.01 sec).
+2026-04-03T00:57:06.3434338Z   Restored /home/runner/work/aspire/aspire/src/Aspire.Hosting.PostgreSQL/Aspire.Hosting.PostgreSQL.csproj (in 215 ms).
+2026-04-03T00:57:06.3471049Z   Restored /home/runner/work/aspire/aspire/src/Aspire.Hosting.JavaScript/Aspire.Hosting.JavaScript.csproj (in 185 ms).
+2026-04-03T00:57:06.5025074Z   Restored /home/runner/work/aspire/aspire/src/Aspire.Hosting.AppHost/Aspire.Hosting.AppHost.csproj (in 1.24 sec).
+2026-04-03T00:57:06.6119844Z   Restored /home/runner/work/aspire/aspire/tests/testproject/TestProject.IntegrationServiceA/TestProject.IntegrationServiceA.csproj (in 1.33 sec).
+2026-04-03T00:57:07.3173783Z   Restored /home/runner/work/aspire/aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj (in 1.17 sec).
+2026-04-03T00:57:07.3957628Z   Restored /home/runner/work/aspire/aspire/src/Components/Aspire.Npgsql.EntityFrameworkCore.PostgreSQL/Aspire.Npgsql.EntityFrameworkCore.PostgreSQL.csproj (in 1.95 sec).
+2026-04-03T00:57:12.0283485Z   Aspire.Hosting.Integration.Analyzers -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.Integration.Analyzers/Debug/netstandard2.0/Aspire.Hosting.Integration.Analyzers.dll
+2026-04-03T00:57:20.3894688Z   Aspire.Hosting -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting/Debug/net8.0/Aspire.Hosting.dll
+2026-04-03T00:57:20.7698645Z   Aspire.Hosting.Analyzers -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.Analyzers/Debug/netstandard2.0/Aspire.Hosting.Analyzers.dll
+2026-04-03T00:57:21.1052365Z   Aspire.Hosting.Tasks -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.Tasks/Debug/net8.0/Aspire.Hosting.Tasks.dll
+2026-04-03T00:57:22.0896436Z   Aspire.Hosting.AppHost -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.AppHost/Debug/net8.0/Aspire.Hosting.AppHost.dll
+2026-04-03T00:57:22.8023446Z   Aspire.Hosting.Testing -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.Testing/Debug/net8.0/Aspire.Hosting.Testing.dll
+2026-04-03T00:57:23.4786658Z   Aspire.TypeSystem -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.TypeSystem/Debug/net8.0/Aspire.TypeSystem.dll
+2026-04-03T00:57:23.9066718Z   Aspire.Hosting.PostgreSQL -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.PostgreSQL/Debug/net8.0/Aspire.Hosting.PostgreSQL.dll
+2026-04-03T00:57:24.5530624Z   Aspire.Hosting.Yarp -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.Yarp/Debug/net8.0/Aspire.Hosting.Yarp.dll
+2026-04-03T00:57:24.5918567Z   TestProject.WorkerA -> /home/runner/work/aspire/aspire/artifacts/bin/TestProject.WorkerA/Debug/net8.0/TestProject.WorkerA.dll
+2026-04-03T00:57:24.7565204Z   Aspire.Hosting.Python -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.Python/Debug/net8.0/Aspire.Hosting.Python.dll
+2026-04-03T00:57:24.8803564Z   Aspire.Hosting.JavaScript -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.JavaScript/Debug/net8.0/Aspire.Hosting.JavaScript.dll
+2026-04-03T00:57:25.5178214Z   TestProject.ServiceA -> /home/runner/work/aspire/aspire/artifacts/bin/TestProject.ServiceA/Debug/net8.0/TestProject.ServiceA.dll
+2026-04-03T00:57:25.5278757Z   TestProject.ServiceB -> /home/runner/work/aspire/aspire/artifacts/bin/TestProject.ServiceB/Debug/net8.0/TestProject.ServiceB.dll
+2026-04-03T00:57:25.5977639Z   TestProject.ServiceC -> /home/runner/work/aspire/aspire/artifacts/bin/TestProject.ServiceC/Debug/net8.0/TestProject.ServiceC.dll
+2026-04-03T00:57:26.1293042Z   Aspire.TestUtilities -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.TestUtilities/Debug/net8.0/Aspire.TestUtilities.dll
+2026-04-03T00:57:26.1546455Z   Aspire.Hosting.Redis -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.Redis/Debug/net8.0/Aspire.Hosting.Redis.dll
+2026-04-03T00:57:26.6086855Z   Aspire.Components.Common.TestUtilities -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Components.Common.TestUtilities/Debug/net8.0/Aspire.Components.Common.TestUtilities.dll
+2026-04-03T00:57:26.7393474Z   Aspire.Hosting.Azure -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.Azure/Debug/net8.0/Aspire.Hosting.Azure.dll
+2026-04-03T00:57:27.1802974Z   Aspire.Hosting.Azure.OperationalInsights -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.Azure.OperationalInsights/Debug/net8.0/Aspire.Hosting.Azure.OperationalInsights.dll
+2026-04-03T00:57:27.2654278Z   Aspire.Hosting.Azure.ContainerRegistry -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.Azure.ContainerRegistry/Debug/net8.0/Aspire.Hosting.Azure.ContainerRegistry.dll
+2026-04-03T00:57:28.3330911Z   Aspire.Hosting.Azure.AppContainers -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.Azure.AppContainers/Debug/net8.0/Aspire.Hosting.Azure.AppContainers.dll
+2026-04-03T00:57:28.9734199Z   ConfigurationSchemaGenerator -> /home/runner/work/aspire/aspire/artifacts/bin/ConfigurationSchemaGenerator/Debug/net8.0/ConfigurationSchemaGenerator.dll
+2026-04-03T00:57:31.2911475Z   Aspire.Npgsql.EntityFrameworkCore.PostgreSQL -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Npgsql.EntityFrameworkCore.PostgreSQL/Debug/net9.0/Aspire.Npgsql.EntityFrameworkCore.PostgreSQL.dll
+2026-04-03T00:57:32.4527412Z   Aspire.StackExchange.Redis -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.StackExchange.Redis/Debug/net9.0/Aspire.StackExchange.Redis.dll
+2026-04-03T00:57:33.2507133Z   Aspire.Npgsql -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Npgsql/Debug/net9.0/Aspire.Npgsql.dll
+2026-04-03T00:57:33.5661400Z   TestProject.IntegrationServiceA -> /home/runner/work/aspire/aspire/artifacts/bin/TestProject.IntegrationServiceA/Debug/net9.0/TestProject.IntegrationServiceA.dll
+2026-04-03T00:57:33.8593493Z   TestProject.AppHost -> /home/runner/work/aspire/aspire/artifacts/bin/TestProject.AppHost/Debug/net8.0/TestProject.AppHost.dll
+2026-04-03T00:57:39.9032168Z   Aspire.Hosting.Tests -> /home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.Tests/Debug/net8.0/Aspire.Hosting.Tests.dll
+2026-04-03T00:57:39.9390990Z 
+2026-04-03T00:57:39.9397400Z Build succeeded.
+2026-04-03T00:57:39.9397982Z     0 Warning(s)
+2026-04-03T00:57:39.9398299Z     0 Error(s)
+2026-04-03T00:57:39.9399163Z 
+2026-04-03T00:57:39.9399384Z Time Elapsed 00:01:03.07
+2026-04-03T00:57:40.0220825Z ##[group]Run # Start heartbeat monitor in background
+2026-04-03T00:57:40.0221461Z [36;1m# Start heartbeat monitor in background[0m
+2026-04-03T00:57:40.0221892Z [36;1m./dotnet.sh /home/runner/work/aspire/aspire/tools/scripts/Heartbeat.cs &[0m
+2026-04-03T00:57:40.0222297Z [36;1mHEARTBEAT_PID=$![0m
+2026-04-03T00:57:40.0222504Z [36;1m[0m
+2026-04-03T00:57:40.0222670Z [36;1m# Run tests[0m
+2026-04-03T00:57:40.0223137Z [36;1m./dotnet.sh test /home/runner/work/aspire/aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj \[0m
+2026-04-03T00:57:40.0223686Z [36;1m  /p:ContinuousIntegrationBuild=true \[0m
+2026-04-03T00:57:40.0223988Z [36;1m  /p:TrxFileNamePrefix="Hosting-1" \[0m
+2026-04-03T00:57:40.0224368Z [36;1m  -bl:/home/runner/work/aspire/aspire/testresults/test.binlog \[0m
+2026-04-03T00:57:40.0224716Z [36;1m  -tl:false \[0m
+2026-04-03T00:57:40.0224917Z [36;1m  --no-restore \[0m
+2026-04-03T00:57:40.0225144Z [36;1m  --no-build \[0m
+2026-04-03T00:57:40.0225370Z [36;1m  -- \[0m
+2026-04-03T00:57:40.0225555Z [36;1m  --ignore-exit-code 8 \[0m
+2026-04-03T00:57:40.0225791Z [36;1m  --report-trx \[0m
+2026-04-03T00:57:40.0225989Z [36;1m  --crashdump \[0m
+2026-04-03T00:57:40.0226312Z [36;1m  --results-directory /home/runner/work/aspire/aspire/testresults \[0m
+2026-04-03T00:57:40.0226675Z [36;1m  --timeout 20m \[0m
+2026-04-03T00:57:40.0227125Z [36;1m  --filter-not-trait "quarantined=true" --filter-not-trait "outerloop=true" --filter-trait "Partition=1" \[0m
+2026-04-03T00:57:40.0227606Z [36;1m  [0m
+2026-04-03T00:57:40.0227771Z [36;1mTEST_EXIT_CODE=$?[0m
+2026-04-03T00:57:40.0227967Z [36;1m[0m
+2026-04-03T00:57:40.0228134Z [36;1m# Stop heartbeat monitor[0m
+2026-04-03T00:57:40.0228396Z [36;1mkill $HEARTBEAT_PID 2>/dev/null || true[0m
+2026-04-03T00:57:40.0228682Z [36;1mwait $HEARTBEAT_PID 2>/dev/null || true[0m
+2026-04-03T00:57:40.0228920Z [36;1m[0m
+2026-04-03T00:57:40.0229084Z [36;1mexit $TEST_EXIT_CODE[0m
+2026-04-03T00:57:40.0255349Z shell: /usr/bin/bash -e {0}
+2026-04-03T00:57:40.0255578Z env:
+2026-04-03T00:57:40.0255803Z   DOTNET_ROOT: /home/runner/work/aspire/aspire/.dotnet
+2026-04-03T00:57:40.0256106Z   DOTNET_SCRIPT: ./dotnet.sh
+2026-04-03T00:57:40.0256326Z   BUILD_SCRIPT: ./build.sh
+2026-04-03T00:57:40.0256593Z   TEST_RUN_PATH: /home/runner/work/aspire/aspire/run-tests
+2026-04-03T00:57:40.0257136Z   TEST_PROJECT_PATH: /home/runner/work/aspire/aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T00:57:40.0257648Z   TEST_ASSEMBLY_NAME: Aspire.Hosting.Tests
+2026-04-03T00:57:40.0258053Z   ASPIRE__TEST__DCPLOGBASEPATH: /home/runner/work/aspire/aspire/testresults/dcp
+2026-04-03T00:57:40.0258541Z   NUGET_PACKAGES: /home/runner/work/aspire/aspire/.packages
+2026-04-03T00:57:40.0258852Z   PLAYWRIGHT_INSTALLED: false
+2026-04-03T00:57:40.0259154Z   TESTCONTAINERS_HUB_IMAGE_NAME_PREFIX: netaspireci.azurecr.io
+2026-04-03T00:57:40.0259463Z   GITHUB_PR_NUMBER: 
+2026-04-03T00:57:40.0259840Z   GITHUB_PR_HEAD_SHA: 
+2026-04-03T00:57:40.0260025Z   GH_TOKEN: 
+2026-04-03T00:57:40.0260426Z ##[endgroup]
+2026-04-03T00:57:40.8481956Z   Run tests: '/home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.Tests/Debug/net8.0/Aspire.Hosting.Tests.dll' [net8.0|x64]
+2026-04-03T00:57:44.3987867Z   [[32m+0[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerArgs (3s)
+2026-04-03T00:57:44.3988639Z   
+2026-04-03T00:57:44.9816976Z [2026-04-03T00:57:44.9806417Z] HEARTBEAT | Starting system monitor (interval: 5s)
+2026-04-03T00:57:44.9844731Z [2026-04-03T00:57:44.9815321Z] HEARTBEAT | Platform: Ubuntu 24.04.4 LTS
+2026-04-03T00:57:45.1683412Z [2026-04-03T00:57:44.9843413Z] HEARTBEAT | CPU: calculating... | Mem: 2.3/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 134 est, 65 listen, 329 tw | Docker: 0 containers | DCP: 2 procs (160.7%/164MB) [dcp(5524):97.1%/86MB, dcp(5554):63.6%/77MB] | Top: VBCSCompiler (PID: 5045, CPU: 275.0%, Mem: 901.2 MB), dotnet (PID: 5333, CPU: 126.0%, Mem: 220.9 MB), dcp (PID: 5524, CPU: 96.4%, Mem: 86.3 MB), dcp (PID: 5554, CPU: 53.8%, Mem: 77.4 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 46.9%, Mem: 130.3 MB), Heartbeat (PID: 5541, CPU: 45.0%, Mem: 41.0 MB), dotnet (PID: 5332, CPU: 42.6%, Mem: 173.0 MB), Aspire.Hosting.Tests (PID: 5413, CPU: 6.5%, Mem: 65.4 MB), Runner.Worker (PID: 2329, CPU: 4.2%, Mem: 132.8 MB), Runner.Listener (PID: 2313, CPU: 1.4%, Mem: 98.0 MB)
+2026-04-03T00:57:46.0597612Z   $ENDPOINTS: {"verify-container-args-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:44319"}]},"verify-container-args-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:32867"}]},"verify-container-args-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:38575"}]},"verify-container-args-workera":{"Endpoints":[]}}
+2026-04-03T00:57:47.3988234Z   [[32m+0[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerArgs (6s)
+2026-04-03T00:57:47.3989341Z   
+2026-04-03T00:57:50.2306914Z [2026-04-03T00:57:50.1688496Z] HEARTBEAT | CPU: 32.0% | Mem: 2.6/31.3 GB (8%) | Disk: /:56G/290G(20%) | Net: 144 est, 65 listen, 314 tw | Docker: 0 containers | DCP: 3 procs (44.8%/257MB) [dcp(5524):36.2%/100MB, dcp(5554):7.5%/90MB, dcp(5642):1.1%/67MB] | Top: VBCSCompiler (PID: 5045, CPU: 241.0%, Mem: 901.2 MB), dotnet (PID: 5333, CPU: 83.4%, Mem: 229.6 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 50.7%, Mem: 173.0 MB), dcp (PID: 5524, CPU: 36.1%, Mem: 100.1 MB), dotnet (PID: 5332, CPU: 24.2%, Mem: 178.6 MB), dcp (PID: 5554, CPU: 7.5%, Mem: 89.7 MB), Runner.Worker (PID: 2329, CPU: 4.0%, Mem: 132.7 MB), Aspire.Hosting.Tests (PID: 5413, CPU: 2.9%, Mem: 65.5 MB), Heartbeat (PID: 5541, CPU: 2.0%, Mem: 42.9 MB), Runner.Listener (PID: 2313, CPU: 1.3%, Mem: 98.0 MB)
+2026-04-03T00:57:50.3992240Z   [[32m+0[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerArgs (9s)
+2026-04-03T00:57:50.3993423Z   
+2026-04-03T00:57:53.3994524Z   [[32m+1[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyExecutableStopStartWorks (12s)
+2026-04-03T00:57:53.3995310Z   
+2026-04-03T00:57:55.1779463Z   $ENDPOINTS: {"executable-start-stop-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"executable-start-stop-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"executable-start-stop-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"executable-start-stop-workera":{"Endpoints":[]}}
+2026-04-03T00:57:55.2942461Z [2026-04-03T00:57:55.2306342Z] HEARTBEAT | CPU: 12.6% | Mem: 2.5/31.3 GB (8%) | Disk: /:56G/290G(20%) | Net: 142 est, 66 listen, 308 tw | Docker: 0 containers | DCP: 2 procs (133.1%/170MB) [dcp(6228):96.3%/91MB, dcp(6249):36.8%/79MB] | Top: VBCSCompiler (PID: 5045, CPU: 215.0%, Mem: 901.2 MB), dcp (PID: 6228, CPU: 96.0%, Mem: 90.7 MB), dotnet (PID: 5333, CPU: 57.5%, Mem: 230.7 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 35.6%, Mem: 177.8 MB), dcp (PID: 6249, CPU: 35.0%, Mem: 79.3 MB), dotnet (PID: 5332, CPU: 18.9%, Mem: 185.6 MB), Runner.Worker (PID: 2329, CPU: 3.8%, Mem: 132.7 MB), Heartbeat (PID: 5541, CPU: 2.6%, Mem: 52.3 MB), Aspire.Hosting.Tests (PID: 5413, CPU: 1.9%, Mem: 65.5 MB), Runner.Listener (PID: 2313, CPU: 1.3%, Mem: 98.0 MB)
+2026-04-03T00:57:56.4065880Z   [[32m+1[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyExecutableStopStartWorks (15s)
+2026-04-03T00:57:56.4070788Z   
+2026-04-03T00:57:59.4061848Z   [[32m+3[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.SpecifyingEnvPortInEndpointFlowsToEnv (18s)
+2026-04-03T00:57:59.4062888Z   
+2026-04-03T00:58:00.0927139Z   $ENDPOINTS: {"ports-flow-to-env-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"},{"Name":"http0","Uri":"http://localhost:44849"}]},"ports-flow-to-env-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"ports-flow-to-env-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"ports-flow-to-env-workera":{"Endpoints":[]}}
+2026-04-03T00:58:00.4460647Z [2026-04-03T00:58:00.2943564Z] HEARTBEAT | CPU: 29.7% | Mem: 2.6/31.3 GB (8%) | Disk: /:56G/290G(20%) | Net: 144 est, 85 listen, 303 tw | Docker: 0 containers | DCP: 8 procs (239.1%/596MB) [dcp(6614):84.4%/100MB, dcp(6634):27.9%/91MB, dcp(6708):14.2%/66MB, dcp(6752):20.0%/69MB, dcp(6762):25.0%/69MB, dcp(6764):20.8%/67MB, dcp(6765):20.8%/68MB, dcp(6784):26.0%/66MB] | Top: VBCSCompiler (PID: 5045, CPU: 193.0%, Mem: 899.9 MB), dotnet (PID: 6753, CPU: 118.0%, Mem: 86.5 MB), dotnet (PID: 6750, CPU: 115.0%, Mem: 85.4 MB), ps (PID: 6982, CPU: 100.0%, Mem: 4.6 MB), dotnet (PID: 6756, CPU: 87.5%, Mem: 76.0 MB), dcp (PID: 6614, CPU: 84.0%, Mem: 101.9 MB), dotnet (PID: 6754, CPU: 78.1%, Mem: 72.7 MB), dotnet (PID: 5333, CPU: 43.8%, Mem: 230.9 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 34.5%, Mem: 189.0 MB), dcp (PID: 6634, CPU: 25.3%, Mem: 91.0 MB)
+2026-04-03T00:58:02.4063994Z   [[32m+3[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.SpecifyingEnvPortInEndpointFlowsToEnv (21s)
+2026-04-03T00:58:02.4065034Z   
+2026-04-03T00:58:05.4067052Z   [[32m+4[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithBindMountWorksWithAbsolutePaths (24s)
+2026-04-03T00:58:05.4068742Z   
+2026-04-03T00:58:05.5074048Z [2026-04-03T00:58:05.4457105Z] HEARTBEAT | CPU: 13.5% | Mem: 2.4/31.3 GB (8%) | Disk: /:56G/290G(20%) | Net: 138 est, 66 listen, 305 tw | Docker: 0 containers | DCP: 1 procs (100.0%/70MB) [dcp(7319):100.0%/70MB] | Top: VBCSCompiler (PID: 5045, CPU: 176.0%, Mem: 899.7 MB), dcp (PID: 7319, CPU: 100.0%, Mem: 70.1 MB), dotnet (PID: 5333, CPU: 36.3%, Mem: 232.0 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 28.8%, Mem: 191.4 MB), dotnet (PID: 5332, CPU: 14.3%, Mem: 186.6 MB), Runner.Worker (PID: 2329, CPU: 3.5%, Mem: 132.7 MB), Heartbeat (PID: 5541, CPU: 2.9%, Mem: 56.1 MB), Runner.Listener (PID: 2313, CPU: 1.2%, Mem: 98.0 MB), Aspire.Hosting.Tests (PID: 5413, CPU: 1.1%, Mem: 65.4 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.6 MB)
+2026-04-03T00:58:06.3322265Z   $ENDPOINTS: {"docker-bindmount-absolute-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:36891"}]},"docker-bindmount-absolute-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:35503"}]},"docker-bindmount-absolute-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:45013"}]},"docker-bindmount-absolute-workera":{"Endpoints":[]}}
+2026-04-03T00:58:08.4068738Z   [[32m+4[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithBindMountWorksWithAbsolutePaths (27s)
+2026-04-03T00:58:08.4070067Z   
+2026-04-03T00:58:10.5824306Z   $ENDPOINTS: {"verify-container-continue-on-error-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:43829"}]},"verify-container-continue-on-error-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:32795"}]},"verify-container-continue-on-error-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:38475"}]},"verify-container-continue-on-error-workera":{"Endpoints":[]}}
+2026-04-03T00:58:10.5966388Z [2026-04-03T00:58:10.5075735Z] HEARTBEAT | CPU: 14.1% | Mem: 2.4/31.3 GB (8%) | Disk: /:56G/290G(20%) | Net: 142 est, 69 listen, 307 tw | Docker: 0 containers | DCP: 3 procs (201.3%/214MB) [dcp(7769):78.8%/89MB, dcp(7788):22.5%/81MB, dcp(7871):100.0%/45MB] | Top: VBCSCompiler (PID: 5045, CPU: 162.0%, Mem: 899.7 MB), dcp (PID: 7871, CPU: 100.0%, Mem: 59.2 MB), ps (PID: 7903, CPU: 100.0%, Mem: 4.5 MB), dcp (PID: 7769, CPU: 79.1%, Mem: 88.7 MB), docker (PID: 7868, CPU: 33.3%, Mem: 30.6 MB), dotnet (PID: 5333, CPU: 30.5%, Mem: 232.1 MB), dcp (PID: 7788, CPU: 28.5%, Mem: 83.0 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 25.6%, Mem: 194.8 MB), dotnet (PID: 5332, CPU: 12.3%, Mem: 186.7 MB), Runner.Worker (PID: 2329, CPU: 3.3%, Mem: 132.8 MB)
+2026-04-03T00:58:11.4071804Z   [[32m+6[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerSucceedsWithCreateFileContinueOnError (30s)
+2026-04-03T00:58:11.4073509Z   
+2026-04-03T00:58:14.4072802Z   [[32m+6[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerSucceedsWithCreateFileContinueOnError (33s)
+2026-04-03T00:58:14.4073942Z   
+2026-04-03T00:58:15.6598210Z [2026-04-03T00:58:15.5948480Z] HEARTBEAT | CPU: 27.2% | Mem: 2.6/31.3 GB (8%) | Disk: /:56G/290G(20%) | Net: 144 est, 67 listen, 308 tw | Docker: 0 containers | DCP: 2 procs (10.5%/154MB) [dcp(7788):9.6%/88MB, dcp(7871):0.9%/66MB] | Top: VBCSCompiler (PID: 5045, CPU: 150.0%, Mem: 858.7 MB), dotnet (PID: 5333, CPU: 26.6%, Mem: 232.2 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 22.7%, Mem: 205.2 MB), dotnet (PID: 5332, CPU: 11.3%, Mem: 186.9 MB), dcp (PID: 7788, CPU: 9.6%, Mem: 88.1 MB), Runner.Worker (PID: 2329, CPU: 3.2%, Mem: 133.0 MB), Heartbeat (PID: 5541, CPU: 2.2%, Mem: 58.9 MB), Runner.Listener (PID: 2313, CPU: 1.1%, Mem: 100.3 MB), dcp (PID: 7871, CPU: 0.9%, Mem: 65.6 MB), Aspire.Hosting.Tests (PID: 5413, CPU: 0.8%, Mem: 65.4 MB)
+2026-04-03T00:58:17.4075847Z   [[32m+7[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_UnsecuredAllowAnonymous_PassedToDashboardProcess (36s)
+2026-04-03T00:58:17.4077059Z   
+2026-04-03T00:58:18.5815434Z   $ENDPOINTS: {"dashboard-allow-anonymous-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:41229"}]},"dashboard-allow-anonymous-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:33503"}]},"dashboard-allow-anonymous-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:40905"}]},"dashboard-allow-anonymous-workera":{"Endpoints":[]}}
+2026-04-03T00:58:20.4078209Z   [[32m+8[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerCreateFile (39s)
+2026-04-03T00:58:20.4079421Z   
+2026-04-03T00:58:20.7282193Z [2026-04-03T00:58:20.6596338Z] HEARTBEAT | CPU: 20.2% | Mem: 2.5/31.3 GB (8%) | Disk: /:56G/290G(20%) | Net: 138 est, 69 listen, 318 tw | Docker: 0 containers | DCP: 1 procs (101.0%/70MB) [dcp(9142):101.0%/70MB] | Top: VBCSCompiler (PID: 5045, CPU: 139.0%, Mem: 858.7 MB), dcp (PID: 9142, CPU: 101.0%, Mem: 70.1 MB), dotnet (PID: 5333, CPU: 23.6%, Mem: 232.5 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 21.4%, Mem: 216.9 MB), dotnet (PID: 5332, CPU: 10.0%, Mem: 187.3 MB), Runner.Worker (PID: 2329, CPU: 3.1%, Mem: 133.2 MB), Heartbeat (PID: 5541, CPU: 2.2%, Mem: 61.1 MB), Runner.Listener (PID: 2313, CPU: 1.1%, Mem: 100.3 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.6 MB), Aspire.Hosting.Tests (PID: 5413, CPU: 0.7%, Mem: 65.4 MB)
+2026-04-03T00:58:21.4787418Z   $ENDPOINTS: {"verify-container-create-file-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:36951"}]},"verify-container-create-file-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:35757"}]},"verify-container-create-file-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:38315"}]},"verify-container-create-file-workera":{"Endpoints":[]}}
+2026-04-03T00:58:23.4079035Z   [[32m+8[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerCreateFile (42s)
+2026-04-03T00:58:23.4079900Z   
+2026-04-03T00:58:25.7892689Z [2026-04-03T00:58:25.7279691Z] HEARTBEAT | CPU: 15.3% | Mem: 2.4/31.3 GB (8%) | Disk: /:56G/290G(20%) | Net: 137 est, 70 listen, 320 tw | Docker: 0 containers | DCP: 1 procs (100.0%/68MB) [dcp(9697):100.0%/68MB] | Top: VBCSCompiler (PID: 5045, CPU: 130.0%, Mem: 858.7 MB), dcp (PID: 9697, CPU: 100.0%, Mem: 67.8 MB), dotnet (PID: 5333, CPU: 21.1%, Mem: 234.7 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 19.6%, Mem: 224.3 MB), dotnet (PID: 5332, CPU: 9.3%, Mem: 187.5 MB), Runner.Worker (PID: 2329, CPU: 3.0%, Mem: 133.2 MB), Heartbeat (PID: 5541, CPU: 2.0%, Mem: 62.5 MB), Runner.Listener (PID: 2313, CPU: 1.0%, Mem: 100.3 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.6 MB), Aspire.Hosting.Tests (PID: 5413, CPU: 0.6%, Mem: 65.4 MB)
+2026-04-03T00:58:25.8981365Z   $ENDPOINTS: {"log-stream-options-work-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"log-stream-options-work-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"log-stream-options-work-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"log-stream-options-work-workera":{"Endpoints":[]}}
+2026-04-03T00:58:26.4085735Z   [[32m+9[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.LogStreamOptionsWork (45s)
+2026-04-03T00:58:26.4086437Z   
+2026-04-03T00:58:29.4088897Z   [[32m+10[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.AllocatedPortsAssignedAfterHookRuns (48s)
+2026-04-03T00:58:29.4089755Z   
+2026-04-03T00:58:30.7833952Z   $ENDPOINTS: {"ports-assigned-after-hook-runs-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:46839"}]},"ports-assigned-after-hook-runs-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:45193"}]},"ports-assigned-after-hook-runs-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:39541"}]},"ports-assigned-after-hook-runs-workera":{"Endpoints":[]}}
+2026-04-03T00:58:30.9329283Z [2026-04-03T00:58:30.7890681Z] HEARTBEAT | CPU: 23.3% | Mem: 2.5/31.3 GB (8%) | Disk: /:56G/290G(20%) | Net: 141 est, 85 listen, 325 tw | Docker: 0 containers | DCP: 6 procs (350.9%/449MB) [dcp(10072):82.3%/91MB, dcp(10091):28.5%/86MB, dcp(10162):55.5%/68MB, dcp(10167):66.6%/69MB, dcp(10176):55.5%/68MB, dcp(10195):62.5%/66MB] | Top: VBCSCompiler (PID: 5045, CPU: 122.0%, Mem: 858.7 MB), dotnet (PID: 10174, CPU: 91.6%, Mem: 49.3 MB), dotnet (PID: 10178, CPU: 91.6%, Mem: 49.1 MB), dcp (PID: 10072, CPU: 82.2%, Mem: 91.7 MB), dotnet (PID: 10161, CPU: 69.2%, Mem: 47.4 MB), dotnet (PID: 10163, CPU: 66.6%, Mem: 45.5 MB), dcp (PID: 10167, CPU: 50.0%, Mem: 69.1 MB), dcp (PID: 10195, CPU: 45.4%, Mem: 66.3 MB), dcp (PID: 10162, CPU: 41.6%, Mem: 68.2 MB), dcp (PID: 10176, CPU: 41.6%, Mem: 68.2 MB)
+2026-04-03T00:58:32.4091835Z   [[32m+11[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.BeforeResourceStartedEvent_NotFiredForExplicitStartOnInitialCreation (51s)
+2026-04-03T00:58:32.4093968Z   
+2026-04-03T00:58:35.1159162Z   $ENDPOINTS: {"before-start-event-explicit-start-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"before-start-event-explicit-start-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"before-start-event-explicit-start-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"before-start-event-explicit-start-workera":{"Endpoints":[]}}
+2026-04-03T00:58:35.4118957Z   [[32m+11[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.BeforeResourceStartedEvent_NotFiredForExplicitStartOnInitialCreation (54s)
+2026-04-03T00:58:35.4150857Z   
+2026-04-03T00:58:35.9942863Z [2026-04-03T00:58:35.9326227Z] HEARTBEAT | CPU: 18.5% | Mem: 2.5/31.3 GB (8%) | Disk: /:56G/290G(20%) | Net: 143 est, 74 listen, 327 tw | Docker: 0 containers | DCP: 5 procs (138.2%/382MB) [dcp(10346):83.2%/96MB, dcp(10364):26.4%/87MB, dcp(10436):10.1%/67MB, dcp(10438):10.1%/66MB, dcp(10440):8.4%/66MB] | Top: VBCSCompiler (PID: 5045, CPU: 115.0%, Mem: 858.5 MB), dcp (PID: 10346, CPU: 83.0%, Mem: 96.1 MB), dcp (PID: 10364, CPU: 26.1%, Mem: 86.5 MB), dotnet (PID: 5333, CPU: 17.3%, Mem: 235.8 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 16.9%, Mem: 227.4 MB), dcp (PID: 10436, CPU: 10.0%, Mem: 66.7 MB), dcp (PID: 10438, CPU: 10.0%, Mem: 66.2 MB), dcp (PID: 10440, CPU: 8.3%, Mem: 66.3 MB), dotnet (PID: 5332, CPU: 7.7%, Mem: 187.6 MB), Runner.Worker (PID: 2329, CPU: 2.8%, Mem: 133.2 MB)
+2026-04-03T00:58:38.2305464Z   $ENDPOINTS: {"docker-entrypoint-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:44767"}]},"docker-entrypoint-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:36637"}]},"docker-entrypoint-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:46775"}]},"docker-entrypoint-workera":{"Endpoints":[]}}
+2026-04-03T00:58:38.4103814Z   [[32m+12[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithEntrypointWorks (57s)
+2026-04-03T00:58:38.4106329Z   
+2026-04-03T00:58:41.0610884Z [2026-04-03T00:58:40.9940641Z] HEARTBEAT | CPU: 29.5% | Mem: 2.9/31.3 GB (9%) | Disk: /:56G/290G(20%) | Net: 152 est, 93 listen, 331 tw | Docker: 0 containers | DCP: 8 procs (45.0%/583MB) [dcp(10594):27.4%/93MB, dcp(10612):6.7%/88MB, dcp(10684):2.0%/68MB, dcp(10725):1.7%/67MB, dcp(10761):2.1%/66MB, dcp(10778):1.7%/68MB, dcp(10780):1.7%/68MB, dcp(10782):1.7%/66MB] | Top: dotnet (PID: 10723, CPU: 113.0%, Mem: 199.3 MB), VBCSCompiler (PID: 5045, CPU: 108.0%, Mem: 858.7 MB), dotnet (PID: 10754, CPU: 52.4%, Mem: 144.3 MB), dotnet (PID: 10774, CPU: 50.8%, Mem: 145.1 MB), dotnet (PID: 10768, CPU: 48.0%, Mem: 140.1 MB), dcp (PID: 10594, CPU: 27.3%, Mem: 93.0 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 16.0%, Mem: 227.6 MB), dotnet (PID: 5333, CPU: 16.0%, Mem: 236.4 MB), TestProject.WorkerA (PID: 11008, CPU: 13.2%, Mem: 42.1 MB), TestProject.ServiceC (PID: 11026, CPU: 12.7%, Mem: 58.9 MB)
+2026-04-03T00:58:41.4105148Z   [[32m+12[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithEntrypointWorks (1m 00s)
+2026-04-03T00:58:41.4106111Z   
+2026-04-03T00:58:44.4107628Z   [[32m+12[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithEntrypointWorks (1m 03s)
+2026-04-03T00:58:44.4109019Z   
+2026-04-03T00:58:46.1242272Z [2026-04-03T00:58:46.0611501Z] HEARTBEAT | CPU: 6.2% | Mem: 3.0/31.3 GB (10%) | Disk: /:56G/290G(20%) | Net: 110 est, 96 listen, 33 tw | Docker: 0 containers | DCP: 8 procs (19.7%/586MB) [dcp(10594):12.7%/93MB, dcp(10612):3.1%/89MB, dcp(10684):0.7%/68MB, dcp(10725):0.7%/67MB, dcp(10761):0.7%/66MB, dcp(10778):0.6%/68MB, dcp(10780):0.6%/68MB, dcp(10782):0.6%/66MB] | Top: VBCSCompiler (PID: 5045, CPU: 103.0%, Mem: 858.7 MB), dotnet (PID: 10723, CPU: 51.0%, Mem: 223.7 MB), dotnet (PID: 10754, CPU: 21.9%, Mem: 149.3 MB), dotnet (PID: 10774, CPU: 21.0%, Mem: 149.3 MB), dotnet (PID: 10768, CPU: 19.6%, Mem: 143.9 MB), dotnet (PID: 5333, CPU: 14.8%, Mem: 236.8 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 14.8%, Mem: 227.6 MB), dcp (PID: 10594, CPU: 12.7%, Mem: 93.0 MB), dotnet (PID: 5332, CPU: 6.8%, Mem: 190.6 MB), TestProject.WorkerA (PID: 11008, CPU: 3.5%, Mem: 42.2 MB)
+2026-04-03T00:58:47.4109175Z   [[32m+12[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithEntrypointWorks (1m 06s)
+2026-04-03T00:58:47.4110687Z   
+2026-04-03T00:58:50.4112780Z   [[32m+12[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithEntrypointWorks (1m 09s)
+2026-04-03T00:58:50.4114396Z   
+2026-04-03T00:58:51.1855145Z [2026-04-03T00:58:51.1240880Z] HEARTBEAT | CPU: 1.4% | Mem: 3.0/31.3 GB (9%) | Disk: /:56G/290G(20%) | Net: 33 est, 96 listen, 34 tw | Docker: 0 containers | DCP: 8 procs (12.6%/586MB) [dcp(10594):8.4%/93MB, dcp(10612):2.0%/89MB, dcp(10684):0.4%/68MB, dcp(10725):0.4%/67MB, dcp(10761):0.5%/67MB, dcp(10778):0.3%/68MB, dcp(10780):0.3%/69MB, dcp(10782):0.3%/66MB] | Top: VBCSCompiler (PID: 5045, CPU: 98.1%, Mem: 858.7 MB), dotnet (PID: 10723, CPU: 31.2%, Mem: 223.8 MB), dotnet (PID: 5333, CPU: 13.8%, Mem: 236.9 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 13.7%, Mem: 224.4 MB), dotnet (PID: 10754, CPU: 13.4%, Mem: 149.3 MB), dotnet (PID: 10774, CPU: 12.9%, Mem: 149.4 MB), dotnet (PID: 10768, CPU: 12.0%, Mem: 144.0 MB), dcp (PID: 10594, CPU: 8.4%, Mem: 93.0 MB), dotnet (PID: 5332, CPU: 6.4%, Mem: 191.9 MB), Runner.Worker (PID: 2329, CPU: 2.6%, Mem: 133.2 MB)
+2026-04-03T00:58:53.4117491Z   [[32m+12[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithEntrypointWorks (1m 12s)
+2026-04-03T00:58:53.4118356Z   
+2026-04-03T00:58:56.2469396Z [2026-04-03T00:58:56.1853581Z] HEARTBEAT | CPU: 1.3% | Mem: 3.0/31.3 GB (9%) | Disk: /:56G/290G(20%) | Net: 28 est, 96 listen, 32 tw | Docker: 0 containers | DCP: 8 procs (9.3%/586MB) [dcp(10594):6.3%/93MB, dcp(10612):1.5%/89MB, dcp(10684):0.3%/68MB, dcp(10725):0.3%/67MB, dcp(10761):0.3%/67MB, dcp(10778):0.2%/68MB, dcp(10780):0.2%/69MB, dcp(10782):0.2%/66MB] | Top: VBCSCompiler (PID: 5045, CPU: 93.4%, Mem: 858.7 MB), dotnet (PID: 10723, CPU: 22.5%, Mem: 223.9 MB), dotnet (PID: 5333, CPU: 12.9%, Mem: 236.9 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 12.8%, Mem: 224.4 MB), dotnet (PID: 10754, CPU: 9.6%, Mem: 149.4 MB), dotnet (PID: 10774, CPU: 9.3%, Mem: 149.5 MB), dotnet (PID: 10768, CPU: 8.6%, Mem: 144.0 MB), dcp (PID: 10594, CPU: 6.3%, Mem: 93.0 MB), dotnet (PID: 5332, CPU: 6.1%, Mem: 192.7 MB), Runner.Worker (PID: 2329, CPU: 2.5%, Mem: 133.2 MB)
+2026-04-03T00:58:56.4119154Z   [[32m+12[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithEntrypointWorks (1m 15s)
+2026-04-03T00:58:56.4150342Z   
+2026-04-03T00:58:59.4120592Z   [[32m+12[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithEntrypointWorks (1m 18s)
+2026-04-03T00:58:59.4121437Z   
+2026-04-03T00:59:01.3085820Z [2026-04-03T00:59:01.2468738Z] HEARTBEAT | CPU: 0.6% | Mem: 2.9/31.3 GB (9%) | Disk: /:56G/290G(20%) | Net: 28 est, 96 listen, 29 tw | Docker: 0 containers | DCP: 8 procs (7.7%/587MB) [dcp(10594):5.1%/93MB, dcp(10612):1.3%/89MB, dcp(10684):0.2%/68MB, dcp(10725):0.2%/67MB, dcp(10761):0.3%/67MB, dcp(10778):0.2%/68MB, dcp(10780):0.2%/69MB, dcp(10782):0.2%/66MB] | Top: VBCSCompiler (PID: 5045, CPU: 89.2%, Mem: 858.6 MB), dotnet (PID: 10723, CPU: 17.6%, Mem: 223.7 MB), dotnet (PID: 5333, CPU: 12.1%, Mem: 236.9 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 12.0%, Mem: 223.9 MB), dotnet (PID: 10754, CPU: 7.5%, Mem: 149.3 MB), dotnet (PID: 10774, CPU: 7.2%, Mem: 149.4 MB), dotnet (PID: 10768, CPU: 6.8%, Mem: 143.9 MB), dotnet (PID: 5332, CPU: 5.7%, Mem: 192.8 MB), dcp (PID: 10594, CPU: 5.1%, Mem: 93.0 MB), Runner.Worker (PID: 2329, CPU: 2.4%, Mem: 133.2 MB)
+2026-04-03T00:59:02.4123051Z   [[32m+12[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithEntrypointWorks (1m 21s)
+2026-04-03T00:59:02.4124047Z   
+2026-04-03T00:59:05.4125428Z   [[32m+12[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithEntrypointWorks (1m 24s)
+2026-04-03T00:59:05.4126829Z   
+2026-04-03T00:59:06.3690760Z [2026-04-03T00:59:06.3084707Z] HEARTBEAT | CPU: 0.4% | Mem: 2.9/31.3 GB (9%) | Disk: /:56G/290G(20%) | Net: 28 est, 96 listen, 29 tw | Docker: 0 containers | DCP: 8 procs (6.5%/587MB) [dcp(10594):4.4%/93MB, dcp(10612):1.0%/89MB, dcp(10684):0.2%/68MB, dcp(10725):0.2%/67MB, dcp(10761):0.2%/67MB, dcp(10778):0.2%/68MB, dcp(10780):0.2%/69MB, dcp(10782):0.1%/66MB] | Top: VBCSCompiler (PID: 5045, CPU: 85.4%, Mem: 858.5 MB), dotnet (PID: 10723, CPU: 14.4%, Mem: 223.8 MB), dotnet (PID: 5333, CPU: 11.4%, Mem: 236.9 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 11.3%, Mem: 223.9 MB), dotnet (PID: 10754, CPU: 6.2%, Mem: 149.5 MB), dotnet (PID: 10774, CPU: 5.9%, Mem: 149.3 MB), dotnet (PID: 10768, CPU: 5.6%, Mem: 144.0 MB), dotnet (PID: 5332, CPU: 5.4%, Mem: 192.8 MB), dcp (PID: 10594, CPU: 4.4%, Mem: 93.0 MB), Runner.Worker (PID: 2329, CPU: 2.4%, Mem: 133.2 MB)
+2026-04-03T00:59:08.4126658Z   [[32m+12[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithEntrypointWorks (1m 27s)
+2026-04-03T00:59:08.4127583Z   
+2026-04-03T00:59:11.4128253Z   [[32m+13[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyRedisWithCertificateKeyPair (1m 30s)
+2026-04-03T00:59:11.4129013Z   
+2026-04-03T00:59:11.4294448Z [2026-04-03T00:59:11.3689593Z] HEARTBEAT | CPU: 8.5% | Mem: 2.2/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 12 est, 74 listen, 41 tw | Docker: 0 containers | DCP: 1 procs (100.0%/68MB) [dcp(12468):100.0%/68MB] | Top: dcp (PID: 12468, CPU: 100.0%, Mem: 68.0 MB), VBCSCompiler (PID: 5045, CPU: 81.9%, Mem: 744.1 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 11.2%, Mem: 225.6 MB), dotnet (PID: 5333, CPU: 10.8%, Mem: 237.0 MB), dotnet (PID: 5332, CPU: 5.1%, Mem: 192.8 MB), Runner.Worker (PID: 2329, CPU: 2.3%, Mem: 133.2 MB), Heartbeat (PID: 5541, CPU: 1.2%, Mem: 71.3 MB), Runner.Listener (PID: 2313, CPU: 0.8%, Mem: 101.0 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.6 MB), u32:0-ext4-rsv-conversion] (PID: 2328, CPU: 0.4%, Mem: 0.0 MB)
+2026-04-03T00:59:12.8163870Z   $ENDPOINTS: {"verify-redis-with-certificate-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:33625"}]},"verify-redis-with-certificate-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:40911"}]},"verify-redis-with-certificate-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:32923"}]},"verify-redis-with-certificate-workera":{"Endpoints":[]}}
+2026-04-03T00:59:14.4131934Z   [[32m+13[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyRedisWithCertificateKeyPair (1m 33s)
+2026-04-03T00:59:14.4132813Z   
+2026-04-03T00:59:16.4901058Z [2026-04-03T00:59:16.4291976Z] HEARTBEAT | CPU: 15.0% | Mem: 2.3/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 18 est, 76 listen, 38 tw | Docker: 0 containers | DCP: 4 procs (54.0%/326MB) [dcp(12468):43.5%/102MB, dcp(12510):8.2%/91MB, dcp(12583):1.0%/64MB, dcp(12726):1.3%/68MB] | Top: VBCSCompiler (PID: 5045, CPU: 78.7%, Mem: 596.3 MB), dcp (PID: 12468, CPU: 43.4%, Mem: 102.4 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 10.8%, Mem: 226.4 MB), dotnet (PID: 5333, CPU: 10.2%, Mem: 237.0 MB), dcp (PID: 12510, CPU: 8.2%, Mem: 91.1 MB), dotnet (PID: 5332, CPU: 4.9%, Mem: 192.8 MB), Runner.Worker (PID: 2329, CPU: 2.2%, Mem: 133.2 MB), dcp (PID: 12726, CPU: 1.3%, Mem: 68.4 MB), Heartbeat (PID: 5541, CPU: 1.1%, Mem: 71.3 MB), dcp (PID: 12583, CPU: 1.0%, Mem: 63.7 MB)
+2026-04-03T00:59:17.4135064Z   [[32m+13[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyRedisWithCertificateKeyPair (1m 36s)
+2026-04-03T00:59:17.4136031Z   
+2026-04-03T00:59:20.4138272Z   [[32m+13[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyRedisWithCertificateKeyPair (1m 39s)
+2026-04-03T00:59:20.4139284Z   
+2026-04-03T00:59:23.0698950Z [2026-04-03T00:59:21.4899714Z] HEARTBEAT | CPU: 1.0% | Mem: 2.3/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 18 est, 77 listen, 32 tw | Docker: 1 containers (CPU: 0.2%, Mem: 0.0%) | DCP: 4 procs (26.3%/326MB) [dcp(12468):22.2%/102MB, dcp(12510):3.3%/91MB, dcp(12583):0.4%/64MB, dcp(12726):0.4%/69MB] | Top: VBCSCompiler (PID: 5045, CPU: 74.8%, Mem: 596.3 MB), dcp (PID: 12468, CPU: 22.2%, Mem: 102.4 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 10.2%, Mem: 226.4 MB), dotnet (PID: 5333, CPU: 9.6%, Mem: 237.0 MB), dotnet (PID: 5332, CPU: 4.6%, Mem: 192.8 MB), dcp (PID: 12510, CPU: 3.3%, Mem: 91.1 MB), Runner.Worker (PID: 2329, CPU: 2.2%, Mem: 133.2 MB), Heartbeat (PID: 5541, CPU: 1.1%, Mem: 71.3 MB), Runner.Listener (PID: 2313, CPU: 0.7%, Mem: 102.7 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.6 MB)
+2026-04-03T00:59:23.4140930Z   [[32m+13[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyRedisWithCertificateKeyPair (1m 42s)
+2026-04-03T00:59:23.4142007Z   
+2026-04-03T00:59:26.4143277Z   [[32m+13[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyRedisWithCertificateKeyPair (1m 45s)
+2026-04-03T00:59:26.4144477Z   
+2026-04-03T00:59:28.1284134Z [2026-04-03T00:59:28.0697467Z] HEARTBEAT | CPU: 0.9% | Mem: 2.2/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 18 est, 76 listen, 25 tw | Docker: 0 containers | DCP: 4 procs (19.5%/327MB) [dcp(12468):16.4%/102MB, dcp(12510):2.5%/90MB, dcp(12583):0.3%/66MB, dcp(12726):0.3%/69MB] | Top: VBCSCompiler (PID: 5045, CPU: 72.1%, Mem: 596.3 MB), dcp (PID: 12468, CPU: 16.4%, Mem: 102.4 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 9.8%, Mem: 226.4 MB), dotnet (PID: 5333, CPU: 9.1%, Mem: 237.0 MB), dotnet (PID: 5332, CPU: 4.4%, Mem: 192.8 MB), dcp (PID: 12510, CPU: 2.5%, Mem: 90.3 MB), Runner.Worker (PID: 2329, CPU: 2.1%, Mem: 133.2 MB), Heartbeat (PID: 5541, CPU: 1.0%, Mem: 71.3 MB), Runner.Listener (PID: 2313, CPU: 0.7%, Mem: 102.7 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.6 MB)
+2026-04-03T00:59:29.4145308Z   [[32m+14[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.PersistentNetworkCreatedIfPersistentContainers(createPersistentContainer: True) (1m 48s)
+2026-04-03T00:59:29.4146351Z   
+2026-04-03T00:59:32.4145354Z   [[32m+14[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.PersistentNetworkCreatedIfPersistentContainers(createPersistentContainer: True) (1m 51s)
+2026-04-03T00:59:32.4146557Z   
+2026-04-03T00:59:33.1880045Z [2026-04-03T00:59:33.1282875Z] HEARTBEAT | CPU: 10.1% | Mem: 2.2/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 18 est, 77 listen, 25 tw | Docker: 0 containers | DCP: 4 procs (102.2%/302MB) [dcp(13324):77.6%/90MB, dcp(13344):12.6%/79MB, dcp(13418):6.0%/67MB, dcp(13420):6.0%/66MB] | Top: dcp (PID: 13324, CPU: 77.4%, Mem: 89.5 MB), VBCSCompiler (PID: 5045, CPU: 69.6%, Mem: 596.3 MB), dcp (PID: 13344, CPU: 12.5%, Mem: 79.4 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 9.5%, Mem: 232.6 MB), dotnet (PID: 5333, CPU: 8.7%, Mem: 237.0 MB), dcp (PID: 13418, CPU: 5.9%, Mem: 67.1 MB), dcp (PID: 13420, CPU: 5.9%, Mem: 66.1 MB), dotnet (PID: 5332, CPU: 4.2%, Mem: 192.7 MB), Runner.Worker (PID: 2329, CPU: 2.1%, Mem: 133.2 MB), docker (PID: 13413, CPU: 1.4%, Mem: 32.4 MB)
+2026-04-03T00:59:35.4151443Z   [[32m+14[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.PersistentNetworkCreatedIfPersistentContainers(createPersistentContainer: True) (1m 54s)
+2026-04-03T00:59:35.4152720Z   
+2026-04-03T00:59:38.2467960Z [2026-04-03T00:59:38.1878712Z] HEARTBEAT | CPU: 5.2% | Mem: 2.1/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 12 est, 76 listen, 25 tw | Docker: 0 containers | DCP: 2 procs (103.1%/151MB) [dcp(13344):3.1%/84MB, dcp(13833):100.0%/68MB] | Top: dcp (PID: 13833, CPU: 100.0%, Mem: 67.8 MB), VBCSCompiler (PID: 5045, CPU: 67.2%, Mem: 596.3 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 9.2%, Mem: 232.7 MB), dotnet (PID: 5333, CPU: 8.4%, Mem: 237.0 MB), dotnet (PID: 5332, CPU: 4.0%, Mem: 192.6 MB), dcp (PID: 13344, CPU: 3.1%, Mem: 83.7 MB), Runner.Worker (PID: 2329, CPU: 2.0%, Mem: 133.2 MB), Heartbeat (PID: 5541, CPU: 0.9%, Mem: 71.3 MB), Runner.Listener (PID: 2313, CPU: 0.7%, Mem: 99.6 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.6 MB)
+2026-04-03T00:59:38.4150605Z   [[32m+15[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.PersistentNetworkCreatedIfPersistentContainers(createPersistentContainer: False) (1m 57s)
+2026-04-03T00:59:38.4152203Z   
+2026-04-03T00:59:41.4153622Z   [[32m+16[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.AfterResourcesCreatedLifecycleHookWorks (2m 00s)
+2026-04-03T00:59:41.4154640Z   
+2026-04-03T00:59:43.3051773Z [2026-04-03T00:59:43.2465528Z] HEARTBEAT | CPU: 9.1% | Mem: 2.0/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 12 est, 77 listen, 23 tw | Docker: 0 containers | DCP: 1 procs (100.0%/69MB) [dcp(14200):100.0%/69MB] | Top: dcp (PID: 14200, CPU: 100.0%, Mem: 69.5 MB), VBCSCompiler (PID: 5045, CPU: 65.1%, Mem: 548.1 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 9.0%, Mem: 233.0 MB), dotnet (PID: 5333, CPU: 8.0%, Mem: 237.0 MB), dotnet (PID: 5332, CPU: 3.8%, Mem: 192.6 MB), Runner.Worker (PID: 2329, CPU: 2.0%, Mem: 133.2 MB), Heartbeat (PID: 5541, CPU: 0.9%, Mem: 71.4 MB), Runner.Listener (PID: 2313, CPU: 0.7%, Mem: 99.6 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.6 MB), dockerd (PID: 1502, CPU: 0.5%, Mem: 85.7 MB)
+2026-04-03T00:59:44.4154217Z   [[32m+16[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.AfterResourcesCreatedLifecycleHookWorks (2m 03s)
+2026-04-03T00:59:44.4155329Z   
+2026-04-03T00:59:47.4156237Z   [[32m+16[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.AfterResourcesCreatedLifecycleHookWorks (2m 06s)
+2026-04-03T00:59:47.4157308Z   
+2026-04-03T00:59:49.8828373Z [2026-04-03T00:59:48.3050292Z] HEARTBEAT | CPU: 4.5% | Mem: 2.2/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 18 est, 80 listen, 23 tw | Docker: 1 containers (CPU: 0.2%, Mem: 0.0%) | DCP: 4 procs (39.4%/311MB) [dcp(14200):35.8%/91MB, dcp(14234):2.2%/85MB, dcp(14302):0.7%/69MB, dcp(14368):0.7%/67MB] | Top: VBCSCompiler (PID: 5045, CPU: 62.4%, Mem: 549.0 MB), dcp (PID: 14200, CPU: 35.8%, Mem: 91.0 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 8.7%, Mem: 233.1 MB), dotnet (PID: 5333, CPU: 7.6%, Mem: 237.0 MB), dotnet (PID: 5332, CPU: 3.6%, Mem: 192.6 MB), dcp (PID: 14234, CPU: 2.2%, Mem: 85.0 MB), Runner.Worker (PID: 2329, CPU: 1.9%, Mem: 133.2 MB), Heartbeat (PID: 5541, CPU: 0.9%, Mem: 71.4 MB), dcp (PID: 14368, CPU: 0.7%, Mem: 66.9 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.6 MB)
+2026-04-03T00:59:50.4156763Z   [[32m+16[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.AfterResourcesCreatedLifecycleHookWorks (2m 09s)
+2026-04-03T00:59:50.4158054Z   
+2026-04-03T00:59:53.4160755Z   [[32m+16[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.AfterResourcesCreatedLifecycleHookWorks (2m 12s)
+2026-04-03T00:59:53.4161839Z   
+2026-04-03T00:59:56.4162078Z   [[32m+18[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithVolumeWorksWithName (2m 15s)
+2026-04-03T00:59:56.4163112Z   
+2026-04-03T00:59:56.4584142Z [2026-04-03T00:59:54.8827159Z] HEARTBEAT | CPU: 1.8% | Mem: 2.2/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 18 est, 81 listen, 22 tw | Docker: 1 containers (CPU: 0.0%, Mem: 0.0%) | DCP: 5 procs (122.5%/380MB) [dcp(14200):20.9%/91MB, dcp(14234):1.0%/85MB, dcp(14302):0.3%/69MB, dcp(14368):0.3%/67MB, dcp(14682):100.0%/68MB] | Top: dcp (PID: 14682, CPU: 101.0%, Mem: 68.0 MB), VBCSCompiler (PID: 5045, CPU: 59.9%, Mem: 549.0 MB), dcp (PID: 14200, CPU: 20.9%, Mem: 91.0 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 8.4%, Mem: 233.6 MB), dotnet (PID: 5333, CPU: 7.2%, Mem: 236.9 MB), dotnet (PID: 5332, CPU: 3.5%, Mem: 192.6 MB), Runner.Worker (PID: 2329, CPU: 1.9%, Mem: 133.2 MB), dcp (PID: 14234, CPU: 1.0%, Mem: 85.1 MB), Heartbeat (PID: 5541, CPU: 0.8%, Mem: 71.4 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.6 MB)
+2026-04-03T00:59:57.2784741Z   $ENDPOINTS: {"docker-volume-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:37863"}]},"docker-volume-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:45233"}]},"docker-volume-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:39205"}]},"docker-volume-workera":{"Endpoints":[]}}
+2026-04-03T00:59:59.4162470Z   [[32m+18[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithVolumeWorksWithName (2m 18s)
+2026-04-03T00:59:59.4163380Z   
+2026-04-03T01:00:01.5217479Z [2026-04-03T01:00:01.4580761Z] HEARTBEAT | CPU: 14.4% | Mem: 2.2/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 24 est, 84 listen, 23 tw | Docker: 0 containers | DCP: 3 procs (118.9%/250MB) [dcp(14200):15.9%/91MB, dcp(14234):1.0%/87MB, dcp(15558):102.0%/72MB] | Top: dotnet (PID: 15578, CPU: 110.0%, Mem: 82.6 MB), dcp (PID: 15558, CPU: 100.0%, Mem: 72.1 MB), VBCSCompiler (PID: 5045, CPU: 58.2%, Mem: 549.0 MB), dotnet (PID: 15500, CPU: 30.1%, Mem: 72.2 MB), dcp (PID: 14200, CPU: 15.9%, Mem: 91.0 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 8.3%, Mem: 235.5 MB), dotnet (PID: 5333, CPU: 7.0%, Mem: 236.9 MB), dotnet (PID: 5332, CPU: 3.4%, Mem: 192.6 MB), Runner.Worker (PID: 2329, CPU: 1.8%, Mem: 133.2 MB), dcp (PID: 14234, CPU: 1.0%, Mem: 87.3 MB)
+2026-04-03T01:00:02.4164404Z   [[32m+20[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_DashboardAuthConfig_PassedToDashboardProcess(tokenEnvVarName: "ASPIRE_DASHBOARD_FRONTEND_BROWSERTOKEN") (2m 21s)
+2026-04-03T01:00:02.4165472Z   
+2026-04-03T01:00:02.7896360Z   $ENDPOINTS: {"dashboard-auth-config-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:37413"}]},"dashboard-auth-config-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:32989"}]},"dashboard-auth-config-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:37435"}]},"dashboard-auth-config-workera":{"Endpoints":[]}}
+2026-04-03T01:00:05.4167736Z   [[32m+21[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_DashboardAuthConfig_PassedToDashboardProcess(tokenEnvVarName: "DOTNET_DASHBOARD_FRONTEND_BROWSERTOKEN") (2m 24s)
+2026-04-03T01:00:05.4169137Z   
+2026-04-03T01:00:05.8655434Z   $ENDPOINTS: {"dashboard-auth-config-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:35205"}]},"dashboard-auth-config-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:37627"}]},"dashboard-auth-config-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:32811"}]},"dashboard-auth-config-workera":{"Endpoints":[]}}
+2026-04-03T01:00:06.5820613Z [2026-04-03T01:00:06.5215808Z] HEARTBEAT | CPU: 24.0% | Mem: 2.3/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 24 est, 85 listen, 37 tw | Docker: 0 containers | DCP: 8 procs (137.7%/634MB) [dcp(14200):12.7%/91MB, dcp(14234):0.8%/87MB, dcp(15908):66.2%/100MB, dcp(15961):29.0%/87MB, dcp(16037):7.2%/66MB, dcp(16038):5.7%/66MB, dcp(16064):8.8%/68MB, dcp(16066):7.3%/68MB] | Top: dcp (PID: 15908, CPU: 65.6%, Mem: 100.5 MB), VBCSCompiler (PID: 5045, CPU: 56.5%, Mem: 549.0 MB), dcp (PID: 15961, CPU: 28.5%, Mem: 86.8 MB), dcp (PID: 14200, CPU: 12.7%, Mem: 91.0 MB), dcp (PID: 16064, CPU: 8.5%, Mem: 67.6 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 8.3%, Mem: 244.0 MB), dcp (PID: 16066, CPU: 7.1%, Mem: 68.4 MB), dcp (PID: 16037, CPU: 7.0%, Mem: 66.5 MB), dotnet (PID: 5333, CPU: 6.7%, Mem: 236.9 MB), dcp (PID: 16038, CPU: 5.6%, Mem: 65.5 MB)
+2026-04-03T01:00:08.4169560Z   [[32m+22[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerStopStartWorks (2m 27s)
+2026-04-03T01:00:08.4171408Z   
+2026-04-03T01:00:08.9853852Z   $ENDPOINTS: {"container-start-stop-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"container-start-stop-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"container-start-stop-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"container-start-stop-workera":{"Endpoints":[]}}
+2026-04-03T01:00:11.4172080Z   [[32m+22[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerStopStartWorks (2m 30s)
+2026-04-03T01:00:11.4173366Z   
+2026-04-03T01:00:11.6471467Z [2026-04-03T01:00:11.5818753Z] HEARTBEAT | CPU: 31.5% | Mem: 2.7/31.3 GB (9%) | Disk: /:56G/290G(20%) | Net: 33 est, 105 listen, 30 tw | Docker: 0 containers | DCP: 10 procs (61.9%/764MB) [dcp(14200):10.6%/91MB, dcp(14234):0.6%/87MB, dcp(16225):33.0%/95MB, dcp(16243):6.5%/92MB, dcp(16320):1.8%/65MB, dcp(16375):1.9%/69MB, dcp(16379):2.2%/65MB, dcp(16381):1.9%/67MB, dcp(16382):1.5%/67MB, dcp(16407):1.9%/68MB] | Top: dotnet (PID: 16368, CPU: 117.0%, Mem: 208.2 MB), dotnet (PID: 16370, CPU: 94.6%, Mem: 158.9 MB), dotnet (PID: 16373, CPU: 67.6%, Mem: 140.8 MB), dotnet (PID: 16380, CPU: 59.3%, Mem: 147.4 MB), VBCSCompiler (PID: 5045, CPU: 55.0%, Mem: 539.7 MB), dcp (PID: 16225, CPU: 33.0%, Mem: 94.8 MB), TestProject.WorkerA (PID: 16652, CPU: 15.2%, Mem: 42.5 MB), TestProject.ServiceC (PID: 16717, CPU: 14.9%, Mem: 58.9 MB), TestProject.ServiceB (PID: 16718, CPU: 14.3%, Mem: 58.9 MB), dcp (PID: 14200, CPU: 10.6%, Mem: 91.0 MB)
+2026-04-03T01:00:14.4173212Z   [[32m+22[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerStopStartWorks (2m 33s)
+2026-04-03T01:00:14.4174193Z   
+2026-04-03T01:00:16.7101653Z [2026-04-03T01:00:16.6467870Z] HEARTBEAT | CPU: 12.5% | Mem: 2.9/31.3 GB (9%) | Disk: /:56G/290G(20%) | Net: 34 est, 108 listen, 28 tw | Docker: 0 containers | DCP: 10 procs (35.3%/768MB) [dcp(14200):9.1%/91MB, dcp(14234):0.6%/87MB, dcp(16225):16.5%/95MB, dcp(16243):5.0%/91MB, dcp(16320):0.6%/65MB, dcp(16375):0.6%/69MB, dcp(16381):0.6%/67MB, dcp(16382):0.5%/69MB, dcp(16407):0.6%/69MB, dcp(17705):1.2%/66MB] | Top: dotnet (PID: 16368, CPU: 57.6%, Mem: 218.1 MB), VBCSCompiler (PID: 5045, CPU: 53.5%, Mem: 539.7 MB), dotnet (PID: 16370, CPU: 40.0%, Mem: 161.9 MB), dotnet (PID: 16373, CPU: 26.1%, Mem: 146.0 MB), dotnet (PID: 16380, CPU: 23.5%, Mem: 149.9 MB), dcp (PID: 16225, CPU: 16.5%, Mem: 95.0 MB), dcp (PID: 14200, CPU: 9.1%, Mem: 91.0 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 7.9%, Mem: 246.8 MB), dotnet (PID: 5333, CPU: 6.3%, Mem: 237.0 MB), dcp (PID: 16243, CPU: 5.0%, Mem: 90.6 MB)
+2026-04-03T01:00:17.4176976Z   [[32m+22[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerStopStartWorks (2m 36s)
+2026-04-03T01:00:17.4178442Z   
+2026-04-03T01:00:20.4176808Z   [[32m+22[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerStopStartWorks (2m 39s)
+2026-04-03T01:00:21.7713308Z   
+2026-04-03T01:00:21.7715509Z [2026-04-03T01:00:21.7102425Z] HEARTBEAT | CPU: 5.6% | Mem: 2.2/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 16 est, 84 listen, 40 tw | Docker: 0 containers | DCP: 4 procs (118.1%/340MB) [dcp(14200):8.0%/91MB, dcp(14234):0.5%/87MB, dcp(16243):5.6%/92MB, dcp(18413):104.0%/70MB] | Top: dcp (PID: 18413, CPU: 100.0%, Mem: 69.5 MB), VBCSCompiler (PID: 5045, CPU: 52.1%, Mem: 539.7 MB), dcp (PID: 14200, CPU: 8.0%, Mem: 91.0 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 7.8%, Mem: 251.0 MB), dotnet (PID: 5333, CPU: 6.1%, Mem: 237.0 MB), dcp (PID: 16243, CPU: 5.6%, Mem: 92.3 MB), dotnet (PID: 5332, CPU: 3.0%, Mem: 192.7 MB), Runner.Worker (PID: 2329, CPU: 1.7%, Mem: 133.2 MB), Heartbeat (PID: 5541, CPU: 0.7%, Mem: 71.6 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.6 MB)
+2026-04-03T01:00:23.1719909Z   $ENDPOINTS: {"explicit-start-executable-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"explicit-start-executable-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"explicit-start-executable-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"explicit-start-executable-workera":{"Endpoints":[]}}
+2026-04-03T01:00:23.4180597Z   [[32m+23[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ExplicitStart_StartExecutable (2m 42s)
+2026-04-03T01:00:23.4181919Z   
+2026-04-03T01:00:26.4183455Z   [[32m+24[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithBindMountWorksWithRelativePaths (2m 45s)
+2026-04-03T01:00:26.4184671Z   
+2026-04-03T01:00:26.8312812Z [2026-04-03T01:00:26.7716343Z] HEARTBEAT | CPU: 21.0% | Mem: 2.3/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 16 est, 85 listen, 42 tw | Docker: 0 containers | DCP: 4 procs (118.1%/335MB) [dcp(14200):7.1%/91MB, dcp(14234):0.4%/87MB, dcp(18446):10.6%/88MB, dcp(18816):100.0%/69MB] | Top: dcp (PID: 18816, CPU: 100.0%, Mem: 68.9 MB), VBCSCompiler (PID: 5045, CPU: 50.8%, Mem: 539.7 MB), dcp (PID: 18446, CPU: 10.5%, Mem: 87.6 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 7.7%, Mem: 251.3 MB), dcp (PID: 14200, CPU: 7.1%, Mem: 91.0 MB), dotnet (PID: 5333, CPU: 6.0%, Mem: 237.0 MB), dotnet (PID: 5332, CPU: 2.9%, Mem: 192.7 MB), Runner.Worker (PID: 2329, CPU: 1.7%, Mem: 133.2 MB), Heartbeat (PID: 5541, CPU: 0.7%, Mem: 71.6 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.6 MB)
+2026-04-03T01:00:27.5210082Z   $ENDPOINTS: {"docker-bindmount-relative-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:34005"}]},"docker-bindmount-relative-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:37973"}]},"docker-bindmount-relative-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:46053"}]},"docker-bindmount-relative-workera":{"Endpoints":[]}}
+2026-04-03T01:00:29.4185179Z   [[32m+24[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithBindMountWorksWithRelativePaths (2m 48s)
+2026-04-03T01:00:29.4186229Z   
+2026-04-03T01:00:31.8911761Z [2026-04-03T01:00:31.8311238Z] HEARTBEAT | CPU: 9.2% | Mem: 2.3/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 22 est, 87 listen, 40 tw | Docker: 0 containers | DCP: 6 procs (47.2%/504MB) [dcp(14200):6.4%/91MB, dcp(14234):0.4%/87MB, dcp(18816):31.3%/102MB, dcp(18854):6.7%/89MB, dcp(18922):1.1%/67MB, dcp(18993):1.3%/67MB] | Top: ps (PID: 19311, CPU: 100.0%, Mem: 4.5 MB), VBCSCompiler (PID: 5045, CPU: 49.5%, Mem: 539.7 MB), dcp (PID: 18816, CPU: 31.2%, Mem: 102.2 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 7.6%, Mem: 253.4 MB), dcp (PID: 18854, CPU: 6.7%, Mem: 89.4 MB), dcp (PID: 14200, CPU: 6.4%, Mem: 91.0 MB), dotnet (PID: 5333, CPU: 5.8%, Mem: 237.0 MB), dotnet (PID: 5332, CPU: 2.8%, Mem: 192.7 MB), Runner.Worker (PID: 2329, CPU: 1.7%, Mem: 133.2 MB), dcp (PID: 18993, CPU: 1.3%, Mem: 67.2 MB)
+2026-04-03T01:00:32.4187507Z   [[32m+24[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithBindMountWorksWithRelativePaths (2m 51s)
+2026-04-03T01:00:32.4188616Z   
+2026-04-03T01:00:35.4189582Z   [[32m+24[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithBindMountWorksWithRelativePaths (2m 54s)
+2026-04-03T01:00:35.4191010Z   
+2026-04-03T01:00:36.9499664Z [2026-04-03T01:00:36.8910960Z] HEARTBEAT | CPU: 0.8% | Mem: 2.3/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 22 est, 87 listen, 40 tw | Docker: 0 containers | DCP: 6 procs (28.5%/504MB) [dcp(14200):5.8%/91MB, dcp(14234):0.4%/87MB, dcp(18816):17.8%/102MB, dcp(18854):3.4%/89MB, dcp(18922):0.5%/67MB, dcp(18993):0.6%/67MB] | Top: ps (PID: 19444, CPU: 100.0%, Mem: 4.5 MB), VBCSCompiler (PID: 5045, CPU: 48.3%, Mem: 539.7 MB), dcp (PID: 18816, CPU: 17.8%, Mem: 102.2 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 7.4%, Mem: 253.7 MB), dcp (PID: 14200, CPU: 5.8%, Mem: 91.0 MB), dotnet (PID: 5333, CPU: 5.6%, Mem: 237.0 MB), dcp (PID: 18854, CPU: 3.4%, Mem: 89.4 MB), dotnet (PID: 5332, CPU: 2.7%, Mem: 192.7 MB), Runner.Worker (PID: 2329, CPU: 1.6%, Mem: 133.2 MB), Heartbeat (PID: 5541, CPU: 0.7%, Mem: 71.6 MB)
+2026-04-03T01:00:38.4192241Z   [[32m+24[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyDockerWithBindMountWorksWithRelativePaths (2m 57s)
+2026-04-03T01:00:38.4193130Z   
+2026-04-03T01:00:41.4195448Z   [[32m+25[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.KubernetesHasResourceNameForContainersAndExes (3m 00s)
+2026-04-03T01:00:41.4196562Z   
+2026-04-03T01:00:42.0091892Z [2026-04-03T01:00:41.9510286Z] HEARTBEAT | CPU: 5.6% | Mem: 2.2/31.3 GB (7%) | Disk: /:56G/290G(20%) | Net: 20 est, 88 listen, 38 tw | Docker: 0 containers | DCP: 4 procs (108.6%/345MB) [dcp(14200):5.3%/91MB, dcp(14234):0.3%/87MB, dcp(19587):83.0%/87MB, dcp(19609):20.0%/80MB] | Top: dcp (PID: 19587, CPU: 82.5%, Mem: 86.6 MB), VBCSCompiler (PID: 5045, CPU: 47.2%, Mem: 524.5 MB), dcp (PID: 19609, CPU: 19.4%, Mem: 79.6 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 7.2%, Mem: 258.3 MB), dotnet (PID: 5333, CPU: 5.5%, Mem: 237.0 MB), dcp (PID: 14200, CPU: 5.3%, Mem: 91.1 MB), dotnet (PID: 5332, CPU: 2.7%, Mem: 192.7 MB), Runner.Worker (PID: 2329, CPU: 1.6%, Mem: 133.2 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.6 MB), Heartbeat (PID: 5541, CPU: 0.7%, Mem: 71.6 MB)
+2026-04-03T01:00:42.0660820Z   $ENDPOINTS: {"kube-resource-names-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:40817"}]},"kube-resource-names-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:38565"}]},"kube-resource-names-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:36647"}]},"kube-resource-names-workera":{"Endpoints":[]},"kube-resource-names-integrationservicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:43213"}]}}
+2026-04-03T01:00:44.4197979Z   [[32m+25[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.KubernetesHasResourceNameForContainersAndExes (3m 03s)
+2026-04-03T01:00:44.4198917Z   
+2026-04-03T01:00:47.4200602Z   [[32m+25[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.KubernetesHasResourceNameForContainersAndExes (3m 06s)
+2026-04-03T01:00:47.4201611Z   
+2026-04-03T01:00:49.5940859Z [2026-04-03T01:00:47.0091721Z] HEARTBEAT | CPU: 24.7% | Mem: 2.4/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 22 est, 89 listen, 38 tw | Docker: 1 containers (CPU: 42.7%, Mem: 0.1%) | DCP: 6 procs (31.9%/499MB) [dcp(14200):4.7%/91MB, dcp(14234):0.3%/87MB, dcp(19587):20.1%/99MB, dcp(19609):5.6%/89MB, dcp(19693):0.6%/66MB, dcp(19800):0.6%/66MB] | Top: VBCSCompiler (PID: 5045, CPU: 45.5%, Mem: 524.5 MB), dcp (PID: 19587, CPU: 20.0%, Mem: 98.8 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 7.1%, Mem: 265.4 MB), dcp (PID: 19609, CPU: 5.6%, Mem: 89.0 MB), dotnet (PID: 5333, CPU: 5.3%, Mem: 237.0 MB), dcp (PID: 14200, CPU: 4.7%, Mem: 91.1 MB), dotnet (PID: 5332, CPU: 2.6%, Mem: 192.7 MB), postgres (PID: 20328, CPU: 2.6%, Mem: 28.4 MB), Runner.Worker (PID: 2329, CPU: 1.6%, Mem: 133.2 MB), dockerd (PID: 1502, CPU: 1.1%, Mem: 94.4 MB)
+2026-04-03T01:00:50.4202307Z   [[32m+25[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.KubernetesHasResourceNameForContainersAndExes (3m 09s)
+2026-04-03T01:00:50.4203336Z   
+2026-04-03T01:00:53.4203890Z   [[32m+26[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ProxylessContainerWithoutPortThrows (3m 12s)
+2026-04-03T01:00:53.4205198Z   
+2026-04-03T01:00:55.7598668Z   $ENDPOINTS: {"before-start-event-manual-start-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"before-start-event-manual-start-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"before-start-event-manual-start-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"before-start-event-manual-start-workera":{"Endpoints":[]}}
+2026-04-03T01:00:56.2000733Z [2026-04-03T01:00:54.5938432Z] HEARTBEAT | CPU: 7.2% | Mem: 2.5/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 22 est, 91 listen, 39 tw | Docker: 1 containers (CPU: 0.0%, Mem: 0.1%) | DCP: 12 procs (302.5%/948MB) [dcp(14200):4.3%/91MB, dcp(14234):0.3%/87MB, dcp(19587):11.9%/99MB, dcp(19609):3.2%/89MB, dcp(19693):0.3%/66MB, dcp(19800):0.3%/66MB, dcp(20746):86.1%/94MB, dcp(20817):30.9%/87MB, dcp(20879):38.4%/69MB, dcp(20881):46.1%/68MB, dcp(20883):30.7%/68MB, dcp(20886):50.0%/63MB] | Top: dotnet (PID: 20877, CPU: 106.0%, Mem: 58.3 MB), dotnet (PID: 20878, CPU: 93.3%, Mem: 51.8 MB), dotnet (PID: 20882, CPU: 86.6%, Mem: 51.1 MB), dcp (PID: 20746, CPU: 85.2%, Mem: 94.0 MB), dotnet (PID: 20880, CPU: 60.0%, Mem: 49.8 MB), VBCSCompiler (PID: 5045, CPU: 44.2%, Mem: 524.5 MB), dcp (PID: 20886, CPU: 42.8%, Mem: 63.4 MB), dcp (PID: 20881, CPU: 40.0%, Mem: 67.6 MB), dcp (PID: 20879, CPU: 33.3%, Mem: 68.7 MB), dcp (PID: 20817, CPU: 29.5%, Mem: 86.6 MB)
+2026-04-03T01:00:56.4204171Z   [[32m+29[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.BeforeResourceStartedEvent_FiredWhenExplicitStartResourceIsManuallyStarted (3m 15s)
+2026-04-03T01:00:56.4205116Z   
+2026-04-03T01:00:59.4206617Z   [[32m+31[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyEnvironmentVariablesAvailableInCertificateTrustConfigCallback (3m 18s)
+2026-04-03T01:00:59.4207808Z   
+2026-04-03T01:01:01.2593970Z [2026-04-03T01:01:01.1992672Z] HEARTBEAT | CPU: 14.1% | Mem: 2.5/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 24 est, 97 listen, 42 tw | Docker: 0 containers | DCP: 9 procs (71.9%/736MB) [dcp(14200):4.1%/91MB, dcp(14234):0.3%/87MB, dcp(19587):9.1%/99MB, dcp(19609):2.5%/89MB, dcp(19693):0.2%/66MB, dcp(19800):0.2%/66MB, dcp(21078):48.2%/88MB, dcp(21163):5.5%/82MB, dcp(21260):1.8%/66MB] | Top: dcp (PID: 21078, CPU: 48.1%, Mem: 88.1 MB), VBCSCompiler (PID: 5045, CPU: 43.2%, Mem: 524.5 MB), dcp (PID: 19587, CPU: 9.1%, Mem: 98.9 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 6.9%, Mem: 268.0 MB), dcp (PID: 21163, CPU: 5.5%, Mem: 82.4 MB), dotnet (PID: 5333, CPU: 5.0%, Mem: 237.0 MB), dcp (PID: 14200, CPU: 4.1%, Mem: 91.1 MB), dcp (PID: 19609, CPU: 2.4%, Mem: 89.1 MB), dotnet (PID: 5332, CPU: 2.4%, Mem: 192.7 MB), dcp (PID: 21260, CPU: 1.8%, Mem: 66.3 MB)
+2026-04-03T01:01:01.9888279Z   $ENDPOINTS: {"verify-env-vars-in-cert-callback-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:44149"}]},"verify-env-vars-in-cert-callback-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:44433"}]},"verify-env-vars-in-cert-callback-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:42549"}]},"verify-env-vars-in-cert-callback-workera":{"Endpoints":[]}}
+2026-04-03T01:01:02.4207646Z   [[32m+31[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyEnvironmentVariablesAvailableInCertificateTrustConfigCallback (3m 21s)
+2026-04-03T01:01:02.4208951Z   
+2026-04-03T01:01:05.4209912Z   [[32m+31[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyEnvironmentVariablesAvailableInCertificateTrustConfigCallback (3m 24s)
+2026-04-03T01:01:05.4211107Z   
+2026-04-03T01:01:06.3189636Z [2026-04-03T01:01:06.2592380Z] HEARTBEAT | CPU: 7.4% | Mem: 2.5/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 26 est, 93 listen, 36 tw | Docker: 0 containers | DCP: 9 procs (43.3%/753MB) [dcp(14200):3.8%/91MB, dcp(14234):0.2%/87MB, dcp(19587):7.4%/99MB, dcp(19609):2.0%/89MB, dcp(19693):0.2%/66MB, dcp(19800):0.2%/66MB, dcp(21078):23.3%/101MB, dcp(21163):5.8%/86MB, dcp(21260):0.4%/67MB] | Top: VBCSCompiler (PID: 5045, CPU: 42.3%, Mem: 524.5 MB), dcp (PID: 21078, CPU: 23.2%, Mem: 100.6 MB), dcp (PID: 19587, CPU: 7.3%, Mem: 98.9 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 6.8%, Mem: 268.0 MB), dcp (PID: 21163, CPU: 5.8%, Mem: 86.0 MB), dotnet (PID: 5333, CPU: 4.9%, Mem: 237.1 MB), dcp (PID: 14200, CPU: 3.8%, Mem: 91.1 MB), dotnet (PID: 5332, CPU: 2.4%, Mem: 192.7 MB), dcp (PID: 19609, CPU: 2.0%, Mem: 89.1 MB), Runner.Worker (PID: 2329, CPU: 1.5%, Mem: 133.2 MB)
+2026-04-03T01:01:08.3790070Z   $ENDPOINTS: {"dashboard-urls-display-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:34739"}]},"dashboard-urls-display-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:37795"}]},"dashboard-urls-display-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:36787"}]},"dashboard-urls-display-workera":{"Endpoints":[]}}
+2026-04-03T01:01:08.4246121Z   [[32m+32[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.StartAsync_DashboardUrls_DisplayPropertiesSet (3m 27s)
+2026-04-03T01:01:08.4249120Z   
+2026-04-03T01:01:11.3785342Z [2026-04-03T01:01:11.3187869Z] HEARTBEAT | CPU: 17.2% | Mem: 2.4/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 20 est, 93 listen, 34 tw | Docker: 0 containers | DCP: 7 procs (111.8%/572MB) [dcp(14200):3.6%/91MB, dcp(14234):0.2%/87MB, dcp(19587):6.1%/99MB, dcp(19609):1.6%/89MB, dcp(19693):0.1%/66MB, dcp(19800):0.2%/66MB, dcp(22274):100.0%/72MB] | Top: dcp (PID: 22274, CPU: 100.0%, Mem: 72.1 MB), VBCSCompiler (PID: 5045, CPU: 41.5%, Mem: 506.4 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 6.7%, Mem: 268.6 MB), dcp (PID: 19587, CPU: 6.1%, Mem: 98.9 MB), dotnet (PID: 5333, CPU: 4.8%, Mem: 237.1 MB), dcp (PID: 14200, CPU: 3.6%, Mem: 91.1 MB), dotnet (PID: 5332, CPU: 2.3%, Mem: 192.7 MB), dcp (PID: 19609, CPU: 1.6%, Mem: 89.1 MB), Runner.Worker (PID: 2329, CPU: 1.5%, Mem: 133.2 MB), dockerd (PID: 1502, CPU: 1.1%, Mem: 107.2 MB)
+2026-04-03T01:01:11.4237367Z   [[32m+33[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: False, expectDevCert: False, overridePaths: False, trustScope: Append) (3m 30s)
+2026-04-03T01:01:11.4238968Z   
+2026-04-03T01:01:11.8622046Z   $ENDPOINTS: {"verify-container-dev-cert-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:43053"}]},"verify-container-dev-cert-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:37359"}]},"verify-container-dev-cert-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:43289"}]},"verify-container-dev-cert-workera":{"Endpoints":[]}}
+2026-04-03T01:01:14.4238089Z   [[32m+33[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: False, expectDevCert: False, overridePaths: False, trustScope: Append) (3m 33s)
+2026-04-03T01:01:14.4239608Z   
+2026-04-03T01:01:16.4388527Z [2026-04-03T01:01:16.3783950Z] HEARTBEAT | CPU: 12.3% | Mem: 2.4/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 20 est, 94 listen, 34 tw | Docker: 0 containers | DCP: 7 procs (111.5%/567MB) [dcp(14200):3.4%/91MB, dcp(14234):0.2%/87MB, dcp(19587):5.3%/99MB, dcp(19609):1.4%/89MB, dcp(19693):0.1%/66MB, dcp(19800):0.1%/66MB, dcp(22997):101.0%/68MB] | Top: dcp (PID: 22997, CPU: 101.0%, Mem: 67.8 MB), VBCSCompiler (PID: 5045, CPU: 40.6%, Mem: 506.4 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 6.6%, Mem: 268.7 MB), dcp (PID: 19587, CPU: 5.3%, Mem: 98.9 MB), dotnet (PID: 5333, CPU: 4.7%, Mem: 237.1 MB), dcp (PID: 14200, CPU: 3.4%, Mem: 91.1 MB), dotnet (PID: 5332, CPU: 2.3%, Mem: 192.7 MB), Runner.Worker (PID: 2329, CPU: 1.4%, Mem: 133.2 MB), dcp (PID: 19609, CPU: 1.4%, Mem: 89.1 MB), dockerd (PID: 1502, CPU: 1.1%, Mem: 109.3 MB)
+2026-04-03T01:01:17.0454072Z   $ENDPOINTS: {"verify-container-dev-cert-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:33503"}]},"verify-container-dev-cert-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:38141"}]},"verify-container-dev-cert-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:41439"}]},"verify-container-dev-cert-workera":{"Endpoints":[]}}
+2026-04-03T01:01:17.4243309Z   [[32m+34[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: True, expectDevCert: True, overridePaths: False, trustScope: Append) (3m 36s)
+2026-04-03T01:01:17.4244660Z   
+2026-04-03T01:01:20.4243266Z   [[32m+34[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: True, expectDevCert: True, overridePaths: False, trustScope: Append) (3m 39s)
+2026-04-03T01:01:20.4244665Z   
+2026-04-03T01:01:21.4983895Z [2026-04-03T01:01:21.4387574Z] HEARTBEAT | CPU: 12.3% | Mem: 2.4/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 20 est, 95 listen, 24 tw | Docker: 0 containers | DCP: 7 procs (110.5%/568MB) [dcp(14200):3.2%/91MB, dcp(14234):0.2%/87MB, dcp(19587):4.6%/99MB, dcp(19609):1.3%/89MB, dcp(19693):0.1%/67MB, dcp(19800):0.1%/66MB, dcp(23713):101.0%/69MB] | Top: dcp (PID: 23713, CPU: 101.0%, Mem: 69.1 MB), VBCSCompiler (PID: 5045, CPU: 39.8%, Mem: 506.4 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 6.6%, Mem: 268.9 MB), dcp (PID: 19587, CPU: 4.6%, Mem: 98.9 MB), dotnet (PID: 5333, CPU: 4.6%, Mem: 237.2 MB), dcp (PID: 14200, CPU: 3.2%, Mem: 91.1 MB), dotnet (PID: 5332, CPU: 2.2%, Mem: 192.7 MB), Runner.Worker (PID: 2329, CPU: 1.4%, Mem: 133.2 MB), dcp (PID: 19609, CPU: 1.3%, Mem: 89.1 MB), dockerd (PID: 1502, CPU: 1.1%, Mem: 92.4 MB)
+2026-04-03T01:01:22.3337840Z   $ENDPOINTS: {"verify-container-dev-cert-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:40311"}]},"verify-container-dev-cert-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:33077"}]},"verify-container-dev-cert-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:34593"}]},"verify-container-dev-cert-workera":{"Endpoints":[]}}
+2026-04-03T01:01:23.4243868Z   [[32m+35[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: True, explicitTrust: False, expectDevCert: False, overridePaths: False, trustScope: Append) (3m 42s)
+2026-04-03T01:01:23.4245174Z   
+2026-04-03T01:01:26.4246825Z   [[32m+36[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: False, expectDevCert: False, overridePaths: False, trustScope: Override) (3m 45s)
+2026-04-03T01:01:26.4248337Z   
+2026-04-03T01:01:26.5587160Z [2026-04-03T01:01:26.4980700Z] HEARTBEAT | CPU: 11.8% | Mem: 2.4/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 20 est, 96 listen, 24 tw | Docker: 0 containers | DCP: 7 procs (111.7%/569MB) [dcp(14200):3.1%/91MB, dcp(14234):0.2%/87MB, dcp(19587):4.1%/99MB, dcp(19609):1.1%/89MB, dcp(19693):0.1%/67MB, dcp(19800):0.1%/66MB, dcp(24413):103.0%/69MB] | Top: dcp (PID: 24413, CPU: 103.0%, Mem: 69.2 MB), VBCSCompiler (PID: 5045, CPU: 39.0%, Mem: 506.4 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 6.5%, Mem: 269.1 MB), dotnet (PID: 5333, CPU: 4.5%, Mem: 237.1 MB), dcp (PID: 19587, CPU: 4.1%, Mem: 98.9 MB), dcp (PID: 14200, CPU: 3.1%, Mem: 91.1 MB), dotnet (PID: 5332, CPU: 2.2%, Mem: 192.7 MB), Runner.Worker (PID: 2329, CPU: 1.4%, Mem: 133.2 MB), dockerd (PID: 1502, CPU: 1.1%, Mem: 92.4 MB), dcp (PID: 19609, CPU: 1.1%, Mem: 89.1 MB)
+2026-04-03T01:01:27.8427185Z   $ENDPOINTS: {"verify-container-dev-cert-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:37427"}]},"verify-container-dev-cert-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:36397"}]},"verify-container-dev-cert-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:41011"}]},"verify-container-dev-cert-workera":{"Endpoints":[]}}
+2026-04-03T01:01:29.4247659Z   [[32m+36[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: False, expectDevCert: False, overridePaths: False, trustScope: Override) (3m 48s)
+2026-04-03T01:01:29.4249418Z   
+2026-04-03T01:01:31.6231609Z [2026-04-03T01:01:31.5585489Z] HEARTBEAT | CPU: 11.4% | Mem: 2.4/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 18 est, 97 listen, 24 tw | Docker: 0 containers | DCP: 8 procs (114.1%/633MB) [dcp(14200):3.0%/91MB, dcp(14234):0.2%/87MB, dcp(19587):3.7%/99MB, dcp(19609):1.0%/89MB, dcp(19693):0.1%/67MB, dcp(19800):0.1%/66MB, dcp(24531):1.0%/66MB, dcp(25108):105.0%/68MB] | Top: dcp (PID: 25108, CPU: 100.0%, Mem: 68.1 MB), VBCSCompiler (PID: 5045, CPU: 38.3%, Mem: 506.4 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 6.4%, Mem: 269.3 MB), dotnet (PID: 5333, CPU: 4.4%, Mem: 237.2 MB), dcp (PID: 19587, CPU: 3.7%, Mem: 98.9 MB), dcp (PID: 14200, CPU: 3.0%, Mem: 91.1 MB), dotnet (PID: 5332, CPU: 2.1%, Mem: 194.3 MB), Runner.Worker (PID: 2329, CPU: 1.4%, Mem: 133.2 MB), dockerd (PID: 1502, CPU: 1.1%, Mem: 92.4 MB), dcp (PID: 24531, CPU: 1.0%, Mem: 65.8 MB)
+2026-04-03T01:01:32.4250583Z   [[32m+37[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: True, expectDevCert: True, overridePaths: False, trustScope: Override) (3m 51s)
+2026-04-03T01:01:32.4252267Z   
+2026-04-03T01:01:35.4251481Z   [[32m+37[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: True, expectDevCert: True, overridePaths: False, trustScope: Override) (3m 54s)
+2026-04-03T01:01:35.4253186Z   
+2026-04-03T01:01:35.5709321Z   $ENDPOINTS: {"verify-container-dev-cert-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:43209"}]},"verify-container-dev-cert-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:33679"}]},"verify-container-dev-cert-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:39111"}]},"verify-container-dev-cert-workera":{"Endpoints":[]}}
+2026-04-03T01:01:36.6842776Z [2026-04-03T01:01:36.6229592Z] HEARTBEAT | CPU: 16.8% | Mem: 2.6/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 24 est, 99 listen, 24 tw | Docker: 0 containers | DCP: 14 procs (135.0%/1091MB) [dcp(14200):2.8%/91MB, dcp(14234):0.2%/87MB, dcp(19587):3.4%/99MB, dcp(19609):0.9%/89MB, dcp(19693):0.0%/67MB, dcp(19800):0.1%/66MB, dcp(25108):76.3%/98MB, dcp(25160):22.5%/91MB, dcp(25233):3.6%/66MB, dcp(25287):5.6%/69MB, dcp(25294):4.6%/66MB, dcp(25304):5.6%/66MB, dcp(25326):4.7%/68MB, dcp(25337):4.7%/67MB] | Top: dcp (PID: 25108, CPU: 76.0%, Mem: 98.2 MB), VBCSCompiler (PID: 5045, CPU: 37.5%, Mem: 506.4 MB), dcp (PID: 25160, CPU: 22.2%, Mem: 91.3 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 6.4%, Mem: 269.8 MB), dcp (PID: 25304, CPU: 5.5%, Mem: 65.9 MB), dcp (PID: 25287, CPU: 5.5%, Mem: 68.9 MB), dcp (PID: 25326, CPU: 4.6%, Mem: 68.2 MB), dcp (PID: 25337, CPU: 4.6%, Mem: 66.6 MB), dcp (PID: 25294, CPU: 4.5%, Mem: 66.2 MB), dotnet (PID: 5333, CPU: 4.3%, Mem: 237.1 MB)
+2026-04-03T01:01:38.4253391Z   [[32m+37[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: True, expectDevCert: True, overridePaths: False, trustScope: Override) (3m 57s)
+2026-04-03T01:01:38.4261310Z   
+2026-04-03T01:01:41.4255667Z   [[32m+38[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: True, explicitTrust: False, expectDevCert: False, overridePaths: False, trustScope: Override) (4m 00s)
+2026-04-03T01:01:41.4258448Z   
+2026-04-03T01:01:41.7443601Z [2026-04-03T01:01:41.6843038Z] HEARTBEAT | CPU: 6.2% | Mem: 2.4/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 18 est, 98 listen, 26 tw | Docker: 0 containers | DCP: 7 procs (106.9%/567MB) [dcp(14200):2.7%/91MB, dcp(14234):0.2%/87MB, dcp(19587):3.1%/99MB, dcp(19609):0.8%/89MB, dcp(19693):0.0%/67MB, dcp(19800):0.1%/66MB, dcp(25914):100.0%/67MB] | Top: dcp (PID: 25914, CPU: 100.0%, Mem: 67.5 MB), VBCSCompiler (PID: 5045, CPU: 36.9%, Mem: 498.9 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 6.3%, Mem: 268.4 MB), dotnet (PID: 5333, CPU: 4.2%, Mem: 237.1 MB), dcp (PID: 19587, CPU: 3.1%, Mem: 98.9 MB), dcp (PID: 14200, CPU: 2.7%, Mem: 91.1 MB), dotnet (PID: 5332, CPU: 2.1%, Mem: 194.4 MB), Runner.Worker (PID: 2329, CPU: 1.4%, Mem: 133.2 MB), dockerd (PID: 1502, CPU: 1.1%, Mem: 92.4 MB), dcp (PID: 19609, CPU: 0.8%, Mem: 89.1 MB)
+2026-04-03T01:01:42.9268062Z   $ENDPOINTS: {"verify-container-dev-cert-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:35465"}]},"verify-container-dev-cert-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:42327"}]},"verify-container-dev-cert-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:37911"}]},"verify-container-dev-cert-workera":{"Endpoints":[]}}
+2026-04-03T01:01:44.4256474Z   [[32m+38[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: True, explicitTrust: False, expectDevCert: False, overridePaths: False, trustScope: Override) (4m 03s)
+2026-04-03T01:01:44.4258004Z   
+2026-04-03T01:01:46.8036231Z [2026-04-03T01:01:46.7431841Z] HEARTBEAT | CPU: 12.3% | Mem: 2.4/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 18 est, 99 listen, 26 tw | Docker: 0 containers | DCP: 8 procs (112.6%/640MB) [dcp(14200):2.6%/91MB, dcp(14234):0.2%/87MB, dcp(19587):2.9%/99MB, dcp(19609):0.8%/89MB, dcp(19693):0.0%/67MB, dcp(19800):0.1%/69MB, dcp(26037):1.0%/68MB, dcp(26645):105.0%/70MB] | Top: dcp (PID: 26645, CPU: 104.0%, Mem: 69.8 MB), VBCSCompiler (PID: 5045, CPU: 36.2%, Mem: 498.9 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 6.2%, Mem: 268.5 MB), dotnet (PID: 5333, CPU: 4.1%, Mem: 237.2 MB), dcp (PID: 19587, CPU: 2.9%, Mem: 98.9 MB), dcp (PID: 14200, CPU: 2.6%, Mem: 91.1 MB), dotnet (PID: 5332, CPU: 2.0%, Mem: 194.3 MB), Runner.Worker (PID: 2329, CPU: 1.3%, Mem: 133.2 MB), dockerd (PID: 1502, CPU: 1.1%, Mem: 92.4 MB), dcp (PID: 26037, CPU: 1.0%, Mem: 67.5 MB)
+2026-04-03T01:01:47.4262760Z   [[32m+39[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: False, expectDevCert: False, overridePaths: True, trustScope: Override) (4m 06s)
+2026-04-03T01:01:47.4265290Z   
+2026-04-03T01:01:48.2262457Z   $ENDPOINTS: {"verify-container-dev-cert-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:36617"}]},"verify-container-dev-cert-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:46845"}]},"verify-container-dev-cert-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:39551"}]},"verify-container-dev-cert-workera":{"Endpoints":[]}}
+2026-04-03T01:01:50.4262974Z   [[32m+39[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: False, expectDevCert: False, overridePaths: True, trustScope: Override) (4m 09s)
+2026-04-03T01:01:50.4264629Z   
+2026-04-03T01:01:51.8637820Z [2026-04-03T01:01:51.8033003Z] HEARTBEAT | CPU: 11.3% | Mem: 2.5/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 24 est, 101 listen, 26 tw | Docker: 0 containers | DCP: 9 procs (48.3%/763MB) [dcp(14200):2.5%/91MB, dcp(14234):0.2%/87MB, dcp(19587):2.7%/99MB, dcp(19609):0.7%/89MB, dcp(19693):0.0%/69MB, dcp(19800):0.1%/69MB, dcp(26645):31.2%/100MB, dcp(26690):9.6%/93MB, dcp(26762):1.3%/67MB] | Top: VBCSCompiler (PID: 5045, CPU: 35.5%, Mem: 498.9 MB), dcp (PID: 26645, CPU: 31.1%, Mem: 99.7 MB), dcp (PID: 26690, CPU: 9.6%, Mem: 92.8 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 6.2%, Mem: 268.5 MB), dotnet (PID: 5333, CPU: 4.0%, Mem: 237.2 MB), dcp (PID: 19587, CPU: 2.7%, Mem: 98.9 MB), dcp (PID: 14200, CPU: 2.5%, Mem: 91.1 MB), dotnet (PID: 5332, CPU: 2.0%, Mem: 194.3 MB), Runner.Worker (PID: 2329, CPU: 1.3%, Mem: 133.2 MB), dcp (PID: 26762, CPU: 1.3%, Mem: 66.5 MB)
+2026-04-03T01:01:53.4265624Z   [[32m+40[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: True, expectDevCert: True, overridePaths: True, trustScope: Override) (4m 12s)
+2026-04-03T01:01:53.4267647Z   
+2026-04-03T01:01:56.4268112Z   [[32m+40[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: True, expectDevCert: True, overridePaths: True, trustScope: Override) (4m 15s)
+2026-04-03T01:01:56.4270692Z   
+2026-04-03T01:01:56.9269371Z [2026-04-03T01:01:56.8635906Z] HEARTBEAT | CPU: 11.4% | Mem: 2.4/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 22 est, 102 listen, 27 tw | Docker: 0 containers | DCP: 8 procs (128.0%/670MB) [dcp(14200):2.4%/89MB, dcp(14234):0.2%/87MB, dcp(19587):2.5%/99MB, dcp(19609):0.7%/89MB, dcp(19693):0.0%/69MB, dcp(19800):0.0%/69MB, dcp(27354):95.3%/88MB, dcp(27393):26.9%/80MB] | Top: dcp (PID: 27354, CPU: 95.1%, Mem: 88.2 MB), VBCSCompiler (PID: 5045, CPU: 34.9%, Mem: 498.9 MB), dcp (PID: 27393, CPU: 25.9%, Mem: 79.7 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 6.1%, Mem: 268.5 MB), dotnet (PID: 5333, CPU: 4.0%, Mem: 237.1 MB), dcp (PID: 19587, CPU: 2.5%, Mem: 98.9 MB), dcp (PID: 14200, CPU: 2.4%, Mem: 88.8 MB), dotnet (PID: 5332, CPU: 2.0%, Mem: 194.3 MB), Runner.Worker (PID: 2329, CPU: 1.3%, Mem: 133.2 MB), dockerd (PID: 1502, CPU: 1.1%, Mem: 92.4 MB)
+2026-04-03T01:01:57.0697427Z   $ENDPOINTS: {"verify-container-dev-cert-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:44251"}]},"verify-container-dev-cert-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:43177"}]},"verify-container-dev-cert-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:41119"}]},"verify-container-dev-cert-workera":{"Endpoints":[]}}
+2026-04-03T01:01:59.4267442Z   [[32m+40[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: True, expectDevCert: True, overridePaths: True, trustScope: Override) (4m 18s)
+2026-04-03T01:01:59.4268954Z   
+2026-04-03T01:02:01.9887486Z [2026-04-03T01:02:01.9267369Z] HEARTBEAT | CPU: 9.7% | Mem: 2.4/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 18 est, 101 listen, 26 tw | Docker: 0 containers | DCP: 8 procs (112.9%/657MB) [dcp(14200):2.3%/89MB, dcp(14234):0.2%/87MB, dcp(19587):2.4%/99MB, dcp(19609):0.7%/89MB, dcp(19693):0.0%/69MB, dcp(19800):0.0%/69MB, dcp(27393):7.3%/88MB, dcp(28089):100.0%/67MB] | Top: dcp (PID: 28089, CPU: 106.0%, Mem: 67.4 MB), VBCSCompiler (PID: 5045, CPU: 34.3%, Mem: 498.9 MB), dcp (PID: 27393, CPU: 7.3%, Mem: 87.6 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 6.0%, Mem: 268.6 MB), dotnet (PID: 5333, CPU: 3.9%, Mem: 237.1 MB), dcp (PID: 19587, CPU: 2.4%, Mem: 98.9 MB), dcp (PID: 14200, CPU: 2.3%, Mem: 88.8 MB), dotnet (PID: 5332, CPU: 1.9%, Mem: 194.5 MB), Runner.Worker (PID: 2329, CPU: 1.3%, Mem: 133.2 MB), dockerd (PID: 1502, CPU: 1.1%, Mem: 92.4 MB)
+2026-04-03T01:02:02.4274825Z   [[32m+41[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: True, explicitTrust: False, expectDevCert: False, overridePaths: True, trustScope: Override) (4m 21s)
+2026-04-03T01:02:02.4277261Z   
+2026-04-03T01:02:02.7998088Z   $ENDPOINTS: {"verify-container-dev-cert-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:40951"}]},"verify-container-dev-cert-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:41425"}]},"verify-container-dev-cert-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:44087"}]},"verify-container-dev-cert-workera":{"Endpoints":[]}}
+2026-04-03T01:02:05.4271022Z   [[32m+41[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: True, explicitTrust: False, expectDevCert: False, overridePaths: True, trustScope: Override) (4m 24s)
+2026-04-03T01:02:05.4272793Z   
+2026-04-03T01:02:07.0496369Z [2026-04-03T01:02:06.9886084Z] HEARTBEAT | CPU: 11.9% | Mem: 2.4/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 18 est, 102 listen, 27 tw | Docker: 0 containers | DCP: 7 procs (106.2%/569MB) [dcp(14200):2.2%/89MB, dcp(14234):0.2%/87MB, dcp(19587):2.2%/99MB, dcp(19609):0.6%/89MB, dcp(19693):0.0%/69MB, dcp(19800):0.0%/69MB, dcp(28803):101.0%/67MB] | Top: dcp (PID: 28803, CPU: 101.0%, Mem: 67.2 MB), VBCSCompiler (PID: 5045, CPU: 33.7%, Mem: 498.9 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 5.9%, Mem: 268.7 MB), dotnet (PID: 5333, CPU: 3.8%, Mem: 237.2 MB), dcp (PID: 14200, CPU: 2.2%, Mem: 88.8 MB), dcp (PID: 19587, CPU: 2.2%, Mem: 98.9 MB), dotnet (PID: 5332, CPU: 1.9%, Mem: 194.5 MB), Runner.Worker (PID: 2329, CPU: 1.3%, Mem: 133.2 MB), dockerd (PID: 1502, CPU: 1.1%, Mem: 92.4 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.6 MB)
+2026-04-03T01:02:07.7968808Z   $ENDPOINTS: {"verify-container-dev-cert-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:45427"}]},"verify-container-dev-cert-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:39755"}]},"verify-container-dev-cert-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:41481"}]},"verify-container-dev-cert-workera":{"Endpoints":[]}}
+2026-04-03T01:02:08.4272683Z   [[32m+42[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: False, expectDevCert: False, overridePaths: False, trustScope: None) (4m 27s)
+2026-04-03T01:02:08.4274193Z   
+2026-04-03T01:02:11.4273080Z   [[32m+43[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: True, expectDevCert: False, overridePaths: False, trustScope: None) (4m 30s)
+2026-04-03T01:02:11.4274587Z   
+2026-04-03T01:02:12.1102290Z [2026-04-03T01:02:12.0494419Z] HEARTBEAT | CPU: 11.5% | Mem: 2.4/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 18 est, 103 listen, 19 tw | Docker: 0 containers | DCP: 7 procs (105.1%/574MB) [dcp(14200):2.2%/89MB, dcp(14234):0.2%/87MB, dcp(19587):2.1%/99MB, dcp(19609):0.6%/89MB, dcp(19693):0.0%/69MB, dcp(19800):0.0%/69MB, dcp(29498):100.0%/72MB] | Top: dcp (PID: 29498, CPU: 101.0%, Mem: 71.9 MB), VBCSCompiler (PID: 5045, CPU: 33.2%, Mem: 493.6 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 5.9%, Mem: 268.8 MB), dotnet (PID: 5333, CPU: 3.8%, Mem: 237.2 MB), dcp (PID: 14200, CPU: 2.2%, Mem: 88.8 MB), dcp (PID: 19587, CPU: 2.1%, Mem: 98.9 MB), dotnet (PID: 5332, CPU: 1.9%, Mem: 194.7 MB), Runner.Worker (PID: 2329, CPU: 1.3%, Mem: 133.2 MB), dockerd (PID: 1502, CPU: 1.1%, Mem: 92.4 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.6 MB)
+2026-04-03T01:02:14.3528753Z   $ENDPOINTS: {"verify-container-dev-cert-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:35533"}]},"verify-container-dev-cert-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:34933"}]},"verify-container-dev-cert-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:33155"}]},"verify-container-dev-cert-workera":{"Endpoints":[]}}
+2026-04-03T01:02:14.4340899Z   [[32m+43[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: True, expectDevCert: False, overridePaths: False, trustScope: None) (4m 33s)
+2026-04-03T01:02:14.4343935Z   
+2026-04-03T01:02:17.1757922Z [2026-04-03T01:02:17.1099007Z] HEARTBEAT | CPU: 13.0% | Mem: 2.5/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 23 est, 105 listen, 20 tw | Docker: 0 containers | DCP: 9 procs (67.0%/761MB) [dcp(14200):2.1%/89MB, dcp(14234):0.2%/87MB, dcp(19587):2.0%/99MB, dcp(19609):0.6%/89MB, dcp(19693):0.0%/69MB, dcp(19800):0.0%/69MB, dcp(29498):49.2%/101MB, dcp(29543):11.2%/92MB, dcp(29613):1.7%/67MB] | Top: ps (PID: 30157, CPU: 100.0%, Mem: 4.5 MB), dcp (PID: 29498, CPU: 49.1%, Mem: 100.8 MB), VBCSCompiler (PID: 5045, CPU: 32.6%, Mem: 493.6 MB), dcp (PID: 29543, CPU: 11.5%, Mem: 91.6 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 5.8%, Mem: 268.8 MB), dotnet (PID: 5333, CPU: 3.7%, Mem: 237.8 MB), dcp (PID: 14200, CPU: 2.1%, Mem: 88.8 MB), dcp (PID: 19587, CPU: 2.0%, Mem: 98.9 MB), dotnet (PID: 5332, CPU: 1.8%, Mem: 194.7 MB), dcp (PID: 29613, CPU: 1.7%, Mem: 66.6 MB)
+2026-04-03T01:02:17.4279217Z   [[32m+43[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: False, explicitTrust: True, expectDevCert: False, overridePaths: False, trustScope: None) (4m 36s)
+2026-04-03T01:02:17.4281182Z   
+2026-04-03T01:02:19.6756883Z   $ENDPOINTS: {"verify-container-dev-cert-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:45751"}]},"verify-container-dev-cert-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:41347"}]},"verify-container-dev-cert-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:41293"}]},"verify-container-dev-cert-workera":{"Endpoints":[]}}
+2026-04-03T01:02:20.4280895Z   [[32m+44[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyContainerIncludesExpectedDevCertificateConfiguration(implicitTrust: True, explicitTrust: False, expectDevCert: False, overridePaths: False, trustScope: None) (4m 39s)
+2026-04-03T01:02:20.4282501Z   
+2026-04-03T01:02:22.2383791Z [2026-04-03T01:02:22.1751881Z] HEARTBEAT | CPU: 12.4% | Mem: 2.5/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 23 est, 106 listen, 22 tw | Docker: 0 containers | DCP: 9 procs (55.9%/751MB) [dcp(14200):2.0%/89MB, dcp(14234):0.2%/87MB, dcp(19587):1.9%/99MB, dcp(19609):0.5%/89MB, dcp(19693):0.0%/69MB, dcp(19800):0.0%/69MB, dcp(30213):37.2%/97MB, dcp(30231):12.2%/86MB, dcp(30312):1.9%/66MB] | Top: dcp (PID: 30213, CPU: 37.2%, Mem: 97.4 MB), VBCSCompiler (PID: 5045, CPU: 32.1%, Mem: 493.6 MB), dcp (PID: 30231, CPU: 12.2%, Mem: 86.2 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 5.8%, Mem: 272.8 MB), dotnet (PID: 5333, CPU: 3.6%, Mem: 237.8 MB), dcp (PID: 14200, CPU: 2.0%, Mem: 88.8 MB), dcp (PID: 19587, CPU: 1.9%, Mem: 98.9 MB), dcp (PID: 30312, CPU: 1.9%, Mem: 65.6 MB), dotnet (PID: 5332, CPU: 1.8%, Mem: 194.7 MB), Runner.Worker (PID: 2329, CPU: 1.2%, Mem: 133.2 MB)
+2026-04-03T01:02:23.4280705Z   [[32m+45[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ExplicitStart_StartPersistentContainer (4m 42s)
+2026-04-03T01:02:23.4281560Z   
+2026-04-03T01:02:26.4282850Z   [[32m+45[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ExplicitStart_StartPersistentContainer (4m 45s)
+2026-04-03T01:02:26.4284182Z   
+2026-04-03T01:02:27.3058683Z [2026-04-03T01:02:27.2381641Z] HEARTBEAT | CPU: 21.4% | Mem: 2.7/31.3 GB (9%) | Disk: /:57G/290G(20%) | Net: 21 est, 123 listen, 22 tw | Docker: 0 containers | DCP: 13 procs (53.4%/1013MB) [dcp(14200):2.0%/89MB, dcp(14234):0.2%/87MB, dcp(19587):1.8%/99MB, dcp(19609):0.5%/89MB, dcp(19693):0.0%/69MB, dcp(19800):0.0%/69MB, dcp(30899):33.6%/93MB, dcp(30928):6.1%/87MB, dcp(30997):2.0%/66MB, dcp(30999):1.6%/67MB, dcp(31005):1.6%/66MB, dcp(31058):2.0%/67MB, dcp(31061):2.0%/65MB] | Top: dotnet (PID: 30998, CPU: 107.0%, Mem: 192.6 MB), TestProject.ServiceA (PID: 31397, CPU: 80.0%, Mem: 33.9 MB), dotnet (PID: 31003, CPU: 65.2%, Mem: 142.3 MB), dotnet (PID: 30996, CPU: 36.4%, Mem: 131.0 MB), dcp (PID: 30899, CPU: 33.5%, Mem: 93.0 MB), VBCSCompiler (PID: 5045, CPU: 31.6%, Mem: 493.6 MB), TestProject.ServiceC (PID: 31297, CPU: 14.2%, Mem: 59.0 MB), TestProject.WorkerA (PID: 31284, CPU: 13.1%, Mem: 42.5 MB), dcp (PID: 30928, CPU: 6.1%, Mem: 86.7 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 5.7%, Mem: 273.4 MB)
+2026-04-03T01:02:28.3289040Z   $ENDPOINTS: {"explicit-start-persistent-container-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"explicit-start-persistent-container-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"explicit-start-persistent-container-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"explicit-start-persistent-container-workera":{"Endpoints":[]}}
+2026-04-03T01:02:29.4283872Z   [[32m+45[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ExplicitStart_StartPersistentContainer (4m 48s)
+2026-04-03T01:02:29.4284656Z   
+2026-04-03T01:02:32.3701518Z [2026-04-03T01:02:32.3056668Z] HEARTBEAT | CPU: 8.2% | Mem: 3.0/31.3 GB (9%) | Disk: /:57G/290G(20%) | Net: 20 est, 130 listen, 20 tw | Docker: 0 containers | DCP: 14 procs (28.9%/1089MB) [dcp(14200):1.9%/89MB, dcp(14234):0.1%/87MB, dcp(19587):1.7%/99MB, dcp(19609):0.5%/89MB, dcp(19693):0.0%/69MB, dcp(19800):0.0%/69MB, dcp(30899):15.7%/97MB, dcp(30928):3.9%/87MB, dcp(30997):0.6%/66MB, dcp(30999):0.5%/67MB, dcp(31005):0.6%/67MB, dcp(31058):0.6%/67MB, dcp(31614):1.2%/67MB, dcp(31980):1.6%/69MB] | Top: dotnet (PID: 30998, CPU: 35.7%, Mem: 194.7 MB), VBCSCompiler (PID: 5045, CPU: 31.1%, Mem: 493.6 MB), dotnet (PID: 31613, CPU: 30.4%, Mem: 143.6 MB), dotnet (PID: 31003, CPU: 21.5%, Mem: 142.3 MB), dcp (PID: 30899, CPU: 15.7%, Mem: 97.1 MB), dotnet (PID: 30996, CPU: 12.0%, Mem: 131.1 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 5.6%, Mem: 273.5 MB), TestProject.ServiceB (PID: 31944, CPU: 5.0%, Mem: 58.9 MB), dcp (PID: 30928, CPU: 3.9%, Mem: 86.9 MB), dotnet (PID: 5333, CPU: 3.5%, Mem: 237.8 MB)
+2026-04-03T01:02:32.4285483Z   [[32m+45[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ExplicitStart_StartPersistentContainer (4m 51s)
+2026-04-03T01:02:32.4286362Z   
+2026-04-03T01:02:35.4287829Z   [[32m+45[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ExplicitStart_StartPersistentContainer (4m 54s)
+2026-04-03T01:02:35.4288806Z   
+2026-04-03T01:02:37.5578592Z   $ENDPOINTS: {"explicit-start-persistent-container-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"explicit-start-persistent-container-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"explicit-start-persistent-container-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"explicit-start-persistent-container-workera":{"Endpoints":[]}}
+2026-04-03T01:02:38.4291224Z   [[32m+45[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ExplicitStart_StartPersistentContainer (4m 57s)
+2026-04-03T01:02:38.4292590Z   
+2026-04-03T01:02:38.9645503Z [2026-04-03T01:02:37.3699023Z] HEARTBEAT | CPU: 9.7% | Mem: 2.4/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 19 est, 110 listen, 21 tw | Docker: 1 containers (CPU: 0.0%, Mem: 0.0%) | DCP: 15 procs (113.1%/1161MB) [dcp(14200):1.8%/89MB, dcp(14234):0.1%/87MB, dcp(19587):1.6%/99MB, dcp(19609):0.5%/89MB, dcp(19693):0.0%/69MB, dcp(19800):0.0%/69MB, dcp(32497):60.2%/98MB, dcp(32526):24.8%/93MB, dcp(32618):3.9%/67MB, dcp(32620):3.2%/67MB, dcp(32622):3.2%/68MB, dcp(32702):3.4%/67MB, dcp(32729):2.8%/66MB, dcp(32797):3.7%/68MB, dcp(32884):3.9%/66MB] | Top: dcp (PID: 32497, CPU: 59.9%, Mem: 97.8 MB), VBCSCompiler (PID: 5045, CPU: 30.5%, Mem: 493.6 MB), dcp (PID: 32526, CPU: 24.5%, Mem: 93.1 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 5.6%, Mem: 284.1 MB), dcp (PID: 32884, CPU: 3.9%, Mem: 66.3 MB), dcp (PID: 32618, CPU: 3.8%, Mem: 66.8 MB), dcp (PID: 32797, CPU: 3.6%, Mem: 67.9 MB), dotnet (PID: 5333, CPU: 3.4%, Mem: 237.8 MB), dcp (PID: 32702, CPU: 3.4%, Mem: 66.6 MB), dcp (PID: 32620, CPU: 3.2%, Mem: 66.6 MB)
+2026-04-03T01:02:41.4291967Z   [[32m+46[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ProxylessEndpointWithoutPortThrows (5m 00s)
+2026-04-03T01:02:41.4292803Z   
+2026-04-03T01:02:44.0238545Z [2026-04-03T01:02:43.9643787Z] HEARTBEAT | CPU: 20.7% | Mem: 2.5/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 21 est, 109 listen, 24 tw | Docker: 0 containers | DCP: 8 procs (78.7%/672MB) [dcp(14200):1.8%/89MB, dcp(14234):0.1%/87MB, dcp(19587):1.6%/99MB, dcp(19609):0.5%/89MB, dcp(19693):0.0%/70MB, dcp(19800):0.0%/69MB, dcp(33261):65.7%/89MB, dcp(33291):9.0%/80MB] | Top: dcp (PID: 33261, CPU: 65.2%, Mem: 89.3 MB), VBCSCompiler (PID: 5045, CPU: 30.0%, Mem: 477.6 MB), dcp (PID: 33291, CPU: 8.9%, Mem: 80.2 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 5.5%, Mem: 287.3 MB), dotnet (PID: 5333, CPU: 3.4%, Mem: 238.2 MB), dcp (PID: 14200, CPU: 1.8%, Mem: 88.8 MB), dotnet (PID: 5332, CPU: 1.7%, Mem: 195.1 MB), dcp (PID: 19587, CPU: 1.6%, Mem: 98.9 MB), Runner.Worker (PID: 2329, CPU: 1.2%, Mem: 133.2 MB), dockerd (PID: 1502, CPU: 1.2%, Mem: 95.6 MB)
+2026-04-03T01:02:44.4292691Z   [[32m+47[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.BeforeResourceStartedEvent_FiredForNormalResourcesOnInitialStartup (5m 03s)
+2026-04-03T01:02:44.4294066Z   
+2026-04-03T01:02:45.5028724Z   $ENDPOINTS: {"before-start-event-normal-resource-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"before-start-event-normal-resource-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"before-start-event-normal-resource-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"before-start-event-normal-resource-workera":{"Endpoints":[]}}
+2026-04-03T01:02:47.4294802Z   [[32m+48[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyEnvironmentVariablesAppliedWithoutCertificateTrustConfig (5m 06s)
+2026-04-03T01:02:47.4296037Z   
+2026-04-03T01:02:48.4370627Z   $ENDPOINTS: {"verify-env-vars-in-cert-callback-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:38401"}]},"verify-env-vars-in-cert-callback-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:44841"}]},"verify-env-vars-in-cert-callback-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:41101"}]},"verify-env-vars-in-cert-callback-workera":{"Endpoints":[]}}
+2026-04-03T01:02:49.0863882Z [2026-04-03T01:02:49.0236064Z] HEARTBEAT | CPU: 15.4% | Mem: 2.6/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 22 est, 111 listen, 26 tw | Docker: 0 containers | DCP: 14 procs (144.9%/1092MB) [dcp(14200):1.7%/89MB, dcp(14234):0.1%/87MB, dcp(19587):1.5%/99MB, dcp(19609):0.4%/89MB, dcp(19693):0.0%/70MB, dcp(19800):0.0%/69MB, dcp(33621):67.2%/104MB, dcp(33652):30.0%/89MB, dcp(33720):5.3%/66MB, dcp(33789):8.0%/64MB, dcp(33818):6.4%/66MB, dcp(33824):8.1%/66MB, dcp(33825):8.1%/68MB, dcp(33829):8.1%/66MB] | Top: dcp (PID: 33621, CPU: 66.9%, Mem: 104.4 MB), dcp (PID: 33652, CPU: 29.8%, Mem: 89.3 MB), VBCSCompiler (PID: 5045, CPU: 29.6%, Mem: 477.6 MB), dcp (PID: 33824, CPU: 8.0%, Mem: 66.2 MB), dcp (PID: 33825, CPU: 8.0%, Mem: 68.1 MB), dcp (PID: 33829, CPU: 8.0%, Mem: 65.8 MB), dcp (PID: 33789, CPU: 7.9%, Mem: 63.9 MB), dcp (PID: 33818, CPU: 6.3%, Mem: 66.3 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 5.6%, Mem: 291.2 MB), dcp (PID: 33720, CPU: 5.2%, Mem: 65.8 MB)
+2026-04-03T01:02:50.4295229Z   [[32m+48[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.VerifyEnvironmentVariablesAppliedWithoutCertificateTrustConfig (5m 09s)
+2026-04-03T01:02:50.4296454Z   
+2026-04-03T01:02:53.4297828Z   [[32m+49[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ReplicasAndProxylessEndpointThrows (5m 12s)
+2026-04-03T01:02:53.4298942Z   
+2026-04-03T01:02:54.1454560Z [2026-04-03T01:02:54.0852269Z] HEARTBEAT | CPU: 7.1% | Mem: 2.4/31.3 GB (8%) | Disk: /:57G/290G(20%) | Net: 16 est, 110 listen, 25 tw | Docker: 0 containers | DCP: 7 procs (103.7%/572MB) [dcp(14200):1.7%/89MB, dcp(14234):0.1%/87MB, dcp(19587):1.5%/99MB, dcp(19609):0.4%/89MB, dcp(19693):0.0%/70MB, dcp(19800):0.0%/69MB, dcp(34333):100.0%/70MB] | Top: dcp (PID: 34333, CPU: 100.0%, Mem: 69.7 MB), VBCSCompiler (PID: 5045, CPU: 29.1%, Mem: 477.6 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 5.5%, Mem: 291.2 MB), dotnet (PID: 5333, CPU: 3.3%, Mem: 238.2 MB), dcp (PID: 14200, CPU: 1.7%, Mem: 88.8 MB), dotnet (PID: 5332, CPU: 1.6%, Mem: 195.1 MB), dcp (PID: 19587, CPU: 1.5%, Mem: 98.9 MB), Runner.Worker (PID: 2329, CPU: 1.2%, Mem: 133.2 MB), dockerd (PID: 1502, CPU: 1.2%, Mem: 95.6 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.7 MB)
+2026-04-03T01:02:56.4300093Z   [[32m+51[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ExplicitStart_StartContainer (5m 15s)
+2026-04-03T01:02:56.4301233Z   
+2026-04-03T01:02:59.2128658Z [2026-04-03T01:02:59.1453078Z] HEARTBEAT | CPU: 21.8% | Mem: 2.8/31.3 GB (9%) | Disk: /:57G/290G(20%) | Net: 20 est, 129 listen, 26 tw | Docker: 0 containers | DCP: 13 procs (65.4%/1015MB) [dcp(14200):1.7%/89MB, dcp(14234):0.1%/87MB, dcp(19587):1.4%/99MB, dcp(19609):0.4%/89MB, dcp(19693):0.0%/70MB, dcp(19800):0.0%/69MB, dcp(34499):41.7%/93MB, dcp(34517):7.9%/88MB, dcp(34592):2.5%/66MB, dcp(34594):2.0%/67MB, dcp(34600):2.5%/67MB, dcp(34656):2.6%/66MB, dcp(34672):2.6%/66MB] | Top: dotnet (PID: 34593, CPU: 109.0%, Mem: 193.9 MB), ps (PID: 34975, CPU: 100.0%, Mem: 4.6 MB), dotnet (PID: 34598, CPU: 62.0%, Mem: 137.6 MB), dotnet (PID: 34591, CPU: 44.5%, Mem: 131.9 MB), dcp (PID: 34499, CPU: 41.5%, Mem: 92.8 MB), VBCSCompiler (PID: 5045, CPU: 28.7%, Mem: 477.6 MB), TestProject.ServiceC (PID: 34879, CPU: 19.2%, Mem: 58.5 MB), TestProject.WorkerA (PID: 34868, CPU: 16.5%, Mem: 42.0 MB), dcp (PID: 34517, CPU: 7.8%, Mem: 88.4 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 5.5%, Mem: 295.8 MB)
+2026-04-03T01:02:59.4301842Z   [[32m+51[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ExplicitStart_StartContainer (5m 18s)
+2026-04-03T01:02:59.4302729Z   
+2026-04-03T01:03:00.9668542Z   $ENDPOINTS: {"explicit-start-container-servicea":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5156"}]},"explicit-start-container-serviceb":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5254"}]},"explicit-start-container-servicec":{"Endpoints":[{"Name":"http","Uri":"http://localhost:5271"}]},"explicit-start-container-workera":{"Endpoints":[]}}
+2026-04-03T01:03:02.4302082Z   [[32m+51[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ExplicitStart_StartContainer (5m 21s)
+2026-04-03T01:03:02.4302816Z   
+2026-04-03T01:03:04.2769315Z [2026-04-03T01:03:04.2128976Z] HEARTBEAT | CPU: 11.8% | Mem: 3.0/31.3 GB (10%) | Disk: /:57G/290G(20%) | Net: 26 est, 136 listen, 26 tw | Docker: 0 containers | DCP: 14 procs (32.1%/1089MB) [dcp(14200):1.6%/89MB, dcp(14234):0.1%/87MB, dcp(19587):1.4%/99MB, dcp(19609):0.4%/89MB, dcp(19693):0.0%/70MB, dcp(19800):0.0%/69MB, dcp(34499):18.5%/97MB, dcp(34517):4.2%/88MB, dcp(34592):0.7%/66MB, dcp(34594):0.5%/67MB, dcp(34600):0.7%/67MB, dcp(34656):0.7%/66MB, dcp(35220):1.5%/69MB, dcp(35587):1.8%/67MB] | Top: dotnet (PID: 34593, CPU: 43.4%, Mem: 202.2 MB), dotnet (PID: 35219, CPU: 37.0%, Mem: 143.0 MB), VBCSCompiler (PID: 5045, CPU: 28.3%, Mem: 477.6 MB), dotnet (PID: 34598, CPU: 21.7%, Mem: 145.2 MB), dcp (PID: 34499, CPU: 18.4%, Mem: 97.0 MB), dotnet (PID: 34591, CPU: 16.6%, Mem: 142.4 MB), TestProject.ServiceB (PID: 35529, CPU: 6.9%, Mem: 58.4 MB), Aspire.Hosting.Tests (PID: 5430, CPU: 5.4%, Mem: 295.9 MB), dcp (PID: 34517, CPU: 4.2%, Mem: 87.5 MB), TestProject.ServiceA (PID: 34989, CPU: 3.4%, Mem: 58.9 MB)
+2026-04-03T01:03:05.4304048Z   [[32m+51[m/[31mx0[m/[33m?0[m] Aspire.Hosting.Tests.dll (net8.0|x64) - Aspire.Hosting.Tests.DistributedApplicationTests.ExplicitStart_StartContainer (5m 24s)
+2026-04-03T01:03:07.9669177Z   
+2026-04-03T01:03:07.9669903Z   Passed! - Failed: 0, Passed: 52, Skipped: 0, Total: 52, Duration: 5m 26s 561ms - Aspire.Hosting.Tests.dll (net8.0|x64)
+2026-04-03T01:03:08.0650336Z   
+2026-04-03T01:03:08.0654436Z   [32mTest run summary: Passed![90m - [m/home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.Tests/Debug/net8.0/Aspire.Hosting.Tests.dll (net8.0|x64)
+2026-04-03T01:03:08.0656397Z   [m  total: 52
+2026-04-03T01:03:08.0656593Z     failed: 0
+2026-04-03T01:03:08.0656802Z   [32m  succeeded: 52
+2026-04-03T01:03:08.0657032Z   [m  skipped: 0
+2026-04-03T01:03:08.0661351Z     duration: 5m 26s 670ms
+2026-04-03T01:03:08.1856331Z   Tests succeeded: '/home/runner/work/aspire/aspire/artifacts/bin/Aspire.Hosting.Tests/Debug/net8.0/Aspire.Hosting.Tests.dll' [net8.0|x64]
+2026-04-03T01:03:09.3355569Z [2026-04-03T01:03:09.2768143Z] HEARTBEAT | CPU: 5.4% | Mem: 2.0/31.3 GB (6%) | Disk: /:57G/290G(20%) | Net: 9 est, 55 listen, 33 tw | Docker: 0 containers | DCP: 4 procs (0.5%/315MB) [dcp(14234):0.1%/87MB, dcp(19609):0.4%/89MB, dcp(19693):0.0%/70MB, dcp(19800):0.0%/69MB] | Top: VBCSCompiler (PID: 5045, CPU: 27.9%, Mem: 477.6 MB), dotnet (PID: 5333, CPU: 3.1%, Mem: 238.2 MB), dockerd (PID: 1502, CPU: 1.2%, Mem: 92.8 MB), Runner.Worker (PID: 2329, CPU: 1.1%, Mem: 133.3 MB), provjobd (PID: 1997, CPU: 0.7%, Mem: 152.7 MB), Heartbeat (PID: 5541, CPU: 0.4%, Mem: 74.0 MB), dcp (PID: 19609, CPU: 0.4%, Mem: 89.1 MB), Runner.Listener (PID: 2313, CPU: 0.4%, Mem: 103.5 MB), init (PID: 1, CPU: 0.3%, Mem: 14.0 MB), u32:0-flush-8:0] (PID: 2328, CPU: 0.1%, Mem: 0.0 MB)
+2026-04-03T01:03:13.2273817Z ##[group]Run docker container ls --all
+2026-04-03T01:03:13.2274155Z [36;1mdocker container ls --all[0m
+2026-04-03T01:03:13.2274447Z [36;1mdocker container ls --all --format json[0m
+2026-04-03T01:03:13.2274727Z [36;1mdocker volume ls[0m
+2026-04-03T01:03:13.2274943Z [36;1mdocker network ls[0m
+2026-04-03T01:03:13.2300919Z shell: /usr/bin/bash -e {0}
+2026-04-03T01:03:13.2301139Z env:
+2026-04-03T01:03:13.2301360Z   DOTNET_ROOT: /home/runner/work/aspire/aspire/.dotnet
+2026-04-03T01:03:13.2301660Z   DOTNET_SCRIPT: ./dotnet.sh
+2026-04-03T01:03:13.2301881Z   BUILD_SCRIPT: ./build.sh
+2026-04-03T01:03:13.2302137Z   TEST_RUN_PATH: /home/runner/work/aspire/aspire/run-tests
+2026-04-03T01:03:13.2302671Z   TEST_PROJECT_PATH: /home/runner/work/aspire/aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T01:03:13.2303180Z   TEST_ASSEMBLY_NAME: Aspire.Hosting.Tests
+2026-04-03T01:03:13.2303431Z ##[endgroup]
+2026-04-03T01:03:13.2459132Z CONTAINER ID   IMAGE                                      COMMAND                  CREATED          STATUS                      PORTS     NAMES
+2026-04-03T01:03:13.2461242Z 383869d7beba   netaspireci.azurecr.io/library/redis:8.6   "docker-entrypoint.s…"   44 seconds ago   Exited (0) 35 seconds ago             explicit-start-persistent-container-redis
+2026-04-03T01:03:13.2576946Z {"Command":"\"docker-entrypoint.s…\"","CreatedAt":"2026-04-03 01:02:29 +0000 UTC","ID":"383869d7beba","Image":"netaspireci.azurecr.io/library/redis:8.6","Labels":"com.microsoft.developer.usvc-dev.uid=74a21aea-a538-4d4b-9feb-8c6729ef5bc4,com.microsoft.developer.usvc-dev.build=0.23.0,com.microsoft.developer.usvc-dev.env=REDIS_PORT,com.microsoft.developer.usvc-dev.persistent=true,com.microsoft.developer.usvc-dev.ports=6379/tcp,com.microsoft.developer.usvc-dev.name=explicit-start-persistent-container-redis,com.microsoft.developer.usvc-dev.creatorProcessId=30928,com.microsoft.developer.usvc-dev.creatorProcessStartTime=0001-01-01T00:18:03.130Z,com.microsoft.developer.usvc-dev.group-version=usvc-dev.developer.microsoft.com/v1,com.microsoft.developer.usvc-dev.lifecycle-key=1d39fb8d7acd14045e292d6142ffbdf9","LocalVolumes":"0","Mounts":"","Names":"explicit-start-persistent-container-redis","Networks":"aspire-persistent-network-74100ace-Aspire.Hosting.Tests","Ports":"","RunningFor":"44 seconds ago","Size":"0B","State":"exited","Status":"Exited (0) 35 seconds ago"}
+2026-04-03T01:03:13.2696490Z DRIVER    VOLUME NAME
+2026-04-03T01:03:13.2696851Z local     docker-volume-volume
+2026-04-03T01:03:13.2808382Z NETWORK ID     NAME      DRIVER    SCOPE
+2026-04-03T01:03:13.2808865Z 3696a5d115bd   bridge    bridge    local
+2026-04-03T01:03:13.2809290Z 077a1141e5b7   host      host      local
+2026-04-03T01:03:13.2809656Z fa1e5ede4865   none      null      local
+2026-04-03T01:03:13.2869805Z ##[group]Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f
+2026-04-03T01:03:13.2870477Z with:
+2026-04-03T01:03:13.2870681Z   name: logs-Hosting-1-8-core-ubuntu-latest
+2026-04-03T01:03:13.2871232Z   path: **/*.binlog
+testresults/**
+artifacts/bin/Aspire.Templates.Tests/Debug/net8.0/logs/**
+artifacts/log/test-logs/**
+
+2026-04-03T01:03:13.2871773Z   if-no-files-found: warn
+2026-04-03T01:03:13.2871982Z   compression-level: 6
+2026-04-03T01:03:13.2872179Z   overwrite: false
+2026-04-03T01:03:13.2872366Z   include-hidden-files: false
+2026-04-03T01:03:13.2872577Z   archive: true
+2026-04-03T01:03:13.2872740Z env:
+2026-04-03T01:03:13.2872947Z   DOTNET_ROOT: /home/runner/work/aspire/aspire/.dotnet
+2026-04-03T01:03:13.2873228Z   DOTNET_SCRIPT: ./dotnet.sh
+2026-04-03T01:03:13.2873440Z   BUILD_SCRIPT: ./build.sh
+2026-04-03T01:03:13.2873697Z   TEST_RUN_PATH: /home/runner/work/aspire/aspire/run-tests
+2026-04-03T01:03:13.2874257Z   TEST_PROJECT_PATH: /home/runner/work/aspire/aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T01:03:13.2874754Z   TEST_ASSEMBLY_NAME: Aspire.Hosting.Tests
+2026-04-03T01:03:13.2875002Z ##[endgroup]
+2026-04-03T01:03:14.5501878Z With the provided path, there will be 729 files uploaded
+2026-04-03T01:03:14.5507132Z Artifact name is valid!
+2026-04-03T01:03:14.5507941Z Root directory input is valid!
+2026-04-03T01:03:14.7724951Z Uploading artifact: logs-Hosting-1-8-core-ubuntu-latest.zip
+2026-04-03T01:03:14.7763986Z Beginning upload of artifact content to blob storage
+2026-04-03T01:03:16.2252685Z Uploaded bytes 7506327
+2026-04-03T01:03:16.2918788Z Finished uploading artifact content to blob storage!
+2026-04-03T01:03:16.2919541Z SHA256 digest of uploaded artifact is 3369a5704037a6053a8e1859c630e412b9581b1acfd7e0bf54f322ef8851f2c3
+2026-04-03T01:03:16.2920451Z Finalizing artifact upload
+2026-04-03T01:03:16.5383696Z Artifact logs-Hosting-1-8-core-ubuntu-latest successfully finalized. Artifact ID 6253228636
+2026-04-03T01:03:16.5384758Z Artifact logs-Hosting-1-8-core-ubuntu-latest has been successfully uploaded! Final size is 7506327 bytes. Artifact ID is 6253228636
+2026-04-03T01:03:16.5387892Z Artifact download URL: https://github.com/microsoft/aspire/actions/runs/23928449824/artifacts/6253228636
+2026-04-03T01:03:16.5597593Z ##[group]Run mkdir -p cli-e2e-recordings
+2026-04-03T01:03:16.5597951Z [36;1mmkdir -p cli-e2e-recordings[0m
+2026-04-03T01:03:16.5598381Z [36;1mfind testresults -name "*.cast" -exec cp {} cli-e2e-recordings/ \; 2>/dev/null || true[0m
+2026-04-03T01:03:16.5598881Z [36;1mif [ -n "$(ls -A cli-e2e-recordings 2>/dev/null)" ]; then[0m
+2026-04-03T01:03:16.5599208Z [36;1m  echo "Found recordings:"[0m
+2026-04-03T01:03:16.5599456Z [36;1m  ls -la cli-e2e-recordings/[0m
+2026-04-03T01:03:16.5599693Z [36;1mfi[0m
+2026-04-03T01:03:16.5626180Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-04-03T01:03:16.5626509Z env:
+2026-04-03T01:03:16.5626741Z   DOTNET_ROOT: /home/runner/work/aspire/aspire/.dotnet
+2026-04-03T01:03:16.5627036Z   DOTNET_SCRIPT: ./dotnet.sh
+2026-04-03T01:03:16.5627257Z   BUILD_SCRIPT: ./build.sh
+2026-04-03T01:03:16.5627521Z   TEST_RUN_PATH: /home/runner/work/aspire/aspire/run-tests
+2026-04-03T01:03:16.5628099Z   TEST_PROJECT_PATH: /home/runner/work/aspire/aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T01:03:16.5628617Z   TEST_ASSEMBLY_NAME: Aspire.Hosting.Tests
+2026-04-03T01:03:16.5629050Z ##[endgroup]
+2026-04-03T01:03:16.5773675Z ##[group]Run actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f
+2026-04-03T01:03:16.5774081Z with:
+2026-04-03T01:03:16.5774266Z   name: cli-e2e-recordings-Hosting-1
+2026-04-03T01:03:16.5774533Z   path: cli-e2e-recordings/*.cast
+2026-04-03T01:03:16.5774777Z   if-no-files-found: ignore
+2026-04-03T01:03:16.5774997Z   compression-level: 6
+2026-04-03T01:03:16.5775191Z   overwrite: false
+2026-04-03T01:03:16.5775392Z   include-hidden-files: false
+2026-04-03T01:03:16.5775608Z   archive: true
+2026-04-03T01:03:16.5775774Z env:
+2026-04-03T01:03:16.5775986Z   DOTNET_ROOT: /home/runner/work/aspire/aspire/.dotnet
+2026-04-03T01:03:16.5776275Z   DOTNET_SCRIPT: ./dotnet.sh
+2026-04-03T01:03:16.5776485Z   BUILD_SCRIPT: ./build.sh
+2026-04-03T01:03:16.5776752Z   TEST_RUN_PATH: /home/runner/work/aspire/aspire/run-tests
+2026-04-03T01:03:16.5777288Z   TEST_PROJECT_PATH: /home/runner/work/aspire/aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T01:03:16.5777840Z   TEST_ASSEMBLY_NAME: Aspire.Hosting.Tests
+2026-04-03T01:03:16.5778094Z ##[endgroup]
+2026-04-03T01:03:16.7169052Z No files were found with the provided path: cli-e2e-recordings/*.cast. No artifacts will be uploaded.
+2026-04-03T01:03:16.7265913Z ##[group]Run if (Test-Path "/home/runner/work/aspire/aspire/testresults") {
+2026-04-03T01:03:16.7266454Z [36;1mif (Test-Path "/home/runner/work/aspire/aspire/testresults") {[0m
+2026-04-03T01:03:16.7267628Z [36;1m  & ./dotnet.sh run --project "/home/runner/work/aspire/aspire/tools/GenerateTestSummary/GenerateTestSummary.csproj" -- "/home/runner/work/aspire/aspire/testresults" -u "https://github.com/microsoft/aspire/actions/runs/23928449824/artifacts/6253228636"[0m
+2026-04-03T01:03:16.7268646Z [36;1m}[0m
+2026-04-03T01:03:16.7300410Z shell: /usr/bin/pwsh -command ". '{0}'"
+2026-04-03T01:03:16.7300688Z env:
+2026-04-03T01:03:16.7300914Z   DOTNET_ROOT: /home/runner/work/aspire/aspire/.dotnet
+2026-04-03T01:03:16.7301230Z   DOTNET_SCRIPT: ./dotnet.sh
+2026-04-03T01:03:16.7301453Z   BUILD_SCRIPT: ./build.sh
+2026-04-03T01:03:16.7301714Z   TEST_RUN_PATH: /home/runner/work/aspire/aspire/run-tests
+2026-04-03T01:03:16.7302292Z   TEST_PROJECT_PATH: /home/runner/work/aspire/aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T01:03:16.7302831Z   TEST_ASSEMBLY_NAME: Aspire.Hosting.Tests
+2026-04-03T01:03:16.7303094Z ##[endgroup]
+2026-04-03T01:03:21.0642589Z No failed tests in /home/runner/work/aspire/aspire/testresults/Hosting-1_net8.0_20260403125740.trx
+2026-04-03T01:03:21.0643479Z No test results found.
+2026-04-03T01:03:21.1450447Z Post job cleanup.
+2026-04-03T01:03:21.2220074Z [command]/usr/bin/git version
+2026-04-03T01:03:21.2288252Z git version 2.53.0
+2026-04-03T01:03:21.2325222Z Temporarily overriding HOME='/home/runner/work/_temp/fa132888-a2a6-4316-abe4-0ae9ac80e695' before making global git config changes
+2026-04-03T01:03:21.2325993Z Adding repository directory to the temporary git global config as a safe directory
+2026-04-03T01:03:21.2329733Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/aspire/aspire
+2026-04-03T01:03:21.2358074Z Removing SSH command configuration
+2026-04-03T01:03:21.2363899Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-04-03T01:03:21.2396546Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-04-03T01:03:21.2683198Z Removing HTTP extra header
+2026-04-03T01:03:21.2688032Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-04-03T01:03:21.2722501Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-04-03T01:03:21.2953699Z Removing includeIf entries pointing to credentials config files
+2026-04-03T01:03:21.2959954Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-04-03T01:03:21.2983565Z includeif.gitdir:/home/runner/work/aspire/aspire/.git.path
+2026-04-03T01:03:21.2984127Z includeif.gitdir:/home/runner/work/aspire/aspire/.git/worktrees/*.path
+2026-04-03T01:03:21.2984547Z includeif.gitdir:/github/workspace/.git.path
+2026-04-03T01:03:21.2984920Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-04-03T01:03:21.2992728Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/aspire/aspire/.git.path
+2026-04-03T01:03:21.3014057Z /home/runner/work/_temp/git-credentials-4526ef52-0da6-4a55-bcad-f4290d0f0144.config
+2026-04-03T01:03:21.3023870Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/aspire/aspire/.git.path /home/runner/work/_temp/git-credentials-4526ef52-0da6-4a55-bcad-f4290d0f0144.config
+2026-04-03T01:03:21.3055948Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/aspire/aspire/.git/worktrees/*.path
+2026-04-03T01:03:21.3076858Z /home/runner/work/_temp/git-credentials-4526ef52-0da6-4a55-bcad-f4290d0f0144.config
+2026-04-03T01:03:21.3085555Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/aspire/aspire/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-4526ef52-0da6-4a55-bcad-f4290d0f0144.config
+2026-04-03T01:03:21.3115878Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-04-03T01:03:21.3136800Z /github/runner_temp/git-credentials-4526ef52-0da6-4a55-bcad-f4290d0f0144.config
+2026-04-03T01:03:21.3144147Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-4526ef52-0da6-4a55-bcad-f4290d0f0144.config
+2026-04-03T01:03:21.3174235Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-04-03T01:03:21.3194344Z /github/runner_temp/git-credentials-4526ef52-0da6-4a55-bcad-f4290d0f0144.config
+2026-04-03T01:03:21.3215849Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-4526ef52-0da6-4a55-bcad-f4290d0f0144.config
+2026-04-03T01:03:21.3244545Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-04-03T01:03:21.3506608Z Removing credentials config '/home/runner/work/_temp/git-credentials-4526ef52-0da6-4a55-bcad-f4290d0f0144.config'
+2026-04-03T01:03:21.3641445Z Cleaning up orphan processes
+2026-04-03T01:03:21.4019832Z Terminate orphan process: pid (5045) (VBCSCompiler)
+2026-04-03T01:03:21.4042086Z Terminate orphan process: pid (5333) (dotnet)
+2026-04-03T01:03:21.4068558Z Terminate orphan process: pid (5498) (catatonit)
+2026-04-03T01:03:21.4129016Z Terminate orphan process: pid (5541) (Heartbeat)

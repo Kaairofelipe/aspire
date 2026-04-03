@@ -16,6 +16,10 @@
     <TestClassNamePrefixForCI>Aspire.Hosting.Tests</TestClassNamePrefixForCI>
 
     <GithubActionsRunnerLinux>8-core-ubuntu-latest</GithubActionsRunnerLinux>
+    <!-- Use a 4-core Windows runner to avoid runner agent starvation.
+         On 2-core windows-latest, DCP processes + test services + PowerShell heartbeat
+         exhaust CPU, causing the runner to lose communication with GitHub. See #15832 -->
+    <GithubActionsRunnerWindows>4-core-windows-latest</GithubActionsRunnerWindows>
   </PropertyGroup>
 
   <ItemGroup>

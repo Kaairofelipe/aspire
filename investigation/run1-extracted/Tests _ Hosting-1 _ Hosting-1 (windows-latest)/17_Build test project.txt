@@ -1,0 +1,160 @@
+﻿2026-04-03T00:56:33.4809129Z ##[group]Run .\build.cmd -restore -ci -build -projects D:\a\aspire\aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj /p:InstallBrowsersForPlaywright=false 
+2026-04-03T00:56:33.4810433Z [36;1m.\build.cmd -restore -ci -build -projects D:\a\aspire\aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj /p:InstallBrowsersForPlaywright=false [0m
+2026-04-03T00:56:33.4880038Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-04-03T00:56:33.4880360Z env:
+2026-04-03T00:56:33.4880534Z   DOTNET_ROOT: D:\a\aspire\aspire/.dotnet
+2026-04-03T00:56:33.4880782Z   DOTNET_SCRIPT: .\dotnet.cmd
+2026-04-03T00:56:33.4880979Z   BUILD_SCRIPT: .\build.cmd
+2026-04-03T00:56:33.4881216Z   TEST_RUN_PATH: D:\a\aspire\aspire\run-tests
+2026-04-03T00:56:33.4881920Z   TEST_PROJECT_PATH: D:\a\aspire\aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T00:56:33.4882370Z   TEST_ASSEMBLY_NAME: Aspire.Hosting.Tests
+2026-04-03T00:56:33.4882599Z ##[endgroup]
+2026-04-03T00:56:34.1585986Z & "D:\a\aspire\aspire\eng/common/build.ps1"  -restore -ci -build -projects D:\a\aspire\aspire/tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj /p:InstallBrowsersForPlaywright=false
+2026-04-03T00:56:34.3252538Z ##vso[task.setvariable isSecret=False;variable=Artifacts;isOutput=True]D:\a\aspire\aspire\artifacts
+2026-04-03T00:56:34.3277660Z ##vso[task.setvariable isSecret=False;variable=Artifacts.Toolset;isOutput=True]D:\a\aspire\aspire\artifacts\toolset
+2026-04-03T00:56:34.3295940Z ##vso[task.setvariable isSecret=False;variable=Artifacts.Log;isOutput=True]D:\a\aspire\aspire\artifacts\log\Debug
+2026-04-03T00:56:34.3313708Z ##vso[task.setvariable isSecret=False;variable=TEMP;isOutput=True]D:\a\aspire\aspire\artifacts\tmp\Debug
+2026-04-03T00:56:34.3333900Z ##vso[task.setvariable isSecret=False;variable=TMP;isOutput=True]D:\a\aspire\aspire\artifacts\tmp\Debug
+2026-04-03T00:56:34.3905034Z GET https://builds.dotnet.microsoft.com/dotnet/scripts/v1/dotnet-install.ps1
+2026-04-03T00:56:34.5523885Z   Attempting to install 'sdk v10.0.201' from public location.
+2026-04-03T00:56:37.4400638Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.201/dotnet-sdk-10.0.201-win-x64.zip size is 304490729 bytes.
+2026-04-03T00:56:37.4466722Z dotnet-install: Downloaded file https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.201/dotnet-sdk-10.0.201-win-x64.zip size is 304490729 bytes.
+2026-04-03T00:56:37.4502036Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T00:56:37.4528748Z dotnet-install: Extracting the archive.
+2026-04-03T00:56:51.9987044Z dotnet-install: Adding to current process PATH: "D:\a\aspire\aspire\.dotnet\". Note: This change will not be visible if PowerShell was run as a child process.
+2026-04-03T00:56:52.0006708Z dotnet-install: Note that the script does not ensure your Windows version is supported during the installation.
+2026-04-03T00:56:52.0015543Z dotnet-install: To check the list of supported versions, go to https://learn.microsoft.com/dotnet/core/install/windows#supported-versions
+2026-04-03T00:56:52.0024679Z dotnet-install: Installed version is 10.0.201
+2026-04-03T00:56:52.0033292Z dotnet-install: Installation finished
+2026-04-03T00:56:52.0117093Z ##vso[task.prependpath]D:\a\aspire\aspire\.dotnet
+2026-04-03T00:56:52.0133899Z ##vso[task.setvariable isSecret=False;variable=DOTNET_MULTILEVEL_LOOKUP;isOutput=True]0
+2026-04-03T00:56:52.0149598Z ##vso[task.setvariable isSecret=False;variable=DOTNET_NOLOGO;isOutput=True]1
+2026-04-03T00:56:52.0305889Z Setting NUGET enhanced retry environment variables
+2026-04-03T00:56:52.0334295Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENABLE_ENHANCED_HTTP_RETRY;isOutput=True]true
+2026-04-03T00:56:52.0351585Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENHANCED_MAX_NETWORK_TRY_COUNT;isOutput=True]6
+2026-04-03T00:56:52.0368841Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENHANCED_NETWORK_RETRY_DELAY_MILLISECONDS;isOutput=True]1000
+2026-04-03T00:56:52.0385259Z ##vso[task.setvariable isSecret=False;variable=NUGET_RETRY_HTTP_429;isOutput=True]true
+2026-04-03T00:56:53.5437256Z ##vso[task.setvariable isSecret=False;variable=NUGET_PLUGIN_HANDSHAKE_TIMEOUT_IN_SECONDS;isOutput=True]20
+2026-04-03T00:56:53.5452388Z ##vso[task.setvariable isSecret=False;variable=NUGET_PLUGIN_REQUEST_TIMEOUT_IN_SECONDS;isOutput=True]20
+2026-04-03T00:56:53.5461104Z Setting NUGET enhanced retry environment variables
+2026-04-03T00:56:53.5480605Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENABLE_ENHANCED_HTTP_RETRY;isOutput=True]true
+2026-04-03T00:56:53.5495901Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENHANCED_MAX_NETWORK_TRY_COUNT;isOutput=True]6
+2026-04-03T00:56:53.5510205Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENHANCED_NETWORK_RETRY_DELAY_MILLISECONDS;isOutput=True]1000
+2026-04-03T00:56:53.5525296Z ##vso[task.setvariable isSecret=False;variable=NUGET_RETRY_HTTP_429;isOutput=True]true
+2026-04-03T00:56:53.5561870Z Setting NUGET enhanced retry environment variables
+2026-04-03T00:56:53.5582091Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENABLE_ENHANCED_HTTP_RETRY;isOutput=True]true
+2026-04-03T00:56:53.5597551Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENHANCED_MAX_NETWORK_TRY_COUNT;isOutput=True]6
+2026-04-03T00:56:53.5612564Z ##vso[task.setvariable isSecret=False;variable=NUGET_ENHANCED_NETWORK_RETRY_DELAY_MILLISECONDS;isOutput=True]1000
+2026-04-03T00:56:53.5627038Z ##vso[task.setvariable isSecret=False;variable=NUGET_RETRY_HTTP_429;isOutput=True]true
+2026-04-03T00:56:54.1274053Z   Determining projects to restore...
+2026-04-03T00:56:58.7792983Z   Tool 'dotnet-coverage' (version '17.13.1') was restored. Available commands: dotnet-coverage
+2026-04-03T00:56:58.7794245Z   Tool 'powershell' (version '7.5.0') was restored. Available commands: pwsh
+2026-04-03T00:56:58.7794796Z   Tool 'hex1b.tool' (version '0.78.0') was restored. Available commands: hex1b
+2026-04-03T00:56:58.7795132Z   
+2026-04-03T00:56:58.7795278Z   Restore was successful.
+2026-04-03T00:57:01.2381290Z   Restored D:\a\aspire\aspire\.packages\microsoft.dotnet.arcade.sdk\10.0.0-beta.26123.2\tools\Tools.proj (in 2.35 sec).
+2026-04-03T00:57:01.6994125Z   Attempting to install runtime toolset 'dotnet/x64 v8.0.21' from public location.
+2026-04-03T00:57:02.6654286Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.21/dotnet-runtime-8.0.21-win-x64.zip size is 33301519 bytes.
+2026-04-03T00:57:02.6708301Z dotnet-install: Downloaded file https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.21/dotnet-runtime-8.0.21-win-x64.zip size is 33301519 bytes.
+2026-04-03T00:57:02.6744273Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T00:57:02.6772112Z dotnet-install: Extracting the archive.
+2026-04-03T00:57:03.7707639Z dotnet-install: Note that the script does not ensure your Windows version is supported during the installation.
+2026-04-03T00:57:03.7719144Z dotnet-install: To check the list of supported versions, go to https://learn.microsoft.com/dotnet/core/install/windows#supported-versions
+2026-04-03T00:57:03.7728259Z dotnet-install: Installed version is 8.0.21
+2026-04-03T00:57:03.7738838Z dotnet-install: Installation finished
+2026-04-03T00:57:04.2293365Z   Attempting to install runtime toolset 'dotnet/x64 v9.0.10' from public location.
+2026-04-03T00:57:05.4203897Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/Runtime/9.0.10/dotnet-runtime-9.0.10-win-x64.zip size is 35959437 bytes.
+2026-04-03T00:57:05.4257196Z dotnet-install: Downloaded file https://builds.dotnet.microsoft.com/dotnet/Runtime/9.0.10/dotnet-runtime-9.0.10-win-x64.zip size is 35959437 bytes.
+2026-04-03T00:57:05.4303585Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T00:57:05.4332113Z dotnet-install: Extracting the archive.
+2026-04-03T00:57:06.5453725Z dotnet-install: Note that the script does not ensure your Windows version is supported during the installation.
+2026-04-03T00:57:06.5460830Z dotnet-install: To check the list of supported versions, go to https://learn.microsoft.com/dotnet/core/install/windows#supported-versions
+2026-04-03T00:57:06.5471390Z dotnet-install: Installed version is 9.0.10
+2026-04-03T00:57:06.5482024Z dotnet-install: Installation finished
+2026-04-03T00:57:06.9553043Z   Runtime toolset 'dotnet/arm64 v8.0.21' already installed.
+2026-04-03T00:57:07.3395215Z   Runtime toolset 'dotnet/arm64 v9.0.10' already installed.
+2026-04-03T00:57:07.7474433Z   Attempting to install runtime toolset 'aspnetcore/x64 v8.0.21' from public location.
+2026-04-03T00:57:09.1847444Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.21/aspnetcore-runtime-8.0.21-win-x64.zip size is 45471481 bytes.
+2026-04-03T00:57:09.1901386Z dotnet-install: Downloaded file https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.21/aspnetcore-runtime-8.0.21-win-x64.zip size is 45471481 bytes.
+2026-04-03T00:57:09.1936485Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T00:57:09.1965568Z dotnet-install: Extracting the archive.
+2026-04-03T00:57:09.8269663Z dotnet-install: Note that the script does not ensure your Windows version is supported during the installation.
+2026-04-03T00:57:09.8278410Z dotnet-install: To check the list of supported versions, go to https://learn.microsoft.com/dotnet/core/install/windows#supported-versions
+2026-04-03T00:57:09.8289090Z dotnet-install: Installed version is 8.0.21
+2026-04-03T00:57:09.8299643Z dotnet-install: Installation finished
+2026-04-03T00:57:10.2652844Z   Attempting to install runtime toolset 'aspnetcore/x64 v9.0.10' from public location.
+2026-04-03T00:57:11.4414959Z dotnet-install: Remote file https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.10/aspnetcore-runtime-9.0.10-win-x64.zip size is 48724101 bytes.
+2026-04-03T00:57:11.4470605Z dotnet-install: Downloaded file https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.10/aspnetcore-runtime-9.0.10-win-x64.zip size is 48724101 bytes.
+2026-04-03T00:57:11.4505575Z dotnet-install: The remote and local file sizes are equal.
+2026-04-03T00:57:11.4533676Z dotnet-install: Extracting the archive.
+2026-04-03T00:57:12.0676624Z dotnet-install: Note that the script does not ensure your Windows version is supported during the installation.
+2026-04-03T00:57:12.0685973Z dotnet-install: To check the list of supported versions, go to https://learn.microsoft.com/dotnet/core/install/windows#supported-versions
+2026-04-03T00:57:12.0694006Z dotnet-install: Installed version is 9.0.10
+2026-04-03T00:57:12.0702706Z dotnet-install: Installation finished
+2026-04-03T00:57:12.4776521Z   Runtime toolset 'aspnetcore/arm64 v8.0.21' already installed.
+2026-04-03T00:57:12.8560840Z   Runtime toolset 'aspnetcore/arm64 v9.0.10' already installed.
+2026-04-03T00:57:13.2713455Z   Determining projects to restore...
+2026-04-03T00:57:18.7743000Z   Restored D:\a\aspire\aspire\tests\testproject\TestProject.ServiceA\TestProject.ServiceA.csproj (in 1.16 sec).
+2026-04-03T00:57:18.7744513Z   Restored D:\a\aspire\aspire\tests\testproject\TestProject.ServiceB\TestProject.ServiceB.csproj (in 1.16 sec).
+2026-04-03T00:57:18.7795343Z   Restored D:\a\aspire\aspire\tests\testproject\TestProject.ServiceC\TestProject.ServiceC.csproj (in 1.16 sec).
+2026-04-03T00:57:21.6603493Z   Restored D:\a\aspire\aspire\tests\Aspire.TestUtilities\Aspire.TestUtilities.csproj (in 2.86 sec).
+2026-04-03T00:57:21.6694862Z   Restored D:\a\aspire\aspire\tests\testproject\TestProject.IntegrationServiceA\TestProject.IntegrationServiceA.csproj (in 4.03 sec).
+2026-04-03T00:57:23.1157564Z   Restored D:\a\aspire\aspire\tests\testproject\TestProject.AppHost\TestProject.AppHost.csproj (in 4.32 sec).
+2026-04-03T00:57:24.1389025Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Azure\Aspire.Hosting.Azure.csproj (in 2.45 sec).
+2026-04-03T00:57:24.1413679Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Azure.OperationalInsights\Aspire.Hosting.Azure.OperationalInsights.csproj (in 393 ms).
+2026-04-03T00:57:24.1867478Z   Restored D:\a\aspire\aspire\tests\Aspire.Hosting.Tests\Aspire.Hosting.Tests.csproj (in 5.37 sec).
+2026-04-03T00:57:24.2380247Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Azure.AppContainers\Aspire.Hosting.Azure.AppContainers.csproj (in 81 ms).
+2026-04-03T00:57:24.2531612Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Azure.ContainerRegistry\Aspire.Hosting.Azure.ContainerRegistry.csproj (in 103 ms).
+2026-04-03T00:57:24.2670148Z   Restored D:\a\aspire\aspire\tests\testproject\TestProject.WorkerA\TestProject.WorkerA.csproj (in 7 ms).
+2026-04-03T00:57:24.2848420Z   Restored D:\a\aspire\aspire\tests\Aspire.Components.Common.TestUtilities\Aspire.Components.Common.TestUtilities.csproj (in 10 ms).
+2026-04-03T00:57:25.5467806Z   Restored D:\a\aspire\aspire\src\Tools\ConfigurationSchemaGenerator\ConfigurationSchemaGenerator.csproj (in 1.25 sec).
+2026-04-03T00:57:25.9520587Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.AppHost\Aspire.Hosting.AppHost.csproj (in 1.75 sec).
+2026-04-03T00:57:26.6165393Z   Restored D:\a\aspire\aspire\src\Components\Aspire.Npgsql\Aspire.Npgsql.csproj (in 653 ms).
+2026-04-03T00:57:26.6219569Z   Restored D:\a\aspire\aspire\src\Components\Aspire.StackExchange.Redis\Aspire.StackExchange.Redis.csproj (in 1.06 sec).
+2026-04-03T00:57:26.6278560Z   Restored D:\a\aspire\aspire\src\Aspire.TypeSystem\Aspire.TypeSystem.csproj (in 3 ms).
+2026-04-03T00:57:26.7724634Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting\Aspire.Hosting.csproj (in 136 ms).
+2026-04-03T00:57:26.8494398Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Yarp\Aspire.Hosting.Yarp.csproj (in 68 ms).
+2026-04-03T00:57:27.6022279Z   Restored D:\a\aspire\aspire\src\Components\Aspire.Npgsql.EntityFrameworkCore.PostgreSQL\Aspire.Npgsql.EntityFrameworkCore.PostgreSQL.csproj (in 971 ms).
+2026-04-03T00:57:27.6341985Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Testing\Aspire.Hosting.Testing.csproj (in 769 ms).
+2026-04-03T00:57:27.7387370Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Redis\Aspire.Hosting.Redis.csproj (in 96 ms).
+2026-04-03T00:57:27.8206573Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Python\Aspire.Hosting.Python.csproj (in 69 ms).
+2026-04-03T00:57:28.1184907Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.PostgreSQL\Aspire.Hosting.PostgreSQL.csproj (in 274 ms).
+2026-04-03T00:57:28.3128578Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.JavaScript\Aspire.Hosting.JavaScript.csproj (in 160 ms).
+2026-04-03T00:57:28.6021812Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Analyzers\Aspire.Hosting.Analyzers.csproj (in 4.36 sec).
+2026-04-03T00:57:28.6025631Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Integration.Analyzers\Aspire.Hosting.Integration.Analyzers.csproj (in 6.94 sec).
+2026-04-03T00:57:28.6114261Z   Restored D:\a\aspire\aspire\src\Aspire.Hosting.Tasks\Aspire.Hosting.Tasks.csproj (in 1 sec).
+2026-04-03T00:57:33.7973022Z   Aspire.Hosting.Integration.Analyzers -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Integration.Analyzers\Debug\netstandard2.0\Aspire.Hosting.Integration.Analyzers.dll
+2026-04-03T00:57:47.8845849Z   Aspire.Hosting -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting\Debug\net8.0\Aspire.Hosting.dll
+2026-04-03T00:57:49.1441188Z   Aspire.Hosting.Analyzers -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Analyzers\Debug\netstandard2.0\Aspire.Hosting.Analyzers.dll
+2026-04-03T00:57:49.8768838Z   Aspire.Hosting.Tasks -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Tasks\Debug\net8.0\Aspire.Hosting.Tasks.dll
+2026-04-03T00:57:51.9002444Z   Aspire.Hosting.AppHost -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.AppHost\Debug\net8.0\Aspire.Hosting.AppHost.dll
+2026-04-03T00:57:53.1173552Z   Aspire.Hosting.Testing -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Testing\Debug\net8.0\Aspire.Hosting.Testing.dll
+2026-04-03T00:57:54.2210006Z   Aspire.Hosting.JavaScript -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.JavaScript\Debug\net8.0\Aspire.Hosting.JavaScript.dll
+2026-04-03T00:57:55.8644574Z   TestProject.ServiceB -> D:\a\aspire\aspire\artifacts\bin\TestProject.ServiceB\Debug\net8.0\TestProject.ServiceB.dll
+2026-04-03T00:57:58.0108444Z   TestProject.ServiceC -> D:\a\aspire\aspire\artifacts\bin\TestProject.ServiceC\Debug\net8.0\TestProject.ServiceC.dll
+2026-04-03T00:57:58.8662396Z   TestProject.WorkerA -> D:\a\aspire\aspire\artifacts\bin\TestProject.WorkerA\Debug\net8.0\TestProject.WorkerA.dll
+2026-04-03T00:58:00.5598119Z   Aspire.TestUtilities -> D:\a\aspire\aspire\artifacts\bin\Aspire.TestUtilities\Debug\net8.0\Aspire.TestUtilities.dll
+2026-04-03T00:58:01.1682379Z   Aspire.Hosting.Python -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Python\Debug\net8.0\Aspire.Hosting.Python.dll
+2026-04-03T00:58:02.0535859Z   Aspire.TypeSystem -> D:\a\aspire\aspire\artifacts\bin\Aspire.TypeSystem\Debug\net8.0\Aspire.TypeSystem.dll
+2026-04-03T00:58:02.1079346Z   Aspire.Hosting.Azure -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Azure\Debug\net8.0\Aspire.Hosting.Azure.dll
+2026-04-03T00:58:02.2243218Z   TestProject.ServiceA -> D:\a\aspire\aspire\artifacts\bin\TestProject.ServiceA\Debug\net8.0\TestProject.ServiceA.dll
+2026-04-03T00:58:02.7812848Z   ConfigurationSchemaGenerator -> D:\a\aspire\aspire\artifacts\bin\ConfigurationSchemaGenerator\Debug\net8.0\ConfigurationSchemaGenerator.dll
+2026-04-03T00:58:03.2385508Z   Aspire.Hosting.PostgreSQL -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.PostgreSQL\Debug\net8.0\Aspire.Hosting.PostgreSQL.dll
+2026-04-03T00:58:04.9542707Z   Aspire.Hosting.Azure.ContainerRegistry -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Azure.ContainerRegistry\Debug\net8.0\Aspire.Hosting.Azure.ContainerRegistry.dll
+2026-04-03T00:58:06.0009548Z   Aspire.Hosting.Azure.OperationalInsights -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Azure.OperationalInsights\Debug\net8.0\Aspire.Hosting.Azure.OperationalInsights.dll
+2026-04-03T00:58:06.8846053Z   Aspire.Npgsql -> D:\a\aspire\aspire\artifacts\bin\Aspire.Npgsql\Debug\net9.0\Aspire.Npgsql.dll
+2026-04-03T00:58:07.4251736Z   Aspire.Hosting.Redis -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Redis\Debug\net8.0\Aspire.Hosting.Redis.dll
+2026-04-03T00:58:07.5390852Z   Aspire.Hosting.Yarp -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Yarp\Debug\net8.0\Aspire.Hosting.Yarp.dll
+2026-04-03T00:58:08.2453055Z   Aspire.Components.Common.TestUtilities -> D:\a\aspire\aspire\artifacts\bin\Aspire.Components.Common.TestUtilities\Debug\net8.0\Aspire.Components.Common.TestUtilities.dll
+2026-04-03T00:58:09.1704160Z   Aspire.Hosting.Azure.AppContainers -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Azure.AppContainers\Debug\net8.0\Aspire.Hosting.Azure.AppContainers.dll
+2026-04-03T00:58:09.6801622Z   Aspire.Npgsql.EntityFrameworkCore.PostgreSQL -> D:\a\aspire\aspire\artifacts\bin\Aspire.Npgsql.EntityFrameworkCore.PostgreSQL\Debug\net9.0\Aspire.Npgsql.EntityFrameworkCore.PostgreSQL.dll
+2026-04-03T00:58:11.3874219Z   Aspire.StackExchange.Redis -> D:\a\aspire\aspire\artifacts\bin\Aspire.StackExchange.Redis\Debug\net9.0\Aspire.StackExchange.Redis.dll
+2026-04-03T00:58:12.6291118Z   TestProject.IntegrationServiceA -> D:\a\aspire\aspire\artifacts\bin\TestProject.IntegrationServiceA\Debug\net9.0\TestProject.IntegrationServiceA.dll
+2026-04-03T00:58:13.5420861Z   TestProject.AppHost -> D:\a\aspire\aspire\artifacts\bin\TestProject.AppHost\Debug\net8.0\TestProject.AppHost.dll
+2026-04-03T00:58:24.8846976Z   Aspire.Hosting.Tests -> D:\a\aspire\aspire\artifacts\bin\Aspire.Hosting.Tests\Debug\net8.0\Aspire.Hosting.Tests.dll
+2026-04-03T00:58:24.9201024Z 
+2026-04-03T00:58:24.9205940Z Build succeeded.
+2026-04-03T00:58:24.9206669Z     0 Warning(s)
+2026-04-03T00:58:24.9214925Z     0 Error(s)
+2026-04-03T00:58:24.9215236Z 
+2026-04-03T00:58:24.9217020Z Time Elapsed 00:01:31.11

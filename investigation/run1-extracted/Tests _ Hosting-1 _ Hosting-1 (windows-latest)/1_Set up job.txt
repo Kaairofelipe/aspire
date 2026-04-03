@@ -1,0 +1,49 @@
+﻿2026-04-03T00:56:11.7274230Z Current runner version: '2.333.1'
+2026-04-03T00:56:11.7465480Z ##[group]Runner Image Provisioner
+2026-04-03T00:56:11.7466363Z Hosted Compute Agent
+2026-04-03T00:56:11.7466902Z Version: 20260213.493
+2026-04-03T00:56:11.7467471Z Commit: 5c115507f6dd24b8de37d8bbe0bb4509d0cc0fa3
+2026-04-03T00:56:11.7468075Z Build Date: 2026-02-13T00:28:41Z
+2026-04-03T00:56:11.7468688Z Worker ID: {0080c5a8-6b4a-4ac3-80ed-ba66fef4f9de}
+2026-04-03T00:56:11.7469277Z Azure Region: centralus
+2026-04-03T00:56:11.7469792Z ##[endgroup]
+2026-04-03T00:56:11.7471085Z ##[group]Operating System
+2026-04-03T00:56:11.7471680Z Microsoft Windows Server 2025
+2026-04-03T00:56:11.7472239Z 10.0.26100
+2026-04-03T00:56:11.7472640Z Datacenter
+2026-04-03T00:56:11.7473054Z ##[endgroup]
+2026-04-03T00:56:11.7473459Z ##[group]Runner Image
+2026-04-03T00:56:11.7473927Z Image: windows-2025
+2026-04-03T00:56:11.7474329Z Version: 20260317.61.1
+2026-04-03T00:56:11.7475270Z Included Software: https://github.com/actions/runner-images/blob/win25/20260317.61/images/windows/Windows2025-Readme.md
+2026-04-03T00:56:11.7477083Z Image Release: https://github.com/actions/runner-images/releases/tag/win25%2F20260317.61
+2026-04-03T00:56:11.7477928Z ##[endgroup]
+2026-04-03T00:56:11.7478902Z ##[group]GITHUB_TOKEN Permissions
+2026-04-03T00:56:11.7481611Z Contents: read
+2026-04-03T00:56:11.7482178Z Metadata: read
+2026-04-03T00:56:11.7482592Z Packages: read
+2026-04-03T00:56:11.7483084Z ##[endgroup]
+2026-04-03T00:56:11.7485548Z Secret source: Actions
+2026-04-03T00:56:11.7486183Z Prepare workflow directory
+2026-04-03T00:56:11.8557393Z Prepare all required actions
+2026-04-03T00:56:11.8622731Z Getting action download info
+2026-04-03T00:56:12.2144181Z Download action repository 'actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd' (SHA:de0fac2e4500dabe0009e67214ff5f5447ce83dd)
+2026-04-03T00:56:12.3720129Z Download action repository 'actions/setup-dotnet@c2fa09f4bde5ebb9d1777cf28262a3eb3db3ced7' (SHA:c2fa09f4bde5ebb9d1777cf28262a3eb3db3ced7)
+2026-04-03T00:56:12.9855872Z Download action repository 'actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c' (SHA:3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c)
+2026-04-03T00:56:13.5808149Z Download action repository 'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f' (SHA:bbbca2ddaa5d8feaa63e36b76fdaad77386f024f)
+2026-04-03T00:56:14.7214561Z Uses: microsoft/aspire/.github/workflows/run-tests.yml@refs/heads/main (535fad97608d88152d54e71ffc9e64a5492d0b24)
+2026-04-03T00:56:14.7220029Z ##[group] Inputs
+2026-04-03T00:56:14.7220849Z   testShortName: Hosting-1
+2026-04-03T00:56:14.7221398Z   testProjectPath: tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj
+2026-04-03T00:56:14.7221947Z   testSessionTimeout: 20m
+2026-04-03T00:56:14.7222261Z   testHangTimeout: 10m
+2026-04-03T00:56:14.7222987Z   extraTestArgs: --filter-not-trait "quarantined=true" --filter-not-trait "outerloop=true" --filter-trait "Partition=1"
+2026-04-03T00:56:14.7223729Z   versionOverrideArg: 
+2026-04-03T00:56:14.7224474Z   requiresNugets: false
+2026-04-03T00:56:14.7224847Z   requiresTestSdk: false
+2026-04-03T00:56:14.7225173Z   requiresCliArchive: false
+2026-04-03T00:56:14.7225529Z   enablePlaywrightInstall: false
+2026-04-03T00:56:14.7225897Z   os: windows-latest
+2026-04-03T00:56:14.7226234Z   ignoreTestFailures: false
+2026-04-03T00:56:14.7226569Z ##[endgroup]
+2026-04-03T00:56:14.7226983Z Complete job name: Tests / Hosting-1 / Hosting-1 (windows-latest)

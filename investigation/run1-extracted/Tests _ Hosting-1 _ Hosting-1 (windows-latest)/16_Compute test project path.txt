@@ -1,0 +1,27 @@
+﻿2026-04-03T00:56:32.9580756Z ##[group]Run $testShortName = "Hosting-1"
+2026-04-03T00:56:32.9581154Z [36;1m$testShortName = "Hosting-1"[0m
+2026-04-03T00:56:32.9581610Z [36;1m$overrideTestProjectPath = "tests/Aspire.Hosting.Tests/Aspire.Hosting.Tests.csproj"[0m
+2026-04-03T00:56:32.9582242Z [36;1m$projectPath1 = "D:\a\aspire\aspire/tests/$testShortName.Tests/$testShortName.Tests.csproj"[0m
+2026-04-03T00:56:32.9582941Z [36;1m$projectPath2 = "D:\a\aspire\aspire/tests/Aspire.$testShortName.Tests/Aspire.$testShortName.Tests.csproj"[0m
+2026-04-03T00:56:32.9583412Z [36;1m[0m
+2026-04-03T00:56:32.9583658Z [36;1mif (-not [string]::IsNullOrEmpty($overrideTestProjectPath)) {[0m
+2026-04-03T00:56:32.9584070Z [36;1m    $projectPath = "D:\a\aspire\aspire/$overrideTestProjectPath"[0m
+2026-04-03T00:56:32.9584441Z [36;1m} elseif (Test-Path -Path $projectPath1) {[0m
+2026-04-03T00:56:32.9584923Z [36;1m    $projectPath = $projectPath1[0m
+2026-04-03T00:56:32.9585198Z [36;1m} elseif (Test-Path -Path $projectPath2) {[0m
+2026-04-03T00:56:32.9585497Z [36;1m    $projectPath = $projectPath2[0m
+2026-04-03T00:56:32.9585715Z [36;1m} else {[0m
+2026-04-03T00:56:32.9585926Z [36;1m    Write-Error "No matching project path found."[0m
+2026-04-03T00:56:32.9586194Z [36;1m    exit 1[0m
+2026-04-03T00:56:32.9586340Z [36;1m}[0m
+2026-04-03T00:56:32.9586477Z [36;1m[0m
+2026-04-03T00:56:32.9586720Z [36;1m$filenameWithoutExtension = (Get-Item $projectPath).BaseName[0m
+2026-04-03T00:56:32.9587119Z [36;1mecho "TEST_PROJECT_PATH=$projectPath" >> $env:GITHUB_ENV[0m
+2026-04-03T00:56:32.9587536Z [36;1mecho "TEST_ASSEMBLY_NAME=$filenameWithoutExtension" >> $env:GITHUB_ENV[0m
+2026-04-03T00:56:32.9655277Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-04-03T00:56:32.9655596Z env:
+2026-04-03T00:56:32.9655773Z   DOTNET_ROOT: D:\a\aspire\aspire/.dotnet
+2026-04-03T00:56:32.9656031Z   DOTNET_SCRIPT: .\dotnet.cmd
+2026-04-03T00:56:32.9656233Z   BUILD_SCRIPT: .\build.cmd
+2026-04-03T00:56:32.9656463Z   TEST_RUN_PATH: D:\a\aspire\aspire\run-tests
+2026-04-03T00:56:32.9656702Z ##[endgroup]
