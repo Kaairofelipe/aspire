@@ -182,12 +182,18 @@ jobs:
           Write-Host "Resolved test project: $projectPath"
 
       - name: Build test project
+        env:
+          UseSharedCompilation: false
         run: >
           ${{ env.BUILD_SCRIPT }}
           -restore -ci -build
           -projects ${{ env.TEST_PROJECT_PATH }}
           /p:InstallBrowsersForPlaywright=false
           /p:RunQuarantinedTests=true
+
+      - name: Shutdown build servers
+        if: runner.os == 'Windows'
+        run: dotnet build-server shutdown
 
       - name: Run test iterations (Linux/macOS)
         if: runner.os != 'Windows'
