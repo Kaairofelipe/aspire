@@ -16,10 +16,6 @@
     <TestClassNamePrefixForCI>Aspire.Hosting.Tests</TestClassNamePrefixForCI>
 
     <GithubActionsRunnerLinux>8-core-ubuntu-latest</GithubActionsRunnerLinux>
-
-    <!-- When DisableTestParallelization=true is passed (e.g. on CI), compile out xUnit parallel execution
-         to prevent concurrent DCP processes from exhausting CPU on resource-constrained runners. See #15832. -->
-    <DefineConstants Condition="'$(DisableTestParallelization)' == 'true'">$(DefineConstants);DISABLE_TEST_PARALLELIZATION</DefineConstants>
   </PropertyGroup>
 
   <ItemGroup>
