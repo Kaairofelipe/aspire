@@ -277,7 +277,7 @@ jobs:
           # Start heartbeat monitor in background
           # Use 30s interval on Windows to reduce PowerShell process spawn overhead on constrained runners
           $heartbeatProcess = Start-Process -FilePath "${{ env.DOTNET_SCRIPT }}" `
-            -ArgumentList "${{ github.workspace }}\tools\scripts\Heartbeat.cs 30" `
+            -ArgumentList "${{ github.workspace }}\tools\scripts\Heartbeat.cs 60" `
             -NoNewWindow -PassThru
 
           $pass = 0
