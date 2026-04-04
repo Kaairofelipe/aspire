@@ -191,6 +191,7 @@ jobs:
           /p:InstallBrowsersForPlaywright=false
           /p:RunQuarantinedTests=true
           ${{ runner.os == 'Windows' && '/p:DisableTestParallelization=true' || '' }}
+          /p:TreatWarningsAsErrors=false
 
       - name: Shutdown build servers
         if: runner.os == 'Windows'
