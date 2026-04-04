@@ -297,7 +297,6 @@ jobs:
               -- `
               --timeout 10m `
               --results-directory "${{ github.workspace }}/testresults" `
-              --parallel none `
               ${{ env.TEST_FILTER }} *> $iterOutput
             $result = $LASTEXITCODE
             Get-Content $iterOutput
