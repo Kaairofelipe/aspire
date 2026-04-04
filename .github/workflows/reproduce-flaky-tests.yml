@@ -274,10 +274,17 @@ jobs:
           TESTCONTAINERS_HUB_IMAGE_NAME_PREFIX: 'netaspireci.azurecr.io'
           UseSharedCompilation: false
         run: |
+          # Start heartbeat monitor in background
+          # Use 30s interval on Windows to reduce PowerShell process spawn overhead on constrained runners
+          $heartbeatProcess = Start-Process -FilePath "${{ env.DOTNET_SCRIPT }}" `
+            -ArgumentList "${{ github.workspace }}\tools\scripts\Heartbeat.cs 30" `
+            -NoNewWindow -PassThru
+
           $pass = 0
           $fail = 0
           $iterations = [int]"${{ env.ITERATIONS_PER_RUNNER }}"
 
+          try {
           for ($i = 1; $i -le $iterations; $i++) {
             Write-Host "::group::Iteration $i/$iterations"
 
@@ -323,6 +330,13 @@ jobs:
             }
 
             Write-Host "::endgroup::"
+          }
+          }
+          finally {
+            # Stop heartbeat monitor
+            if ($heartbeatProcess -and !$heartbeatProcess.HasExited) {
+              $heartbeatProcess | Stop-Process -Force -ErrorAction SilentlyContinue
+            }
           }
 
           Write-Host ""
