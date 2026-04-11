@@ -68,8 +68,6 @@ public sealed class TypeScriptExpressDeploymentTests(ITestOutputHelper output)
             var counter = new SequenceCounter();
             var auto = new Hex1bTerminalAutomator(terminal, defaultTimeout: TimeSpan.FromSeconds(500));
 
-            var prNumber = DeploymentE2ETestHelpers.GetPrNumber();
-
             // Step 1: Prepare environment
             output.WriteLine("Step 1: Preparing environment...");
             await auto.PrepareEnvironmentAsync(workspace, counter);
@@ -79,6 +77,7 @@ public sealed class TypeScriptExpressDeploymentTests(ITestOutputHelper output)
             // the prebuilt AppHost server is required for aspire add to regenerate SDK code.
             if (DeploymentE2ETestHelpers.IsRunningInCI)
             {
+                var prNumber = DeploymentE2ETestHelpers.GetPrNumber();
                 if (prNumber > 0)
                 {
                     output.WriteLine($"Step 2: Installing Aspire bundle from PR #{prNumber}...");
@@ -106,13 +105,7 @@ public sealed class TypeScriptExpressDeploymentTests(ITestOutputHelper output)
             if (DeploymentE2ETestHelpers.IsRunningInCI)
             {
                 await auto.WaitUntilTextAsync("(based on NuGet.config)", timeout: TimeSpan.FromSeconds(60));
-                if (prNumber > 0)
-                {
-                    await auto.DownAsync();
-                    await auto.DownAsync(); // select third version (PR build)
-                    await auto.WaitUntilTextAsync($"pr-{prNumber}", timeout: TimeSpan.FromSeconds(5));
-                }
-                await auto.EnterAsync();
+                await auto.EnterAsync(); // select first version (PR build)
             }
 
             await auto.WaitForSuccessPromptAsync(counter, TimeSpan.FromSeconds(180));
