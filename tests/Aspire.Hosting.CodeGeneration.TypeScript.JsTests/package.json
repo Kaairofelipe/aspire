@@ -10,7 +10,7 @@
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.8.2",
-    "vitest": "^3.2.1",
+    "vitest": "^4.1.0",
     "vscode-jsonrpc": "^8.2.0"
   }
 }
